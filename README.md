@@ -13,7 +13,7 @@ it belongs with are
   <https://github.com/JohnsonManuel/marl-shared-exploration-experiments>, the
   scripts and configurations that launched them.
 
-767 files, 323 MB. Directory names match the experiment numbering used in the
+769 files, 323 MB. Directory names match the experiment numbering used in the
 thesis.
 
 ## What is here
