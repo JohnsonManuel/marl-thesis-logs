@@ -1,0 +1,41 @@
+JobID           JobName      State ExitCode    Elapsed     MaxRSS     ReqMem        NodeList 
+------------ ---------- ---------- -------- ---------- ---------- ---------- --------------- 
+337_1        mappo-marl     FAILED      1:0   00:59:56                32000M          willow 
+337_1.batch       batch     FAILED      1:0   00:59:56      4.50M                     willow 
+337_1.0       apptainer     FAILED      1:0   00:59:55  12102372K                     willow 
+337_2        mappo-marl  COMPLETED      0:0   02:29:41                32000M          willow 
+337_2.batch       batch  COMPLETED      0:0   02:29:41      5124K                     willow 
+337_2.0       apptainer  COMPLETED      0:0   02:29:40  12270816K                     willow 
+337_3        mappo-marl  COMPLETED      0:0   02:22:40                32000M          willow 
+337_3.batch       batch  COMPLETED      0:0   02:22:40      5132K                     willow 
+337_3.0       apptainer  COMPLETED      0:0   02:22:39  12206968K                     willow 
+337_4        mappo-marl     FAILED      1:0   00:13:08                32000M          willow 
+337_4.batch       batch     FAILED      1:0   00:13:08      4380K                     willow 
+337_4.0       apptainer     FAILED      1:0   00:13:07  12398424K                     willow 
+337_5        mappo-marl     FAILED      1:0   00:20:41                32000M          willow 
+337_5.batch       batch     FAILED      1:0   00:20:41      4440K                     willow 
+337_5.0       apptainer     FAILED      1:0   00:20:40  12169640K                     willow 
+337_6        mappo-marl     FAILED      1:0   00:39:35                32000M          willow 
+337_6.batch       batch     FAILED      1:0   00:39:35      4628K                     willow 
+337_6.0       apptainer     FAILED      1:0   00:39:34  12679008K                     willow 
+337_7        mappo-marl  COMPLETED      0:0   02:24:52                32000M          willow 
+337_7.batch       batch  COMPLETED      0:0   02:24:52      4912K                     willow 
+337_7.0       apptainer  COMPLETED      0:0   02:24:51  11944952K                     willow 
+337_8        mappo-marl  COMPLETED      0:0   02:58:04                32000M          willow 
+337_8.batch       batch  COMPLETED      0:0   02:58:04      5156K                     willow 
+337_8.0       apptainer  COMPLETED      0:0   02:58:04  11971820K                     willow 
+337_9        mappo-marl     FAILED      1:0   01:13:37                32000M          willow 
+337_9.batch       batch     FAILED      1:0   01:13:37      4692K                     willow 
+337_9.0       apptainer     FAILED      1:0   01:13:37  11822728K                     willow 
+339_[1-9]    mappo-marl CANCELLED+      0:0   00:00:00                32000M   None assigned 
+
+=== results (completed tasks) ===
+mappo-marl-337_1       n=90   last10=0.0000   best=0.9400   q_taken_mean:              4.9720
+mappo-marl-337_2       n=200  last10=0.6560   best=0.9533   q_taken_mean:             -0.1262
+mappo-marl-337_3       n=200  last10=0.0000   best=0.7533   q_taken_mean:             -1.8865
+mappo-marl-337_4       n=16   last10=0.0013   best=0.0067   q_taken_mean:            -15.2777
+mappo-marl-337_5       n=23   last10=0.0000   best=0.0000   q_taken_mean:            -23.1645
+mappo-marl-337_6       n=50   last10=0.0000   best=0.0133   q_taken_mean:              7.6330
+mappo-marl-337_7       n=200  last10=0.0000   best=0.0000   q_taken_mean:              0.5258
+mappo-marl-337_8       n=199  last10=0.0000   best=0.0000   q_taken_mean:              2.2980
+mappo-marl-337_9       n=83   last10=0.0000   best=0.0000   q_taken_mean:            -10.1014

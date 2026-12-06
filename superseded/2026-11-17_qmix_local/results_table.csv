@@ -1,0 +1,7 @@
+run,map,arm,obs_slice,t_max,seed,use_rnn,beta,n_evals,last10_mean,best,final
+3m_allfeat_s1,3m,all features,all,4050000,1,False,0.1,203,0.9969,1.0,1.0
+3m_chosenfeat_s1,3m,chosen features,4:19,4050000,1,False,0.1,203,1.0,1.0,1.0
+3s_vs_5z_allfeat_s1,3s_vs_5z,all features,all,10050000,1,False,0.1,201,0.9563,1.0,0.9688
+3s_vs_5z_chosenfeat_s1,3s_vs_5z,chosen features,4:34,10050000,1,False,0.1,201,0.7438,0.8438,0.8438
+5m_vs_6m_allfeat_s1,5m_vs_6m,all features,all,10050000,1,False,0.1,201,0.2781,0.4688,0.3438
+5m_vs_6m_chosenfeat_s1,5m_vs_6m,chosen features,4:34,10050000,1,False,0.1,201,0.0312,0.3125,0.0312

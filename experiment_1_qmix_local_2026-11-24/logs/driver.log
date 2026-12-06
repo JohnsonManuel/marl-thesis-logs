@@ -1,0 +1,10 @@
+[launch] 3m_baseline_s1 steps=4050000 slice=-
+[launch] 3m_allfeat_s1 steps=4050000 slice=all
+[launch] 3m_chosenfeat_s1 steps=4050000 slice=4:19
+[launch] 5m_vs_6m_baseline_s1 steps=10050000 slice=-
+[launch] 5m_vs_6m_allfeat_s1 steps=10050000 slice=all
+[launch] 5m_vs_6m_chosenfeat_s1 steps=10050000 slice=4:34
+[launch] 3s_vs_5z_baseline_s1 steps=10050000 slice=-
+[launch] 3s_vs_5z_allfeat_s1 steps=10050000 slice=all
+[launch] 3s_vs_5z_chosenfeat_s1 steps=10050000 slice=4:34
+[done] all QMIX runs finished

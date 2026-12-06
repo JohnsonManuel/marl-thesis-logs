@@ -1,0 +1,192 @@
+[INFO 00:24:00] pymarl Running command 'my_main'
+[INFO 00:24:00] pymarl Started run with ID "1"
+[DEBUG 00:24:00] pymarl Starting Heartbeat
+[DEBUG 00:24:00] my_main Started
+[INFO 00:24:00] my_main Experiment Parameters:
+[INFO 00:24:00] my_main 
+
+{   'action_selector': 'epsilon_greedy',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'q',
+    'batch_size': 32,
+    'batch_size_run': 1,
+    'buffer_cpu_only': True,
+    'buffer_size': 5000,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'double_q': True,
+    'env': 'sc2',
+    'env_args': {   'continuing_episode': False,
+                    'debug': False,
+                    'difficulty': '7',
+                    'game_version': None,
+                    'heuristic_ai': False,
+                    'heuristic_rest': False,
+                    'map_name': '3m',
+                    'move_amount': 2,
+                    'obs_all_health': True,
+                    'obs_instead_of_state': False,
+                    'obs_last_action': False,
+                    'obs_own_health': True,
+                    'obs_pathing_grid': False,
+                    'obs_terrain_height': False,
+                    'obs_timestep_number': False,
+                    'replay_dir': '',
+                    'replay_prefix': '',
+                    'reward_death_value': 10,
+                    'reward_defeat': 0,
+                    'reward_negative_scale': 0.5,
+                    'reward_only_positive': True,
+                    'reward_scale': True,
+                    'reward_scale_rate': 20,
+                    'reward_sparse': False,
+                    'reward_win': 200,
+                    'seed': 1,
+                    'state_last_action': False,
+                    'state_timestep_number': False,
+                    'step_mul': 8},
+    'epsilon_anneal_time': 50000,
+    'epsilon_finish': 0.05,
+    'epsilon_start': 1.0,
+    'evaluate': False,
+    'evaluation_epsilon': 0.0,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 64,
+    'hypergroup': None,
+    'hypernet_embed': 64,
+    'hypernet_layers': 2,
+    'label': 'default_label',
+    'learner': 'q_learner',
+    'learner_log_interval': 10000,
+    'load_step': 0,
+    'local_results_path': 'results',
+    'log_interval': 10000,
+    'lr': 0.0005,
+    'mac': 'basic_mac',
+    'mixer': 'qmix',
+    'mixing_embed_dim': 32,
+    'name': 'qmix',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'episode',
+    'runner_log_interval': 10000,
+    'save_model': False,
+    'save_model_interval': 50000,
+    'save_replay': False,
+    'seed': 1,
+    'sm_active_selection': True,
+    'sm_beta_anneal_time': 30000,
+    'sm_bonus_coef': 0.05,
+    'sm_bonus_scaling': 'relative',
+    'sm_combine': 'minimum',
+    'sm_count_mode': 'per_agent',
+    'sm_discretization': 0.25,
+    'sm_hash_dim': 16,
+    'sm_hash_seed': 0,
+    'sm_obs_slice': '4:19',
+    'sm_select_beta': 0.1,
+    'standardise_returns': False,
+    'standardise_rewards': False,
+    't_max': 30000,
+    'target_update_interval_or_tau': 200,
+    'test_greedy': True,
+    'test_interval': 100000,
+    'test_nepisode': 8,
+    'trackio_project': 'marl-shared-memory',
+    'trackio_space_id': None,
+    'use_cuda': False,
+    'use_rnn': True,
+    'use_shared_memory': False,
+    'use_tensorboard': False,
+    'use_trackio': False,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+[INFO 00:24:00] my_main Shared exploration memory ENABLED [ACTIVE directed-selection (beta=0.1, per-agent counts combined by 'minimum', counting 15 of the obs features [4:19])] (SimHash hash_dim=16).
+[INFO 00:24:01] my_main Beginning training for 30000 timesteps
+[INFO 00:24:01] absl Launching SC2: /root/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 39117 -dataDir /root/marl-cluster/StarCraftII/ -tempDir /tmp/sc-78w5vlf6/
+[INFO 00:24:01] absl Connecting to: ws://127.0.0.1:39117/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 39117 -dataDir /root/marl-cluster/StarCraftII/ -tempDir /tmp/sc-78w5vlf6/'
+Starting up...
+Startup Phase 1 complete
+[INFO 00:24:02] absl Connecting to: ws://127.0.0.1:39117/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:39117
+Startup Phase 3 complete. Ready for commands.
+[INFO 00:24:03] absl Connecting to: ws://127.0.0.1:39117/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:41628 accepted
+ReadyHandler: 127.0.0.1:41628 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+/root/marl-cluster/epymarl/src/components/episode_buffer.py:93: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:375.)
+  target["filled"][slices] = 1
+/root/marl-cluster/epymarl/src/components/episode_buffer.py:105: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:375.)
+  self._check_safe_view(v, target[k][_slices])
+/root/marl-cluster/epymarl/src/components/episode_buffer.py:106: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:375.)
+  target[k][_slices] = v.view_as(target[k][_slices])
+/root/marl-cluster/epymarl/src/components/episode_buffer.py:110: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:375.)
+  v = target[k][_slices]
+/root/marl-cluster/epymarl/src/components/episode_buffer.py:113: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:375.)
+  target[new_k][_slices] = v.view_as(target[new_k][_slices])
+[INFO 00:24:06] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=17 records=58]
+[INFO 00:24:06] my_main t_env: 24 / 30000
+[INFO 00:24:06] my_main Estimated time left: 1 seconds. Time passed: 5 seconds
+/root/marl-cluster/epymarl/src/components/episode_buffer.py:152: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:375.)
+  new_data.transition_data[k] = v[item]
+[INFO 00:25:10] my_main Recent Stats | t_env:      10020 | Episode:      376
+battle_won_mean:           0.0000	dead_allies_mean:          3.0000	dead_enemies_mean:         0.0000	ep_length_mean:           24.0000
+epsilon:                   1.0000	grad_norm:                 1.0694	loss:                      0.0492	q_taken_mean:             -0.0348
+return_mean:               1.6438	return_std:                0.0000	sm_action_buckets:        17.0000	sm_action_records:        58.0000
+sm_agent0_buckets:         7.0000	sm_agent1_buckets:        12.0000	sm_agent2_buckets:         5.0000	sm_anneal_scale:           1.0000
+sm_bonus_max:              0.0045	sm_decision_spread:        0.2711	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.2353	sm_shared_buckets:         4.0000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               0.0155	td_error_abs:              0.1525	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.8750
+test_dead_enemies_mean:    0.0000	test_ep_length_mean:      27.2500	test_return_mean:          0.0000	test_return_std:           0.0000
+
+[INFO 00:25:10] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=256 records=21121]
+[INFO 00:26:18] my_main Recent Stats | t_env:      20023 | Episode:      831
+battle_won_mean:           0.0000	dead_allies_mean:          2.9854	dead_enemies_mean:         0.0027	ep_length_mean:           25.3218
+epsilon:                   0.8096	grad_norm:                 0.5513	loss:                      0.0317	q_taken_mean:              0.0060
+return_mean:               1.6785	return_std:                0.3288	sm_action_buckets:       136.5000	sm_action_records:       10589.5000
+sm_agent0_buckets:       100.0000	sm_agent1_buckets:        92.0000	sm_agent2_buckets:        88.5000	sm_anneal_scale:           0.8330
+sm_bonus_max:              0.0126	sm_decision_spread:        0.2903	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.4419	sm_shared_buckets:        85.0000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               0.0312	td_error_abs:              0.1199	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.8750
+test_dead_enemies_mean:    0.0000	test_ep_length_mean:      27.2500	test_return_mean:          0.0000	test_return_std:           0.0000
+
+[INFO 00:26:18] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=320 records=43549]
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:41628 disconnected
+[INFO 00:27:26] absl Shutdown gracefully.
+[INFO 00:27:26] absl Shutdown with return code: -15
+[INFO 00:27:26] my_main Finished Training

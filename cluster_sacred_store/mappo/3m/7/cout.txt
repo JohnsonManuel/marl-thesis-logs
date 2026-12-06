@@ -1,0 +1,455 @@
+[INFO 13:29:34] pymarl Running command 'my_main'
+[INFO 13:29:34] pymarl Started run with ID "7"
+[DEBUG 13:29:34] pymarl Starting Heartbeat
+[DEBUG 13:29:34] my_main Started
+[INFO 13:29:34] my_main Experiment Parameters:
+[INFO 13:29:34] my_main 
+
+{   'action_selector': 'soft_policies',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'pi_logits',
+    'batch_size': 10,
+    'batch_size_run': 10,
+    'buffer_cpu_only': True,
+    'buffer_size': 10,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'critic_type': 'cv_critic',
+    'entropy_coef': 0.001,
+    'env': 'sc2',
+    'env_args': {   'continuing_episode': False,
+                    'debug': False,
+                    'difficulty': '7',
+                    'game_version': None,
+                    'heuristic_ai': False,
+                    'heuristic_rest': False,
+                    'map_name': '3m',
+                    'move_amount': 2,
+                    'obs_all_health': True,
+                    'obs_instead_of_state': False,
+                    'obs_last_action': False,
+                    'obs_own_health': True,
+                    'obs_pathing_grid': False,
+                    'obs_terrain_height': False,
+                    'obs_timestep_number': False,
+                    'replay_dir': '',
+                    'replay_prefix': '',
+                    'reward_death_value': 10,
+                    'reward_defeat': 0,
+                    'reward_negative_scale': 0.5,
+                    'reward_only_positive': True,
+                    'reward_scale': True,
+                    'reward_scale_rate': 20,
+                    'reward_sparse': False,
+                    'reward_win': 200,
+                    'seed': 1,
+                    'state_last_action': False,
+                    'state_timestep_number': False,
+                    'step_mul': 8},
+    'epochs': 4,
+    'eps_clip': 0.2,
+    'evaluate': False,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 128,
+    'hypergroup': None,
+    'label': 'default_label',
+    'learner': 'ppo_learner',
+    'learner_log_interval': 10000,
+    'load_step': 0,
+    'local_results_path': '/projects/users/jronald/marl-cluster/results/3m_baseline_s1_10050000',
+    'log_interval': 50000,
+    'lr': 0.0003,
+    'mac': 'basic_mac',
+    'mask_before_softmax': True,
+    'name': 'mappo',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'q_nstep': 5,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'parallel',
+    'runner_log_interval': 10000,
+    'save_model': True,
+    'save_model_interval': 1000000,
+    'save_replay': False,
+    'seed': 1,
+    'sm_active_selection': False,
+    'sm_beta_anneal_time': 0,
+    'sm_bonus_coef': 0.05,
+    'sm_bonus_scaling': 'absolute',
+    'sm_combine': 'minimum',
+    'sm_count_mode': 'team',
+    'sm_discretization': 0.25,
+    'sm_hash_dim': 16,
+    'sm_hash_seed': 0,
+    'sm_obs_slice': 'all',
+    'sm_select_beta': 0.5,
+    'standardise_returns': True,
+    'standardise_rewards': True,
+    't_max': 10050000,
+    'target_update_interval_or_tau': 0.01,
+    'test_greedy': True,
+    'test_interval': 20000,
+    'test_nepisode': 30,
+    'use_cuda': True,
+    'use_rnn': True,
+    'use_shared_memory': False,
+    'use_tensorboard': False,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+[INFO 13:29:35] my_main Beginning training for 10050000 timesteps
+[INFO 13:29:35] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 42577 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-7zad5xev/
+[INFO 13:29:35] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 37897 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-pde7svbs/
+[INFO 13:29:35] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 38425 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-n1qeetxp/
+[INFO 13:29:35] absl Connecting to: ws://127.0.0.1:37897/sc2api, attempt: 0, running: True
+[INFO 13:29:35] absl Connecting to: ws://127.0.0.1:42577/sc2api, attempt: 0, running: True
+[INFO 13:29:35] absl Connecting to: ws://127.0.0.1:38425/sc2api, attempt: 0, running: True
+[INFO 13:29:35] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 43569 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-iwcnd893/
+[INFO 13:29:35] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 45261 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-u4qnezlj/
+[INFO 13:29:35] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 39341 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-wdf06hvx/
+[INFO 13:29:35] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 35043 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-zuqqh6kf/
+[INFO 13:29:35] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 46823 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-l3t_h2x0/
+[INFO 13:29:35] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 40207 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-84kny7u7/
+[INFO 13:29:35] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 37541 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-d6linh7f/
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 38425 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-n1qeetxp/'
+[INFO 13:29:35] absl Connecting to: ws://127.0.0.1:37541/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 37897 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-pde7svbs/'
+[INFO 13:29:35] absl Connecting to: ws://127.0.0.1:43569/sc2api, attempt: 0, running: True
+Starting up...
+[INFO 13:29:35] absl Connecting to: ws://127.0.0.1:40207/sc2api, attempt: 0, running: True
+[INFO 13:29:35] absl Connecting to: ws://127.0.0.1:46823/sc2api, attempt: 0, running: True
+[INFO 13:29:35] absl Connecting to: ws://127.0.0.1:35043/sc2api, attempt: 0, running: True
+[INFO 13:29:35] absl Connecting to: ws://127.0.0.1:39341/sc2api, attempt: 0, running: True
+[INFO 13:29:35] absl Connecting to: ws://127.0.0.1:45261/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 42577 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-7zad5xev/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 43569 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-iwcnd893/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Version: B75689 (SC2.4.10)
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 46823 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-l3t_h2x0/'
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 45261 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-u4qnezlj/'
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 40207 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-84kny7u7/'
+Starting up...
+Startup Phase 1 complete
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 35043 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-zuqqh6kf/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 37541 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-d6linh7f/'
+Startup Phase 1 complete
+Starting up...
+Starting up...
+Starting up...
+Starting up...
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 39341 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-wdf06hvx/'
+Startup Phase 1 complete
+Startup Phase 1 complete
+Startup Phase 1 complete
+Startup Phase 1 complete
+Starting up...
+Starting up...
+Starting up...
+Starting up...
+Startup Phase 1 complete
+Startup Phase 1 complete
+Startup Phase 1 complete
+Startup Phase 1 complete
+[INFO 13:29:36] absl Connecting to: ws://127.0.0.1:38425/sc2api, attempt: 1, running: True
+[INFO 13:29:36] absl Connecting to: ws://127.0.0.1:42577/sc2api, attempt: 1, running: True
+[INFO 13:29:36] absl Connecting to: ws://127.0.0.1:37897/sc2api, attempt: 1, running: True
+[INFO 13:29:36] absl Connecting to: ws://127.0.0.1:43569/sc2api, attempt: 1, running: True
+[INFO 13:29:36] absl Connecting to: ws://127.0.0.1:37541/sc2api, attempt: 1, running: True
+[INFO 13:29:36] absl Connecting to: ws://127.0.0.1:39341/sc2api, attempt: 1, running: True
+[INFO 13:29:36] absl Connecting to: ws://127.0.0.1:35043/sc2api, attempt: 1, running: True
+[INFO 13:29:36] absl Connecting to: ws://127.0.0.1:46823/sc2api, attempt: 1, running: True
+[INFO 13:29:36] absl Connecting to: ws://127.0.0.1:45261/sc2api, attempt: 1, running: True
+[INFO 13:29:36] absl Connecting to: ws://127.0.0.1:40207/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:38425
+Listening on: 127.0.0.1:37897
+Listening on: 127.0.0.1:46823
+Listening on: 127.0.0.1:40207
+Listening on: 127.0.0.1:43569
+Startup Phase 3 complete. Ready for commands.
+Startup Phase 3 complete. Ready for commands.
+Startup Phase 3 complete. Ready for commands.
+Startup Phase 3 complete. Ready for commands.
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:42577
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:35043
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:39341
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:37541
+Listening on: 127.0.0.1:45261
+Startup Phase 3 complete. Ready for commands.
+Startup Phase 3 complete. Ready for commands.
+[INFO 13:29:37] absl Connecting to: ws://127.0.0.1:37897/sc2api, attempt: 2, running: True
+[INFO 13:29:37] absl Connecting to: ws://127.0.0.1:38425/sc2api, attempt: 2, running: True
+[INFO 13:29:37] absl Connecting to: ws://127.0.0.1:42577/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:54484 accepted
+ConnectHandler: Request from 127.0.0.1:50446 accepted
+ReadyHandler: 127.0.0.1:50446 ready
+ReadyHandler: 127.0.0.1:54484 ready
+ConnectHandler: Request from 127.0.0.1:53132 accepted
+ReadyHandler: 127.0.0.1:53132 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+[INFO 13:29:37] absl Connecting to: ws://127.0.0.1:43569/sc2api, attempt: 2, running: True
+[INFO 13:29:37] absl Connecting to: ws://127.0.0.1:37541/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:40722 accepted
+ReadyHandler: 127.0.0.1:40722 ready
+ConnectHandler: Request from 127.0.0.1:46728 accepted
+ReadyHandler: 127.0.0.1:46728 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+[INFO 13:29:37] absl Connecting to: ws://127.0.0.1:39341/sc2api, attempt: 2, running: True
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+[INFO 13:29:37] absl Connecting to: ws://127.0.0.1:35043/sc2api, attempt: 2, running: True
+[INFO 13:29:37] absl Connecting to: ws://127.0.0.1:46823/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:33490 accepted
+Next launch phase started: 2
+ConnectHandler: Request from 127.0.0.1:59082 accepted
+Next launch phase started: 3
+ReadyHandler: 127.0.0.1:33490 ready
+ReadyHandler: 127.0.0.1:59082 ready
+[INFO 13:29:37] absl Connecting to: ws://127.0.0.1:45261/sc2api, attempt: 2, running: True
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+ConnectHandler: Request from 127.0.0.1:48014 accepted
+ReadyHandler: 127.0.0.1:48014 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+ConnectHandler: Request from 127.0.0.1:47810 accepted
+ReadyHandler: 127.0.0.1:47810 ready
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+[INFO 13:29:37] absl Connecting to: ws://127.0.0.1:40207/sc2api, attempt: 2, running: True
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+ConnectHandler: Request from 127.0.0.1:43874 accepted
+ReadyHandler: 127.0.0.1:43874 ready
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Sending ResponseJoinGame
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Sending ResponseJoinGame
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:93: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  target["filled"][slices] = 1
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:105: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  self._check_safe_view(v, target[k][_slices])
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:106: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  target[k][_slices] = v.view_as(target[k][_slices])
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:110: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  v = target[k][_slices]
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:113: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  target[new_k][_slices] = v.view_as(target[new_k][_slices])
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:152: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  new_data.transition_data[k] = v[item]
+[INFO 13:29:42] my_main t_env: 281 / 10050000
+[INFO 13:29:42] my_main Estimated time left: 54 minutes, 59 seconds. Time passed: 6 seconds
+[INFO 13:29:43] my_main Saving models to /projects/users/jronald/marl-cluster/results/3m_baseline_s1_10050000/models/mappo_seed1_3m_2026-11-19 13:29:34.349440/281

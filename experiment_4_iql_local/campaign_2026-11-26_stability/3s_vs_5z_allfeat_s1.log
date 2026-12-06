@@ -1,0 +1,1698 @@
+src/main.py:3: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping
+/home/masterjet/Projects/epymarl/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/home/masterjet/Projects/epymarl/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+[DEBUG 15:54:06] git.cmd Popen(['git', 'version'], cwd=/home/masterjet/Projects/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 15:54:06] git.cmd Popen(['git', 'version'], cwd=/home/masterjet/Projects/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 15:54:06] git.util sys.platform='linux', git_executable='git'
+[DEBUG 15:54:06] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/home/masterjet/Projects/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 15:54:06] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/home/masterjet/Projects/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 15:54:06] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/home/masterjet/Projects/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 15:54:06] git.util sys.platform='linux', git_executable='git'
+[DEBUG 15:54:06] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/home/masterjet/Projects/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 15:54:06] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/home/masterjet/Projects/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 15:54:06] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/home/masterjet/Projects/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 15:54:06] git.util sys.platform='linux', git_executable='git'
+[DEBUG 15:54:06] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/home/masterjet/Projects/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 15:54:06] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/home/masterjet/Projects/epymarl, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 15:54:06] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/home/masterjet/Projects/epymarl, stdin=<valid stream>, shell=False, universal_newlines=False)
+[INFO 15:54:06] root Saving to FileStorageObserver in results/sacred.
+[DEBUG 15:54:06] pymarl Using capture mode "fd"
+[INFO 15:54:06] pymarl Running command 'my_main'
+[INFO 15:54:06] pymarl Started run with ID "2"
+[DEBUG 15:54:06] pymarl Starting Heartbeat
+[DEBUG 15:54:06] my_main Started
+[INFO 15:54:06] my_main Experiment Parameters:
+[INFO 15:54:06] my_main 
+
+{   'action_selector': 'epsilon_greedy',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'q',
+    'batch_size': 32,
+    'batch_size_run': 1,
+    'buffer_cpu_only': True,
+    'buffer_size': 5000,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'double_q': True,
+    'env': 'sc2',
+    'env_args': {   'continuing_episode': False,
+                    'debug': False,
+                    'difficulty': '7',
+                    'game_version': None,
+                    'heuristic_ai': False,
+                    'heuristic_rest': False,
+                    'map_name': '3s_vs_5z',
+                    'move_amount': 2,
+                    'obs_all_health': True,
+                    'obs_instead_of_state': False,
+                    'obs_last_action': False,
+                    'obs_own_health': True,
+                    'obs_pathing_grid': False,
+                    'obs_terrain_height': False,
+                    'obs_timestep_number': False,
+                    'replay_dir': '',
+                    'replay_prefix': '',
+                    'reward_death_value': 10,
+                    'reward_defeat': 0,
+                    'reward_negative_scale': 0.5,
+                    'reward_only_positive': True,
+                    'reward_scale': True,
+                    'reward_scale_rate': 20,
+                    'reward_sparse': False,
+                    'reward_win': 200,
+                    'seed': 1,
+                    'state_last_action': False,
+                    'state_timestep_number': False,
+                    'step_mul': 8},
+    'epsilon_anneal_time': 200000,
+    'epsilon_finish': 0.05,
+    'epsilon_start': 1.0,
+    'evaluate': False,
+    'evaluation_epsilon': 0.0,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 128,
+    'hypergroup': None,
+    'label': 'default_label',
+    'learner': 'q_learner',
+    'learner_log_interval': 10000,
+    'load_step': 0,
+    'local_results_path': '/home/masterjet/Projects/epymarl/results/iql_local/3s_vs_5z_allfeat_s1',
+    'log_interval': 50000,
+    'lr': 0.0003,
+    'mac': 'basic_mac',
+    'mixer': None,
+    'name': 'iql',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'episode',
+    'runner_log_interval': 10000,
+    'save_model': True,
+    'save_model_interval': 500000,
+    'save_replay': False,
+    'seed': 1,
+    'sm_active_selection': True,
+    'sm_beta_anneal_time': 1500000,
+    'sm_bonus_coef': 0.05,
+    'sm_bonus_scaling': 'relative',
+    'sm_combine': 'minimum',
+    'sm_count_mode': 'per_agent',
+    'sm_discretization': 0.25,
+    'sm_hash_dim': 16,
+    'sm_hash_seed': 0,
+    'sm_obs_slice': 'all',
+    'sm_select_beta': 0.1,
+    'standardise_returns': False,
+    'standardise_rewards': True,
+    't_max': 1500000,
+    'target_update_interval_or_tau': 200,
+    'td_lambda': 0.95,
+    'test_greedy': True,
+    'test_interval': 25000,
+    'test_nepisode': 32,
+    'trackio_project': 'marl-shared-memory',
+    'trackio_space_id': None,
+    'use_cuda': False,
+    'use_rnn': True,
+    'use_shared_memory': False,
+    'use_td_lambda': False,
+    'use_tensorboard': False,
+    'use_trackio': False,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+[INFO 15:54:07] my_main Shared exploration memory ENABLED [ACTIVE directed-selection (beta=0.1, per-agent counts combined by 'minimum')] (SimHash hash_dim=16).
+[INFO 15:54:07] my_main Beginning training for 1500000 timesteps
+[INFO 15:54:07] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 39501 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-hfarvfh1/
+[INFO 15:54:07] absl Connecting to: ws://127.0.0.1:39501/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 39501 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-hfarvfh1/'
+Starting up...
+Startup Phase 1 complete
+[INFO 15:54:08] absl Connecting to: ws://127.0.0.1:39501/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:39501
+Startup Phase 3 complete. Ready for commands.
+[INFO 15:54:09] absl Connecting to: ws://127.0.0.1:39501/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:50898 accepted
+ReadyHandler: 127.0.0.1:50898 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 15:54:13] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=24 records=94]
+[INFO 15:54:13] my_main t_env: 40 / 1500000
+[INFO 15:54:13] my_main Estimated time left: 5 minutes, 58 seconds. Time passed: 5 seconds
+[INFO 15:54:45] my_main Saving models to /home/masterjet/Projects/epymarl/results/iql_local/3s_vs_5z_allfeat_s1/models/iql_seed1_3s_vs_5z_2026-11-29 15:54:06.657005/40
+[INFO 15:56:46] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=931 records=20559]
+[INFO 15:59:16] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1236 records=41681]
+[INFO 16:00:24] my_main t_env: 25062 / 1500000
+[INFO 16:00:24] my_main Estimated time left: 6 hours, 4 minutes, 22 seconds. Time passed: 6 minutes, 16 seconds
+[INFO 16:01:51] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1436 records=62942]
+[INFO 16:04:23] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1546 records=84910]
+[INFO 16:06:53] my_main Recent Stats | t_env:      50003 | Episode:     1187
+battle_won_mean:           0.0000	dead_allies_mean:          2.9938	dead_enemies_mean:         0.0000	ep_length_mean:           42.6911
+epsilon:                   0.8093	grad_norm:                 0.7525	loss:                      0.9421	q_taken_mean:              0.1999
+return_mean:               3.5009	return_std:                0.4798	sm_action_buckets:       1034.6000	sm_action_records:       42037.2000
+sm_agent0_buckets:       682.0000	sm_agent1_buckets:       658.4000	sm_agent2_buckets:       567.0000	sm_anneal_scale:           0.9866
+sm_bonus_max:              0.0452	sm_decision_spread:        0.4880	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.5182	sm_shared_buckets:       545.6000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               0.2032	td_error_abs:              0.7364	test_battle_won_mean:      0.0000	test_dead_allies_mean:     1.5000
+test_dead_enemies_mean:    0.0000	test_ep_length_mean:     138.4688	test_return_mean:          1.8755	test_return_std:           0.1338
+
+[INFO 16:06:54] my_main t_env: 50062 / 1500000
+[INFO 16:06:54] my_main Estimated time left: 6 hours, 16 minutes, 32 seconds. Time passed: 12 minutes, 46 seconds
+[INFO 16:07:01] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1645 records=106898]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:50898 disconnected
+[INFO 16:08:26] absl Shutdown gracefully.
+[INFO 16:08:26] absl Shutdown with return code: -15
+[INFO 16:08:26] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 45357 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-zj832q5v/
+[INFO 16:08:26] absl Connecting to: ws://127.0.0.1:45357/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 45357 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-zj832q5v/'
+Starting up...
+Startup Phase 1 complete
+[INFO 16:08:27] absl Connecting to: ws://127.0.0.1:45357/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:45357
+Startup Phase 3 complete. Ready for commands.
+[INFO 16:08:28] absl Connecting to: ws://127.0.0.1:45357/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:45034 accepted
+ReadyHandler: 127.0.0.1:45034 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 16:09:48] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1709 records=130422]
+[INFO 16:12:24] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1769 records=154386]
+[INFO 16:13:36] my_main t_env: 75068 / 1500000
+[INFO 16:13:36] my_main Estimated time left: 6 hours, 22 minutes, 4 seconds. Time passed: 19 minutes, 28 seconds
+[INFO 16:14:56] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1797 records=178617]
+[INFO 16:17:17] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1831 records=203059]
+[INFO 16:19:23] my_main Recent Stats | t_env:     100025 | Episode:     2667
+battle_won_mean:           0.0000	dead_allies_mean:          2.9972	dead_enemies_mean:         0.0000	ep_length_mean:           34.2994
+epsilon:                   0.5712	grad_norm:                 1.0439	loss:                      0.5722	q_taken_mean:              0.7075
+return_mean:               3.4340	return_std:                0.4690	sm_action_buckets:       1750.2000	sm_action_records:       154676.4000
+sm_agent0_buckets:       1221.4000	sm_agent1_buckets:       1179.2000	sm_agent2_buckets:       1062.8000	sm_anneal_scale:           0.9532
+sm_bonus_max:              0.0570	sm_decision_spread:        0.5990	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.5939	sm_shared_buckets:       1040.4000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               0.7023	td_error_abs:              0.5606	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.2500
+test_dead_enemies_mean:    0.0000	test_ep_length_mean:      83.0547	test_return_mean:          2.7834	test_return_std:           0.1706
+
+[INFO 16:19:24] my_main t_env: 100105 / 1500000
+[INFO 16:19:24] my_main Estimated time left: 5 hours, 24 minutes, 17 seconds. Time passed: 25 minutes, 16 seconds
+[INFO 16:19:33] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1900 records=227443]
+[INFO 16:21:31] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1995 records=251237]
+RequestQuit command received.
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:45034 disconnected
+Closing Application...
+[INFO 16:22:59] absl Shutdown gracefully.
+[INFO 16:22:59] absl Shutdown with return code: -15
+[INFO 16:22:59] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 35593 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-3qvupfqt/
+[INFO 16:22:59] absl Connecting to: ws://127.0.0.1:35593/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 35593 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-3qvupfqt/'
+Starting up...
+Startup Phase 1 complete
+[INFO 16:23:00] absl Connecting to: ws://127.0.0.1:35593/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:35593
+Startup Phase 3 complete. Ready for commands.
+[INFO 16:23:01] absl Connecting to: ws://127.0.0.1:35593/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:52210 accepted
+ReadyHandler: 127.0.0.1:52210 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 16:23:30] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=2068 records=273927]
+[INFO 16:24:22] my_main t_env: 125120 / 1500000
+[INFO 16:24:22] my_main Estimated time left: 4 hours, 33 minutes, 7 seconds. Time passed: 30 minutes, 14 seconds
+[INFO 16:25:37] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=2145 records=296617]
+[INFO 16:27:27] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=2295 records=319259]
+[INFO 16:29:07] my_main Recent Stats | t_env:     150035 | Episode:     3717
+battle_won_mean:           0.0000	dead_allies_mean:          2.9810	dead_enemies_mean:         0.0231	ep_length_mean:           44.5990
+epsilon:                   0.3322	grad_norm:                 1.0740	loss:                      0.6311	q_taken_mean:              1.3073
+return_mean:               4.3836	return_std:                0.6298	sm_action_buckets:       2080.6000	sm_action_records:       273696.6000
+sm_agent0_buckets:       1481.0000	sm_agent1_buckets:       1488.6000	sm_agent2_buckets:       1319.8000	sm_anneal_scale:           0.9197
+sm_bonus_max:              0.0485	sm_decision_spread:        0.5307	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6326	sm_shared_buckets:       1317.0000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.3087	td_error_abs:              0.6063	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.9937
+test_dead_enemies_mean:    0.0938	test_ep_length_mean:      36.4875	test_return_mean:          4.1533	test_return_std:           0.4375
+
+[INFO 16:29:09] my_main t_env: 150125 / 1500000
+[INFO 16:29:09] my_main Estimated time left: 4 hours, 17 minutes, 54 seconds. Time passed: 35 minutes, 1 seconds
+[INFO 16:29:23] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=2400 records=341916]
+[INFO 16:31:09] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=2515 records=365070]
+[INFO 16:32:50] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=2641 records=386752]
+[INFO 16:33:40] my_main t_env: 175136 / 1500000
+[INFO 16:33:40] my_main Estimated time left: 3 hours, 58 minutes, 59 seconds. Time passed: 39 minutes, 32 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:52210 disconnected
+ResponseThread: No connection, dropping the response.
+[INFO 16:34:19] absl Shutdown gracefully.
+[INFO 16:34:19] absl Shutdown with return code: -15
+[INFO 16:34:19] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 40671 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-089weaav/
+[INFO 16:34:20] absl Connecting to: ws://127.0.0.1:40671/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 40671 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-089weaav/'
+Starting up...
+Startup Phase 1 complete
+[INFO 16:34:21] absl Connecting to: ws://127.0.0.1:40671/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:40671
+Startup Phase 3 complete. Ready for commands.
+[INFO 16:34:22] absl Connecting to: ws://127.0.0.1:40671/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:33322 accepted
+ReadyHandler: 127.0.0.1:33322 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 16:34:54] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=2705 records=409622]
+[INFO 16:36:43] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=2779 records=432868]
+[INFO 16:38:18] my_main Recent Stats | t_env:     200037 | Episode:     4528
+battle_won_mean:           0.0000	dead_allies_mean:          2.9702	dead_enemies_mean:         0.1886	ep_length_mean:           59.3014
+epsilon:                   0.0946	grad_norm:                 3.6278	loss:                      0.6945	q_taken_mean:              1.4202
+return_mean:               5.5060	return_std:                1.0140	sm_action_buckets:       2608.0000	sm_action_records:       387245.6000
+sm_agent0_buckets:       1861.8000	sm_agent1_buckets:       1823.6000	sm_agent2_buckets:       1753.4000	sm_anneal_scale:           0.8863
+sm_bonus_max:              0.0549	sm_decision_spread:        0.6248	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6425	sm_shared_buckets:       1676.4000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.4264	td_error_abs:              0.6250	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.9813
+test_dead_enemies_mean:    0.2625	test_ep_length_mean:      48.8500	test_return_mean:          4.7614	test_return_std:           0.8032
+
+[INFO 16:38:19] my_main t_env: 200153 / 1500000
+[INFO 16:38:19] my_main Estimated time left: 4 hours, 2 minutes, 20 seconds. Time passed: 44 minutes, 12 seconds
+[INFO 16:38:34] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=2825 records=455203]
+[INFO 16:40:19] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=2880 records=477753]
+[INFO 16:42:02] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=2917 records=500839]
+[INFO 16:42:50] my_main t_env: 225199 / 1500000
+[INFO 16:42:50] my_main Estimated time left: 3 hours, 49 minutes, 23 seconds. Time passed: 48 minutes, 42 seconds
+[INFO 16:43:55] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=2960 records=523695]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:33322 disconnected
+[INFO 16:45:36] absl Shutdown gracefully.
+[INFO 16:45:36] absl Shutdown with return code: -15
+[INFO 16:45:36] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 37847 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-g_081h6z/
+[INFO 16:45:37] absl Connecting to: ws://127.0.0.1:37847/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 37847 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-g_081h6z/'
+Starting up...
+Startup Phase 1 complete
+[INFO 16:45:38] absl Connecting to: ws://127.0.0.1:37847/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:37847
+Startup Phase 3 complete. Ready for commands.
+[INFO 16:45:39] absl Connecting to: ws://127.0.0.1:37847/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:33592 accepted
+ReadyHandler: 127.0.0.1:33592 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 16:45:54] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3019 records=547603]
+[INFO 16:47:37] my_main Recent Stats | t_env:     250056 | Episode:     5326
+battle_won_mean:           0.0000	dead_allies_mean:          2.9782	dead_enemies_mean:         0.5452	ep_length_mean:           64.4807
+epsilon:                   0.0500	grad_norm:                 2.1049	loss:                      0.6672	q_taken_mean:              1.1449
+return_mean:               6.1377	return_std:                1.1822	sm_action_buckets:       2920.2000	sm_action_records:       501018.6000
+sm_agent0_buckets:       2131.6000	sm_agent1_buckets:       2052.6000	sm_agent2_buckets:       2020.2000	sm_anneal_scale:           0.8529
+sm_bonus_max:              0.0624	sm_decision_spread:        0.7408	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6611	sm_shared_buckets:       1931.0000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.1383	td_error_abs:              0.5848	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.9813
+test_dead_enemies_mean:    0.5250	test_ep_length_mean:      57.5938	test_return_mean:          5.3665	test_return_std:           1.0909
+
+[INFO 16:47:39] my_main t_env: 250208 / 1500000
+[INFO 16:47:39] my_main Estimated time left: 4 hours, 33 seconds. Time passed: 53 minutes, 31 seconds
+[INFO 16:47:55] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3061 records=571805]
+[INFO 16:49:51] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3113 records=596058]
+[INFO 16:51:42] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3169 records=620902]
+[INFO 16:52:32] my_main t_env: 275249 / 1500000
+[INFO 16:52:32] my_main Estimated time left: 3 hours, 59 minutes, 14 seconds. Time passed: 58 minutes, 24 seconds
+[INFO 16:53:47] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3212 records=645765]
+[INFO 16:55:46] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3260 records=670566]
+[INFO 16:57:26] my_main Recent Stats | t_env:     300072 | Episode:     6231
+battle_won_mean:           0.0000	dead_allies_mean:          2.9879	dead_enemies_mean:         0.3600	ep_length_mean:           56.3321
+epsilon:                   0.0500	grad_norm:                 1.6146	loss:                      0.6393	q_taken_mean:              1.3785
+return_mean:               6.1417	return_std:                1.1684	sm_action_buckets:       3163.0000	sm_action_records:       621019.2000
+sm_agent0_buckets:       2322.4000	sm_agent1_buckets:       2262.4000	sm_agent2_buckets:       2232.2000	sm_anneal_scale:           0.8195
+sm_bonus_max:              0.0583	sm_decision_spread:        0.7148	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6705	sm_shared_buckets:       2120.8000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.3804	td_error_abs:              0.5758	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.9875
+test_dead_enemies_mean:    0.5437	test_ep_length_mean:      57.9375	test_return_mean:          5.7760	test_return_std:           1.0863
+
+[INFO 16:57:29] my_main t_env: 300279 / 1500000
+[INFO 16:57:29] my_main Estimated time left: 3 hours, 56 minutes, 54 seconds. Time passed: 1 hours, 3 minutes, 21 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:33592 disconnected
+[INFO 16:57:34] absl Shutdown gracefully.
+[INFO 16:57:34] absl Shutdown with return code: -15
+[INFO 16:57:34] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 39369 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-fahr6tsx/
+[INFO 16:57:34] absl Connecting to: ws://127.0.0.1:39369/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 39369 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-fahr6tsx/'
+Starting up...
+Startup Phase 1 complete
+[INFO 16:57:35] absl Connecting to: ws://127.0.0.1:39369/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:39369
+Startup Phase 3 complete. Ready for commands.
+[INFO 16:57:36] absl Connecting to: ws://127.0.0.1:39369/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:44516 accepted
+ReadyHandler: 127.0.0.1:44516 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 16:57:51] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3312 records=695450]
+[INFO 16:59:50] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3360 records=720379]
+[INFO 17:01:56] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3389 records=745613]
+[INFO 17:02:55] my_main t_env: 325295 / 1500000
+[INFO 17:02:55] my_main Estimated time left: 4 hours, 15 minutes, 47 seconds. Time passed: 1 hours, 8 minutes, 48 seconds
+[INFO 17:04:19] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3408 records=770840]
+[INFO 17:06:28] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3420 records=795875]
+[INFO 17:08:25] my_main Recent Stats | t_env:     350086 | Episode:     7277
+battle_won_mean:           0.0000	dead_allies_mean:          2.9937	dead_enemies_mean:         0.1395	ep_length_mean:           49.1762
+epsilon:                   0.0500	grad_norm:                 2.6539	loss:                      0.6273	q_taken_mean:              1.3839
+return_mean:               5.7344	return_std:                1.0276	sm_action_buckets:       3377.8000	sm_action_records:       745631.4000
+sm_agent0_buckets:       2474.8000	sm_agent1_buckets:       2435.4000	sm_agent2_buckets:       2403.0000	sm_anneal_scale:           0.7860
+sm_bonus_max:              0.0605	sm_decision_spread:        0.7710	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6739	sm_shared_buckets:       2276.4000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.3799	td_error_abs:              0.5535	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.9813
+test_dead_enemies_mean:    0.4250	test_ep_length_mean:      52.9062	test_return_mean:          5.9365	test_return_std:           1.0004
+
+[INFO 17:08:28] my_main t_env: 350295 / 1500000
+[INFO 17:08:28] my_main Estimated time left: 4 hours, 14 minutes, 50 seconds. Time passed: 1 hours, 14 minutes, 20 seconds
+[INFO 17:08:47] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3434 records=820986]
+[INFO 17:11:00] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3454 records=845749]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:44516 disconnected
+ResponseThread: No connection, dropping the response.
+[INFO 17:11:06] absl Shutdown gracefully.
+[INFO 17:11:06] absl Shutdown with return code: -15
+[INFO 17:11:06] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 37873 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-o8kvkm2q/
+[INFO 17:11:06] absl Connecting to: ws://127.0.0.1:37873/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 37873 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-o8kvkm2q/'
+Starting up...
+Startup Phase 1 complete
+[INFO 17:11:07] absl Connecting to: ws://127.0.0.1:37873/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:37873
+Startup Phase 3 complete. Ready for commands.
+[INFO 17:11:08] absl Connecting to: ws://127.0.0.1:37873/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:59026 accepted
+ReadyHandler: 127.0.0.1:59026 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 17:13:11] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3476 records=870190]
+[INFO 17:14:00] my_main t_env: 375302 / 1500000
+[INFO 17:14:00] my_main Estimated time left: 4 hours, 9 minutes, 8 seconds. Time passed: 1 hours, 19 minutes, 53 seconds
+[INFO 17:15:21] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3495 records=894749]
+[INFO 17:17:20] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3508 records=919432]
+[INFO 17:19:04] my_main Recent Stats | t_env:     400093 | Episode:     8281
+battle_won_mean:           0.0000	dead_allies_mean:          2.9960	dead_enemies_mean:         0.4171	ep_length_mean:           48.9611
+epsilon:                   0.0500	grad_norm:                 2.5604	loss:                      0.6012	q_taken_mean:              1.2294
+return_mean:               6.2778	return_std:                1.1155	sm_action_buckets:       3473.4000	sm_action_records:       870221.2000
+sm_agent0_buckets:       2554.2000	sm_agent1_buckets:       2504.2000	sm_agent2_buckets:       2497.4000	sm_anneal_scale:           0.7526
+sm_bonus_max:              0.0560	sm_decision_spread:        0.7437	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6798	sm_shared_buckets:       2361.2000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.2407	td_error_abs:              0.5392	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.9813
+test_dead_enemies_mean:    0.4188	test_ep_length_mean:      52.1500	test_return_mean:          6.2626	test_return_std:           0.9571
+
+[INFO 17:19:07] my_main t_env: 400338 / 1500000
+[INFO 17:19:07] my_main Estimated time left: 3 hours, 44 minutes, 24 seconds. Time passed: 1 hours, 24 minutes, 59 seconds
+[INFO 17:19:25] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3531 records=943861]
+[INFO 17:21:23] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3559 records=968904]
+[INFO 17:23:18] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3580 records=994010]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:59026 disconnected
+ResponseThread: No connection, dropping the response.
+[INFO 17:23:44] absl Shutdown gracefully.
+[INFO 17:23:44] absl Shutdown with return code: -15
+[INFO 17:23:44] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 38005 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-n1taz_72/
+[INFO 17:23:44] absl Connecting to: ws://127.0.0.1:38005/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 38005 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-n1taz_72/'
+Starting up...
+Startup Phase 1 complete
+[INFO 17:23:45] absl Connecting to: ws://127.0.0.1:38005/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:38005
+Startup Phase 3 complete. Ready for commands.
+[INFO 17:23:46] absl Connecting to: ws://127.0.0.1:38005/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:60030 accepted
+ReadyHandler: 127.0.0.1:60030 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 17:24:13] my_main t_env: 425384 / 1500000
+[INFO 17:24:13] my_main Estimated time left: 3 hours, 38 minutes, 58 seconds. Time passed: 1 hours, 30 minutes, 5 seconds
+[INFO 17:25:33] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3591 records=1019672]
+[INFO 17:27:23] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3610 records=1045323]
+[INFO 17:29:01] my_main Recent Stats | t_env:     450143 | Episode:     9256
+battle_won_mean:           0.0000	dead_allies_mean:          2.9937	dead_enemies_mean:         0.8101	ep_length_mean:           52.0548
+epsilon:                   0.0500	grad_norm:                 1.9898	loss:                      0.5607	q_taken_mean:              1.4848
+return_mean:               6.8415	return_std:                1.0609	sm_action_buckets:       3574.2000	sm_action_records:       994354.0000
+sm_agent0_buckets:       2624.6000	sm_agent1_buckets:       2570.8000	sm_agent2_buckets:       2581.8000	sm_anneal_scale:           0.7192
+sm_bonus_max:              0.0512	sm_decision_spread:        0.7151	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6795	sm_shared_buckets:       2428.8000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.4810	td_error_abs:              0.5313	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.6625	test_ep_length_mean:      52.1938	test_return_mean:          6.8196	test_return_std:           0.9599
+
+[INFO 17:29:04] my_main t_env: 450400 / 1500000
+[INFO 17:29:04] my_main Estimated time left: 3 hours, 23 minutes, 6 seconds. Time passed: 1 hours, 34 minutes, 56 seconds
+[INFO 17:29:23] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3623 records=1071134]
+[INFO 17:31:15] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3628 records=1097047]
+[INFO 17:33:00] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3639 records=1122580]
+[INFO 17:33:45] my_main t_env: 475423 / 1500000
+[INFO 17:33:45] my_main Estimated time left: 3 hours, 11 minutes, 46 seconds. Time passed: 1 hours, 39 minutes, 37 seconds
+[INFO 17:34:59] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3648 records=1148276]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:60030 disconnected
+[INFO 17:35:23] absl Shutdown gracefully.
+[INFO 17:35:23] absl Shutdown with return code: -15
+[INFO 17:35:23] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 35351 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-iec_uigh/
+[INFO 17:35:23] absl Connecting to: ws://127.0.0.1:35351/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 35351 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-iec_uigh/'
+Starting up...
+Startup Phase 1 complete
+[INFO 17:35:24] absl Connecting to: ws://127.0.0.1:35351/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:35351
+Startup Phase 3 complete. Ready for commands.
+[INFO 17:35:25] absl Connecting to: ws://127.0.0.1:35351/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:36918 accepted
+ReadyHandler: 127.0.0.1:36918 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 17:36:52] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3656 records=1174021]
+[INFO 17:38:22] my_main Saving models to /home/masterjet/Projects/epymarl/results/iql_local/3s_vs_5z_allfeat_s1/models/iql_seed1_3s_vs_5z_2026-11-29 15:54:06.657005/500048
+[INFO 17:38:23] my_main Recent Stats | t_env:     500151 | Episode:    10268
+battle_won_mean:           0.0000	dead_allies_mean:          2.9961	dead_enemies_mean:         0.5392	ep_length_mean:           49.6296
+epsilon:                   0.0500	grad_norm:                 2.0877	loss:                      0.5221	q_taken_mean:              1.5629
+return_mean:               6.8255	return_std:                0.9253	sm_action_buckets:       3638.8000	sm_action_records:       1122611.6000
+sm_agent0_buckets:       2676.4000	sm_agent1_buckets:       2619.8000	sm_agent2_buckets:       2641.8000	sm_anneal_scale:           0.6858
+sm_bonus_max:              0.0526	sm_decision_spread:        0.7678	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6842	sm_shared_buckets:       2489.6000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.5587	td_error_abs:              0.5164	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.7750	test_ep_length_mean:      52.8250	test_return_mean:          7.1698	test_return_std:           0.9715
+
+[INFO 17:38:27] my_main t_env: 500468 / 1500000
+[INFO 17:38:27] my_main Estimated time left: 3 hours, 7 minutes, 34 seconds. Time passed: 1 hours, 44 minutes, 19 seconds
+[INFO 17:38:44] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3663 records=1199939]
+[INFO 17:40:29] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3671 records=1225879]
+[INFO 17:42:11] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3678 records=1251386]
+[INFO 17:42:52] my_main t_env: 525477 / 1500000
+[INFO 17:42:52] my_main Estimated time left: 2 hours, 52 minutes, 23 seconds. Time passed: 1 hours, 48 minutes, 44 seconds
+[INFO 17:44:03] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3683 records=1277409]
+[INFO 17:45:46] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3685 records=1303399]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:36918 disconnected
+[INFO 17:46:30] absl Shutdown gracefully.
+[INFO 17:46:30] absl Shutdown with return code: -15
+[INFO 17:46:30] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 38559 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-32nvygyt/
+[INFO 17:46:30] absl Connecting to: ws://127.0.0.1:38559/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 38559 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-32nvygyt/'
+Starting up...
+Startup Phase 1 complete
+[INFO 17:46:31] absl Connecting to: ws://127.0.0.1:38559/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:38559
+Startup Phase 3 complete. Ready for commands.
+[INFO 17:46:32] absl Connecting to: ws://127.0.0.1:38559/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:40456 accepted
+ReadyHandler: 127.0.0.1:40456 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 17:47:21] my_main Recent Stats | t_env:     550169 | Episode:    11330
+battle_won_mean:           0.0000	dead_allies_mean:          2.9990	dead_enemies_mean:         0.3177	ep_length_mean:           47.5180
+epsilon:                   0.0500	grad_norm:                 2.3372	loss:                      0.4770	q_taken_mean:              1.8620
+return_mean:               6.6360	return_std:                0.8798	sm_action_buckets:       3676.0000	sm_action_records:       1251602.4000
+sm_agent0_buckets:       2720.4000	sm_agent1_buckets:       2654.8000	sm_agent2_buckets:       2677.2000	sm_anneal_scale:           0.6524
+sm_bonus_max:              0.0507	sm_decision_spread:        0.7776	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6886	sm_shared_buckets:       2531.4000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.8735	td_error_abs:              0.5042	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.5250	test_ep_length_mean:      50.8312	test_return_mean:          7.0966	test_return_std:           0.8503
+
+[INFO 17:47:25] my_main t_env: 550526 / 1500000
+[INFO 17:47:25] my_main Estimated time left: 2 hours, 52 minutes, 24 seconds. Time passed: 1 hours, 53 minutes, 17 seconds
+[INFO 17:47:42] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3687 records=1329287]
+[INFO 17:49:20] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3692 records=1355587]
+[INFO 17:50:58] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3712 records=1382155]
+[INFO 17:51:37] my_main t_env: 575564 / 1500000
+[INFO 17:51:37] my_main Estimated time left: 2 hours, 35 minutes, 22 seconds. Time passed: 1 hours, 57 minutes, 30 seconds
+[INFO 17:52:45] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3720 records=1408404]
+[INFO 17:54:21] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3728 records=1434954]
+[INFO 17:55:44] my_main Recent Stats | t_env:     600171 | Episode:    12386
+battle_won_mean:           0.0000	dead_allies_mean:          2.9972	dead_enemies_mean:         0.2949	ep_length_mean:           47.1049
+epsilon:                   0.0500	grad_norm:                 3.2414	loss:                      0.4321	q_taken_mean:              1.9698
+return_mean:               6.5899	return_std:                0.8997	sm_action_buckets:       3707.8000	sm_action_records:       1382077.4000
+sm_agent0_buckets:       2748.0000	sm_agent1_buckets:       2682.6000	sm_agent2_buckets:       2711.0000	sm_anneal_scale:           0.6190
+sm_bonus_max:              0.0464	sm_decision_spread:        0.7504	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6895	sm_shared_buckets:       2556.6000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.9659	td_error_abs:              0.4723	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.4562	test_ep_length_mean:      49.4125	test_return_mean:          7.0039	test_return_std:           0.7292
+
+[INFO 17:55:49] my_main t_env: 600579 / 1500000
+[INFO 17:55:49] my_main Estimated time left: 2 hours, 30 minutes, 35 seconds. Time passed: 2 hours, 1 minutes, 41 seconds
+[INFO 17:56:08] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3732 records=1461131]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:40456 disconnected
+ResponseThread: No connection, dropping the response.
+[INFO 17:56:52] absl Shutdown gracefully.
+[INFO 17:56:52] absl Shutdown with return code: -15
+[INFO 17:56:52] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 35571 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-d78fldb1/
+[INFO 17:56:52] absl Connecting to: ws://127.0.0.1:35571/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 35571 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-d78fldb1/'
+Starting up...
+Startup Phase 1 complete
+[INFO 17:56:53] absl Connecting to: ws://127.0.0.1:35571/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:35571
+Startup Phase 3 complete. Ready for commands.
+[INFO 17:56:54] absl Connecting to: ws://127.0.0.1:35571/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:54328 accepted
+ReadyHandler: 127.0.0.1:54328 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 17:57:51] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3743 records=1487140]
+[INFO 17:59:31] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3746 records=1513812]
+[INFO 18:00:09] my_main t_env: 625597 / 1500000
+[INFO 18:00:09] my_main Estimated time left: 2 hours, 31 minutes, 36 seconds. Time passed: 2 hours, 6 minutes, 1 seconds
+[INFO 18:01:16] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3750 records=1540449]
+[INFO 18:02:57] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3755 records=1567211]
+[INFO 18:04:18] my_main Recent Stats | t_env:     650198 | Episode:    13450
+battle_won_mean:           0.0000	dead_allies_mean:          2.9941	dead_enemies_mean:         0.1822	ep_length_mean:           47.4581
+epsilon:                   0.0500	grad_norm:                 2.8641	loss:                      0.4457	q_taken_mean:              1.7942
+return_mean:               6.5239	return_std:                0.8906	sm_action_buckets:       3745.2000	sm_action_records:       1513948.6000
+sm_agent0_buckets:       2770.0000	sm_agent1_buckets:       2718.6000	sm_agent2_buckets:       2754.6000	sm_anneal_scale:           0.5856
+sm_bonus_max:              0.0433	sm_decision_spread:        0.7390	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6917	sm_shared_buckets:       2590.4000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.7849	td_error_abs:              0.4580	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.9937
+test_dead_enemies_mean:    0.4250	test_ep_length_mean:      50.4562	test_return_mean:          7.0485	test_return_std:           0.7886
+
+[INFO 18:04:23] my_main t_env: 650604 / 1500000
+[INFO 18:04:23] my_main Estimated time left: 2 hours, 23 minutes, 33 seconds. Time passed: 2 hours, 10 minutes, 15 seconds
+[INFO 18:04:40] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3757 records=1594240]
+[INFO 18:06:18] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3764 records=1621391]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:54328 disconnected
+ResponseThread: No connection, dropping the response.
+[INFO 18:07:18] absl Shutdown gracefully.
+[INFO 18:07:18] absl Shutdown with return code: -15
+[INFO 18:07:18] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 46171 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-wv14vcf0/
+[INFO 18:07:18] absl Connecting to: ws://127.0.0.1:46171/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 46171 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-wv14vcf0/'
+Starting up...
+Startup Phase 1 complete
+[INFO 18:07:19] absl Connecting to: ws://127.0.0.1:46171/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:46171
+Startup Phase 3 complete. Ready for commands.
+[INFO 18:07:20] absl Connecting to: ws://127.0.0.1:46171/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:59542 accepted
+ReadyHandler: 127.0.0.1:59542 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 18:08:00] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3765 records=1648655]
+[INFO 18:08:38] my_main t_env: 675647 / 1500000
+[INFO 18:08:38] my_main Estimated time left: 2 hours, 19 minutes, 56 seconds. Time passed: 2 hours, 14 minutes, 30 seconds
+[INFO 18:09:45] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3767 records=1675914]
+[INFO 18:11:22] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3773 records=1703294]
+[INFO 18:12:42] my_main Recent Stats | t_env:     700212 | Episode:    14540
+battle_won_mean:           0.0000	dead_allies_mean:          2.9973	dead_enemies_mean:         0.3675	ep_length_mean:           45.7277
+epsilon:                   0.0500	grad_norm:                 1.9692	loss:                      0.3517	q_taken_mean:              1.9301
+return_mean:               6.5352	return_std:                0.7948	sm_action_buckets:       3765.2000	sm_action_records:       1648698.8000
+sm_agent0_buckets:       2787.2000	sm_agent1_buckets:       2749.6000	sm_agent2_buckets:       2778.2000	sm_anneal_scale:           0.5522
+sm_bonus_max:              0.0381	sm_decision_spread:        0.6909	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6952	sm_shared_buckets:       2617.4000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.9253	td_error_abs:              0.4227	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.9937
+test_dead_enemies_mean:    0.3500	test_ep_length_mean:      49.7375	test_return_mean:          7.0103	test_return_std:           0.8562
+
+[INFO 18:12:46] my_main t_env: 700662 / 1500000
+[INFO 18:12:46] my_main Estimated time left: 2 hours, 12 minutes, 23 seconds. Time passed: 2 hours, 18 minutes, 38 seconds
+[INFO 18:13:06] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3777 records=1730701]
+[INFO 18:14:40] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3779 records=1758235]
+[INFO 18:16:14] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3783 records=1785820]
+[INFO 18:16:50] my_main t_env: 725694 / 1500000
+[INFO 18:16:50] my_main Estimated time left: 2 hours, 5 minutes, 34 seconds. Time passed: 2 hours, 22 minutes, 42 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:59542 disconnected
+ResponseThread: No connection, dropping the response.
+[INFO 18:17:26] absl Shutdown gracefully.
+[INFO 18:17:26] absl Shutdown with return code: -15
+[INFO 18:17:26] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 43159 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-fxcxq7r5/
+[INFO 18:17:26] absl Connecting to: ws://127.0.0.1:43159/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 43159 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-fxcxq7r5/'
+Starting up...
+Startup Phase 1 complete
+[INFO 18:17:27] absl Connecting to: ws://127.0.0.1:43159/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:43159
+Startup Phase 3 complete. Ready for commands.
+[INFO 18:17:28] absl Connecting to: ws://127.0.0.1:43159/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:44334 accepted
+ReadyHandler: 127.0.0.1:44334 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 18:18:01] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3789 records=1813392]
+[INFO 18:19:35] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3795 records=1840890]
+[INFO 18:20:53] my_main Recent Stats | t_env:     750222 | Episode:    15639
+battle_won_mean:           0.0000	dead_allies_mean:          2.9972	dead_enemies_mean:         0.5004	ep_length_mean:           45.5734
+epsilon:                   0.0500	grad_norm:                 3.0217	loss:                      0.3249	q_taken_mean:              1.8376
+return_mean:               6.7059	return_std:                0.7769	sm_action_buckets:       3784.6000	sm_action_records:       1785807.6000
+sm_agent0_buckets:       2806.0000	sm_agent1_buckets:       2780.0000	sm_agent2_buckets:       2799.0000	sm_anneal_scale:           0.5187
+sm_bonus_max:              0.0344	sm_decision_spread:        0.6628	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6980	sm_shared_buckets:       2641.6000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.8389	td_error_abs:              0.4137	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.9937
+test_dead_enemies_mean:    0.5000	test_ep_length_mean:      48.1500	test_return_mean:          6.9032	test_return_std:           0.7233
+
+[INFO 18:20:58] my_main t_env: 750718 / 1500000
+[INFO 18:20:58] my_main Estimated time left: 2 hours, 3 minutes, 45 seconds. Time passed: 2 hours, 26 minutes, 50 seconds
+[INFO 18:21:18] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3798 records=1868374]
+[INFO 18:22:50] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3800 records=1895794]
+[INFO 18:24:22] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3807 records=1923234]
+[INFO 18:24:56] my_main t_env: 775740 / 1500000
+[INFO 18:24:56] my_main Estimated time left: 1 hours, 54 minutes, 58 seconds. Time passed: 2 hours, 30 minutes, 48 seconds
+[INFO 18:26:02] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3809 records=1950682]
+RequestQuit command received.
+DataHandler: unable to parse websocket frame.
+Closing Application...
+CloseHandler: 127.0.0.1:44334 disconnected
+ResponseThread: No connection, dropping the response.
+[INFO 18:27:26] absl Shutdown gracefully.
+[INFO 18:27:26] absl Shutdown with return code: -15
+[INFO 18:27:26] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 34071 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-3mjzoinw/
+[INFO 18:27:26] absl Connecting to: ws://127.0.0.1:34071/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 34071 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-3mjzoinw/'
+Starting up...
+Startup Phase 1 complete
+[INFO 18:27:27] absl Connecting to: ws://127.0.0.1:34071/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:34071
+Startup Phase 3 complete. Ready for commands.
+[INFO 18:27:28] absl Connecting to: ws://127.0.0.1:34071/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:48338 accepted
+ReadyHandler: 127.0.0.1:48338 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 18:27:42] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3810 records=1978140]
+[INFO 18:28:59] my_main Recent Stats | t_env:     800251 | Episode:    16741
+battle_won_mean:           0.0000	dead_allies_mean:          2.9973	dead_enemies_mean:         0.5498	ep_length_mean:           45.5517
+epsilon:                   0.0500	grad_norm:                 1.3470	loss:                      0.2752	q_taken_mean:              1.8279
+return_mean:               6.7239	return_std:                0.7954	sm_action_buckets:       3804.8000	sm_action_records:       1923244.8000
+sm_agent0_buckets:       2821.6000	sm_agent1_buckets:       2797.6000	sm_agent2_buckets:       2825.6000	sm_anneal_scale:           0.4854
+sm_bonus_max:              0.0308	sm_decision_spread:        0.6342	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6995	sm_shared_buckets:       2661.6000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.8221	td_error_abs:              0.3808	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.6813	test_ep_length_mean:      46.5938	test_return_mean:          6.9979	test_return_std:           0.6249
+
+[INFO 18:29:04] my_main t_env: 800745 / 1500000
+[INFO 18:29:04] my_main Estimated time left: 1 hours, 55 minutes, 22 seconds. Time passed: 2 hours, 34 minutes, 56 seconds
+[INFO 18:29:23] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3810 records=2005629]
+[INFO 18:30:58] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3810 records=2033319]
+[INFO 18:32:34] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3811 records=2060740]
+[INFO 18:33:08] my_main t_env: 825760 / 1500000
+[INFO 18:33:08] my_main Estimated time left: 1 hours, 49 minutes, 41 seconds. Time passed: 2 hours, 39 minutes, 0 seconds
+[INFO 18:34:14] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3812 records=2088135]
+[INFO 18:35:45] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3817 records=2115459]
+[INFO 18:36:58] my_main Recent Stats | t_env:     850293 | Episode:    17883
+battle_won_mean:           0.0000	dead_allies_mean:          2.9991	dead_enemies_mean:         0.3550	ep_length_mean:           43.8761
+epsilon:                   0.0500	grad_norm:                 1.8901	loss:                      0.2524	q_taken_mean:              1.7319
+return_mean:               6.5579	return_std:                0.8513	sm_action_buckets:       3812.0000	sm_action_records:       2060656.4000
+sm_agent0_buckets:       2830.2000	sm_agent1_buckets:       2808.0000	sm_agent2_buckets:       2839.8000	sm_anneal_scale:           0.4519
+sm_bonus_max:              0.0283	sm_decision_spread:        0.6275	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.7016	sm_shared_buckets:       2674.4000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.7369	td_error_abs:              0.3647	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.5938	test_ep_length_mean:      45.7500	test_return_mean:          6.9344	test_return_std:           0.5964
+
+[INFO 18:37:03] my_main t_env: 850774 / 1500000
+[INFO 18:37:03] my_main Estimated time left: 1 hours, 41 minutes, 36 seconds. Time passed: 2 hours, 42 minutes, 55 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:48338 disconnected
+ResponseThread: No connection, dropping the response.
+[INFO 18:37:20] absl Shutdown gracefully.
+[INFO 18:37:20] absl Shutdown with return code: -15
+[INFO 18:37:20] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 34253 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-mxmd3r23/
+[INFO 18:37:20] absl Connecting to: ws://127.0.0.1:34253/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 34253 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-mxmd3r23/'
+Starting up...
+Startup Phase 1 complete
+[INFO 18:37:21] absl Connecting to: ws://127.0.0.1:34253/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:34253
+Startup Phase 3 complete. Ready for commands.
+[INFO 18:37:22] absl Connecting to: ws://127.0.0.1:34253/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:57756 accepted
+ReadyHandler: 127.0.0.1:57756 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 18:37:30] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3826 records=2143140]
+[INFO 18:39:03] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3838 records=2170580]
+[INFO 18:40:35] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3842 records=2198168]
+[INFO 18:41:08] my_main t_env: 875797 / 1500000
+[INFO 18:41:08] my_main Estimated time left: 1 hours, 42 minutes, 4 seconds. Time passed: 2 hours, 47 minutes, 0 seconds
+[INFO 18:42:15] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3850 records=2226121]
+[INFO 18:43:45] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3854 records=2253974]
+[INFO 18:44:59] my_main Recent Stats | t_env:     900303 | Episode:    19015
+battle_won_mean:           0.0000	dead_allies_mean:          2.9973	dead_enemies_mean:         0.2766	ep_length_mean:           44.3292
+epsilon:                   0.0500	grad_norm:                 1.3940	loss:                      0.2144	q_taken_mean:              1.6867
+return_mean:               6.7523	return_std:                0.8464	sm_action_buckets:       3842.0000	sm_action_records:       2198396.6000
+sm_agent0_buckets:       2844.0000	sm_agent1_buckets:       2824.0000	sm_agent2_buckets:       2876.4000	sm_anneal_scale:           0.4185
+sm_bonus_max:              0.0259	sm_decision_spread:        0.6183	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6997	sm_shared_buckets:       2688.2000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.6883	td_error_abs:              0.3366	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.5750	test_ep_length_mean:      45.9438	test_return_mean:          7.1607	test_return_std:           0.5702
+
+[INFO 18:45:03] my_main t_env: 900798 / 1500000
+[INFO 18:45:03] my_main Estimated time left: 1 hours, 33 minutes, 56 seconds. Time passed: 2 hours, 50 minutes, 56 seconds
+[INFO 18:45:25] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3855 records=2281897]
+[INFO 18:46:56] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3857 records=2309934]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:57756 disconnected
+[INFO 18:47:12] absl Shutdown gracefully.
+[INFO 18:47:12] absl Shutdown with return code: -15
+[INFO 18:47:12] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 46787 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-2m2xyvil/
+[INFO 18:47:12] absl Connecting to: ws://127.0.0.1:46787/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 46787 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-2m2xyvil/'
+Starting up...
+Startup Phase 1 complete
+[INFO 18:47:13] absl Connecting to: ws://127.0.0.1:46787/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:46787
+Startup Phase 3 complete. Ready for commands.
+[INFO 18:47:14] absl Connecting to: ws://127.0.0.1:46787/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:53624 accepted
+ReadyHandler: 127.0.0.1:53624 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 18:48:33] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3857 records=2338029]
+[INFO 18:49:04] my_main t_env: 925829 / 1500000
+[INFO 18:49:04] my_main Estimated time left: 1 hours, 32 minutes, 8 seconds. Time passed: 2 hours, 54 minutes, 57 seconds
+[INFO 18:50:12] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3863 records=2366243]
+[INFO 18:51:45] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3865 records=2394523]
+[INFO 18:52:59] my_main Recent Stats | t_env:     950336 | Episode:    20157
+battle_won_mean:           0.0000	dead_allies_mean:          2.9973	dead_enemies_mean:         0.1488	ep_length_mean:           44.0041
+epsilon:                   0.0500	grad_norm:                 2.9850	loss:                      0.3309	q_taken_mean:              1.3805
+return_mean:               6.7534	return_std:                0.7523	sm_action_buckets:       3859.4000	sm_action_records:       2338125.2000
+sm_agent0_buckets:       2852.8000	sm_agent1_buckets:       2834.6000	sm_agent2_buckets:       2890.8000	sm_anneal_scale:           0.3852
+sm_bonus_max:              0.0216	sm_decision_spread:        0.5599	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6982	sm_shared_buckets:       2694.8000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.3736	td_error_abs:              0.3522	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.4313	test_ep_length_mean:      45.8062	test_return_mean:          7.2002	test_return_std:           0.5948
+
+[INFO 18:53:04] my_main t_env: 950844 / 1500000
+[INFO 18:53:04] my_main Estimated time left: 1 hours, 27 minutes, 41 seconds. Time passed: 2 hours, 58 minutes, 56 seconds
+[INFO 18:53:25] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3868 records=2422684]
+[INFO 18:54:57] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3871 records=2450732]
+[INFO 18:56:31] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3874 records=2479071]
+[INFO 18:57:02] my_main t_env: 975857 / 1500000
+[INFO 18:57:02] my_main Estimated time left: 1 hours, 23 minutes, 12 seconds. Time passed: 3 hours, 2 minutes, 55 seconds
+RequestQuit command received.
+DataHandler: unable to parse websocket frame.
+Closing Application...
+CloseHandler: 127.0.0.1:53624 disconnected
+[INFO 18:57:05] absl Shutdown gracefully.
+[INFO 18:57:05] absl Shutdown with return code: -15
+[INFO 18:57:05] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 35731 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-21cgpto6/
+[INFO 18:57:05] absl Connecting to: ws://127.0.0.1:35731/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 35731 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-21cgpto6/'
+Starting up...
+Startup Phase 1 complete
+[INFO 18:57:06] absl Connecting to: ws://127.0.0.1:35731/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:35731
+Startup Phase 3 complete. Ready for commands.
+[INFO 18:57:07] absl Connecting to: ws://127.0.0.1:35731/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:43416 accepted
+ReadyHandler: 127.0.0.1:43416 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 18:58:16] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3876 records=2507369]
+[INFO 18:59:49] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3882 records=2535733]
+[INFO 19:00:58] my_main Saving models to /home/masterjet/Projects/epymarl/results/iql_local/3s_vs_5z_allfeat_s1/models/iql_seed1_3s_vs_5z_2026-11-29 15:54:06.657005/1000060
+[INFO 19:01:00] my_main Recent Stats | t_env:    1000367 | Episode:    21322
+battle_won_mean:           0.0000	dead_allies_mean:          3.0000	dead_enemies_mean:         0.0325	ep_length_mean:           42.8714
+epsilon:                   0.0500	grad_norm:                 1.8296	loss:                      0.1778	q_taken_mean:              1.4727
+return_mean:               6.5907	return_std:                0.7352	sm_action_buckets:       3874.2000	sm_action_records:       2479117.8000
+sm_agent0_buckets:       2865.4000	sm_agent1_buckets:       2845.0000	sm_agent2_buckets:       2900.6000	sm_anneal_scale:           0.3518
+sm_bonus_max:              0.0198	sm_decision_spread:        0.5629	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6977	sm_shared_buckets:       2703.0000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.4815	td_error_abs:              0.3002	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.9813
+test_dead_enemies_mean:    0.2313	test_ep_length_mean:      44.9000	test_return_mean:          7.1720	test_return_std:           0.6303
+
+[INFO 19:01:05] my_main t_env: 1000888 / 1500000
+[INFO 19:01:05] my_main Estimated time left: 1 hours, 20 minutes, 41 seconds. Time passed: 3 hours, 6 minutes, 57 seconds
+[INFO 19:01:28] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3885 records=2563974]
+[INFO 19:02:59] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3889 records=2592067]
+[INFO 19:04:31] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3892 records=2620247]
+[INFO 19:05:02] my_main t_env: 1025891 / 1500000
+[INFO 19:05:02] my_main Estimated time left: 1 hours, 14 minutes, 55 seconds. Time passed: 3 hours, 10 minutes, 54 seconds
+[INFO 19:06:11] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3895 records=2648488]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:43416 disconnected
+[INFO 19:06:53] absl Shutdown gracefully.
+[INFO 19:06:53] absl Shutdown with return code: -15
+[INFO 19:06:53] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 43677 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-oupeme4p/
+[INFO 19:06:53] absl Connecting to: ws://127.0.0.1:43677/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 43677 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-oupeme4p/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:06:54] absl Connecting to: ws://127.0.0.1:43677/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:43677
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:06:55] absl Connecting to: ws://127.0.0.1:43677/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:34920 accepted
+ReadyHandler: 127.0.0.1:34920 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 19:07:48] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3897 records=2676705]
+[INFO 19:08:59] my_main Recent Stats | t_env:    1050388 | Episode:    22481
+battle_won_mean:           0.0000	dead_allies_mean:          2.9974	dead_enemies_mean:         0.0501	ep_length_mean:           43.2002
+epsilon:                   0.0500	grad_norm:                 1.6999	loss:                      0.1702	q_taken_mean:              1.3816
+return_mean:               6.6793	return_std:                0.7754	sm_action_buckets:       3891.6000	sm_action_records:       2620296.2000
+sm_agent0_buckets:       2876.8000	sm_agent1_buckets:       2855.8000	sm_agent2_buckets:       2914.2000	sm_anneal_scale:           0.3183
+sm_bonus_max:              0.0174	sm_decision_spread:        0.5471	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6972	sm_shared_buckets:       2713.2000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.3792	td_error_abs:              0.2938	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.9813
+test_dead_enemies_mean:    0.0688	test_ep_length_mean:      44.7687	test_return_mean:          7.1126	test_return_std:           0.5679
+
+[INFO 19:09:03] my_main t_env: 1050894 / 1500000
+[INFO 19:09:03] my_main Estimated time left: 1 hours, 12 minutes, 12 seconds. Time passed: 3 hours, 14 minutes, 56 seconds
+[INFO 19:09:26] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3900 records=2704825]
+[INFO 19:10:57] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3900 records=2733053]
+[INFO 19:12:27] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3905 records=2761235]
+[INFO 19:12:57] my_main t_env: 1075914 / 1500000
+[INFO 19:12:57] my_main Estimated time left: 1 hours, 6 minutes, 1 seconds. Time passed: 3 hours, 18 minutes, 49 seconds
+[INFO 19:14:06] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3905 records=2789642]
+[INFO 19:15:38] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3908 records=2817918]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:34920 disconnected
+[INFO 19:16:42] absl Shutdown gracefully.
+[INFO 19:16:42] absl Shutdown with return code: -15
+[INFO 19:16:42] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 37239 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-667wx74l/
+[INFO 19:16:42] absl Connecting to: ws://127.0.0.1:37239/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 37239 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-667wx74l/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:16:43] absl Connecting to: ws://127.0.0.1:37239/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:37239
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:16:44] absl Connecting to: ws://127.0.0.1:37239/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:47870 accepted
+ReadyHandler: 127.0.0.1:47870 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 19:16:56] my_main Recent Stats | t_env:    1100404 | Episode:    23668
+battle_won_mean:           0.0000	dead_allies_mean:          3.0000	dead_enemies_mean:         0.0730	ep_length_mean:           42.5316
+epsilon:                   0.0500	grad_norm:                 1.6288	loss:                      0.1387	q_taken_mean:              1.2998
+return_mean:               6.6483	return_std:                0.7630	sm_action_buckets:       3903.6000	sm_action_records:       2761334.6000
+sm_agent0_buckets:       2882.8000	sm_agent1_buckets:       2871.8000	sm_agent2_buckets:       2932.2000	sm_anneal_scale:           0.2850
+sm_bonus_max:              0.0148	sm_decision_spread:        0.5183	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6993	sm_shared_buckets:       2729.8000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.3025	td_error_abs:              0.2682	test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.9813
+test_dead_enemies_mean:    0.0750	test_ep_length_mean:      44.2812	test_return_mean:          7.0629	test_return_std:           0.5853
+
+[INFO 19:17:01] my_main t_env: 1100958 / 1500000
+[INFO 19:17:01] my_main Estimated time left: 1 hours, 4 minutes, 47 seconds. Time passed: 3 hours, 22 minutes, 53 seconds
+[INFO 19:17:24] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3908 records=2846314]
+[INFO 19:18:55] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3910 records=2874647]
+[INFO 19:20:27] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3911 records=2902918]
+[INFO 19:20:57] my_main t_env: 1125983 / 1500000
+[INFO 19:20:57] my_main Estimated time left: 58 minutes, 48 seconds. Time passed: 3 hours, 26 minutes, 49 seconds
+[INFO 19:22:06] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3913 records=2931151]
+[INFO 19:23:36] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3915 records=2959533]
+[INFO 19:24:46] my_main Recent Stats | t_env:    1150424 | Episode:    24869
+battle_won_mean:           0.0000	dead_allies_mean:          2.9975	dead_enemies_mean:         0.0597	ep_length_mean:           41.4850
+epsilon:                   0.0500	grad_norm:                 1.3293	loss:                      0.1307	q_taken_mean:              1.2829
+return_mean:               6.5109	return_std:                0.7397	sm_action_buckets:       3911.4000	sm_action_records:       2902912.6000
+sm_agent0_buckets:       2890.2000	sm_agent1_buckets:       2877.0000	sm_agent2_buckets:       2942.4000	sm_anneal_scale:           0.2516
+sm_bonus_max:              0.0126	sm_decision_spread:        0.5019	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.6998	sm_shared_buckets:       2737.2000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.2916	td_error_abs:              0.2600	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.0500	test_ep_length_mean:      44.1000	test_return_mean:          7.0670	test_return_std:           0.5750
+
+[INFO 19:24:51] my_main t_env: 1150986 / 1500000
+[INFO 19:24:51] my_main Estimated time left: 54 minutes, 20 seconds. Time passed: 3 hours, 30 minutes, 43 seconds
+[INFO 19:25:14] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3916 records=2987970]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:47870 disconnected
+ResponseThread: No connection, dropping the response.
+[INFO 19:26:25] absl Shutdown gracefully.
+[INFO 19:26:25] absl Shutdown with return code: -15
+[INFO 19:26:25] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 46167 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-_csjzc_u/
+[INFO 19:26:25] absl Connecting to: ws://127.0.0.1:46167/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 46167 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-_csjzc_u/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:26:26] absl Connecting to: ws://127.0.0.1:46167/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:46167
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:26:27] absl Connecting to: ws://127.0.0.1:46167/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:51562 accepted
+ReadyHandler: 127.0.0.1:51562 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 19:26:51] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3916 records=3016326]
+[INFO 19:28:21] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3917 records=3044772]
+[INFO 19:28:50] my_main t_env: 1176011 / 1500000
+[INFO 19:28:50] my_main Estimated time left: 51 minutes, 42 seconds. Time passed: 3 hours, 34 minutes, 43 seconds
+[INFO 19:30:00] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3918 records=3073313]
+[INFO 19:31:30] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3918 records=3101717]
+[INFO 19:32:39] my_main Recent Stats | t_env:    1200455 | Episode:    26067
+battle_won_mean:           0.0000	dead_allies_mean:          2.9975	dead_enemies_mean:         0.0617	ep_length_mean:           41.7420
+epsilon:                   0.0500	grad_norm:                 1.1980	loss:                      0.1250	q_taken_mean:              1.2987
+return_mean:               6.5681	return_std:                0.6777	sm_action_buckets:       3917.0000	sm_action_records:       3044819.6000
+sm_agent0_buckets:       2895.0000	sm_agent1_buckets:       2882.4000	sm_agent2_buckets:       2948.2000	sm_anneal_scale:           0.2182
+sm_bonus_max:              0.0110	sm_decision_spread:        0.5040	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.7001	sm_shared_buckets:       2742.4000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.3027	td_error_abs:              0.2494	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.0500	test_ep_length_mean:      43.3875	test_return_mean:          7.0175	test_return_std:           0.5283
+
+[INFO 19:32:45] my_main t_env: 1201053 / 1500000
+[INFO 19:32:45] my_main Estimated time left: 46 minutes, 35 seconds. Time passed: 3 hours, 38 minutes, 37 seconds
+[INFO 19:33:08] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3920 records=3130230]
+[INFO 19:34:39] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3921 records=3158675]
+[INFO 19:36:09] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3921 records=3187167]
+RequestQuit command received.
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:51562 disconnected
+Closing Application...
+ResponseThread: No connection, dropping the response.
+[INFO 19:36:09] absl Shutdown gracefully.
+[INFO 19:36:09] absl Shutdown with return code: -15
+[INFO 19:36:09] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 42435 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-p5piz9fc/
+[INFO 19:36:10] absl Connecting to: ws://127.0.0.1:42435/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 42435 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-p5piz9fc/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:36:11] absl Connecting to: ws://127.0.0.1:42435/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:42435
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:36:12] absl Connecting to: ws://127.0.0.1:42435/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:49582 accepted
+ReadyHandler: 127.0.0.1:49582 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 19:36:44] my_main t_env: 1226077 / 1500000
+[INFO 19:36:44] my_main Estimated time left: 43 minutes, 43 seconds. Time passed: 3 hours, 42 minutes, 37 seconds
+[INFO 19:37:54] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3921 records=3215688]
+[INFO 19:39:24] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3924 records=3244080]
+[INFO 19:40:33] my_main Recent Stats | t_env:    1250495 | Episode:    27260
+battle_won_mean:           0.0000	dead_allies_mean:          2.9975	dead_enemies_mean:         0.0603	ep_length_mean:           41.8773
+epsilon:                   0.0500	grad_norm:                 1.0351	loss:                      0.1328	q_taken_mean:              1.2463
+return_mean:               6.5532	return_std:                0.7398	sm_action_buckets:       3921.4000	sm_action_records:       3187168.0000
+sm_agent0_buckets:       2898.2000	sm_agent1_buckets:       2886.2000	sm_agent2_buckets:       2951.8000	sm_anneal_scale:           0.1848
+sm_bonus_max:              0.0092	sm_decision_spread:        0.4989	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.7002	sm_shared_buckets:       2745.6000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.2435	td_error_abs:              0.2537	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.0813	test_ep_length_mean:      42.9937	test_return_mean:          6.9665	test_return_std:           0.4583
+
+[INFO 19:40:38] my_main t_env: 1251111 / 1500000
+[INFO 19:40:38] my_main Estimated time left: 38 minutes, 47 seconds. Time passed: 3 hours, 46 minutes, 31 seconds
+[INFO 19:41:02] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3924 records=3272594]
+[INFO 19:42:32] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3926 records=3301076]
+[INFO 19:44:02] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3927 records=3329665]
+[INFO 19:44:31] my_main t_env: 1276130 / 1500000
+[INFO 19:44:31] my_main Estimated time left: 34 minutes, 43 seconds. Time passed: 3 hours, 50 minutes, 23 seconds
+[INFO 19:45:41] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3927 records=3358156]
+RequestQuit command received.
+DataHandler: unable to parse websocket frame.
+Closing Application...
+CloseHandler: 127.0.0.1:49582 disconnected
+ResponseThread: No connection, dropping the response.
+[INFO 19:45:50] absl Shutdown gracefully.
+[INFO 19:45:50] absl Shutdown with return code: -15
+[INFO 19:45:50] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 39613 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-aqpg7_me/
+[INFO 19:45:50] absl Connecting to: ws://127.0.0.1:39613/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 39613 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-aqpg7_me/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:45:51] absl Connecting to: ws://127.0.0.1:39613/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:39613
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:45:52] absl Connecting to: ws://127.0.0.1:39613/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:46146 accepted
+ReadyHandler: 127.0.0.1:46146 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 19:47:18] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3928 records=3386580]
+[INFO 19:48:26] my_main Recent Stats | t_env:    1300536 | Episode:    28459
+battle_won_mean:           0.0000	dead_allies_mean:          2.9975	dead_enemies_mean:         0.0886	ep_length_mean:           41.8833
+epsilon:                   0.0500	grad_norm:                 0.9366	loss:                      0.1184	q_taken_mean:              1.2035
+return_mean:               6.6125	return_std:                0.6958	sm_action_buckets:       3926.4000	sm_action_records:       3329614.2000
+sm_agent0_buckets:       2903.2000	sm_agent1_buckets:       2889.0000	sm_agent2_buckets:       2957.2000	sm_anneal_scale:           0.1514
+sm_bonus_max:              0.0074	sm_decision_spread:        0.4881	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.7002	sm_shared_buckets:       2749.4000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.1974	td_error_abs:              0.2380	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.1187	test_ep_length_mean:      42.8062	test_return_mean:          6.9714	test_return_std:           0.4778
+
+[INFO 19:48:32] my_main t_env: 1301166 / 1500000
+[INFO 19:48:32] my_main Estimated time left: 31 minutes, 49 seconds. Time passed: 3 hours, 54 minutes, 24 seconds
+[INFO 19:48:56] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3930 records=3415096]
+[INFO 19:50:25] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3930 records=3443589]
+[INFO 19:51:56] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3932 records=3472067]
+[INFO 19:52:24] my_main t_env: 1326198 / 1500000
+[INFO 19:52:24] my_main Estimated time left: 26 minutes, 56 seconds. Time passed: 3 hours, 58 minutes, 17 seconds
+[INFO 19:53:33] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3932 records=3500631]
+[INFO 19:55:03] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3932 records=3529219]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:46146 disconnected
+[INFO 19:55:33] absl Shutdown gracefully.
+[INFO 19:55:33] absl Shutdown with return code: -15
+[INFO 19:55:33] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 41671 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-jt_efgjb/
+[INFO 19:55:33] absl Connecting to: ws://127.0.0.1:41671/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 41671 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-jt_efgjb/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:55:34] absl Connecting to: ws://127.0.0.1:41671/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:41671
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:55:35] absl Connecting to: ws://127.0.0.1:41671/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:36760 accepted
+ReadyHandler: 127.0.0.1:36760 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 19:56:16] my_main Recent Stats | t_env:    1350541 | Episode:    29652
+battle_won_mean:           0.0000	dead_allies_mean:          3.0000	dead_enemies_mean:         0.1204	ep_length_mean:           41.8680
+epsilon:                   0.0500	grad_norm:                 0.9587	loss:                      0.1090	q_taken_mean:              1.1738
+return_mean:               6.6363	return_std:                0.7236	sm_action_buckets:       3931.2000	sm_action_records:       3472120.4000
+sm_agent0_buckets:       2906.8000	sm_agent1_buckets:       2892.4000	sm_agent2_buckets:       2965.4000	sm_anneal_scale:           0.1180
+sm_bonus_max:              0.0056	sm_decision_spread:        0.4780	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.7008	sm_shared_buckets:       2755.0000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.1723	td_error_abs:              0.2244	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.1688	test_ep_length_mean:      42.7250	test_return_mean:          7.0448	test_return_std:           0.4814
+
+[INFO 19:56:22] my_main t_env: 1351216 / 1500000
+[INFO 19:56:22] my_main Estimated time left: 23 minutes, 33 seconds. Time passed: 4 hours, 2 minutes, 14 seconds
+[INFO 19:56:46] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3932 records=3557835]
+[INFO 19:58:17] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3939 records=3586390]
+[INFO 19:59:48] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3940 records=3614954]
+[INFO 20:00:16] my_main t_env: 1376229 / 1500000
+[INFO 20:00:16] my_main Estimated time left: 19 minutes, 16 seconds. Time passed: 4 hours, 6 minutes, 8 seconds
+[INFO 20:01:26] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3941 records=3643407]
+[INFO 20:02:56] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3945 records=3671906]
+[INFO 20:04:02] my_main Recent Stats | t_env:    1400544 | Episode:    30849
+battle_won_mean:           0.0000	dead_allies_mean:          2.9975	dead_enemies_mean:         0.1487	ep_length_mean:           41.5988
+epsilon:                   0.0500	grad_norm:                 0.7302	loss:                      0.1152	q_taken_mean:              1.1580
+return_mean:               6.6371	return_std:                0.7936	sm_action_buckets:       3939.4000	sm_action_records:       3614898.4000
+sm_agent0_buckets:       2909.8000	sm_agent1_buckets:       2900.8000	sm_agent2_buckets:       2979.8000	sm_anneal_scale:           0.0846
+sm_bonus_max:              0.0039	sm_decision_spread:        0.4621	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.7009	sm_shared_buckets:       2761.0000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.1571	td_error_abs:              0.2215	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.2062	test_ep_length_mean:      43.1000	test_return_mean:          7.1550	test_return_std:           0.5222
+
+[INFO 20:04:08] my_main t_env: 1401231 / 1500000
+[INFO 20:04:08] my_main Estimated time left: 15 minutes, 16 seconds. Time passed: 4 hours, 10 minutes, 0 seconds
+[INFO 20:04:33] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3948 records=3700553]
+RequestQuit command received.
+DataHandler: unable to parse websocket frame.
+Closing Application...
+CloseHandler: 127.0.0.1:36760 disconnected
+ResponseThread: No connection, dropping the response.
+[INFO 20:05:11] absl Shutdown gracefully.
+[INFO 20:05:11] absl Shutdown with return code: -15
+[INFO 20:05:11] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 42637 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-jxswcij4/
+[INFO 20:05:11] absl Connecting to: ws://127.0.0.1:42637/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 42637 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-jxswcij4/'
+Starting up...
+Startup Phase 1 complete
+[INFO 20:05:12] absl Connecting to: ws://127.0.0.1:42637/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:42637
+Startup Phase 3 complete. Ready for commands.
+[INFO 20:05:13] absl Connecting to: ws://127.0.0.1:42637/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:50702 accepted
+ReadyHandler: 127.0.0.1:50702 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 20:06:09] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3949 records=3729124]
+[INFO 20:07:36] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3951 records=3757800]
+[INFO 20:08:00] my_main t_env: 1426256 / 1500000
+[INFO 20:08:00] my_main Estimated time left: 11 minutes, 24 seconds. Time passed: 4 hours, 13 minutes, 53 seconds
+[INFO 20:09:05] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3952 records=3786385]
+[INFO 20:10:27] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3952 records=3815116]
+[INFO 20:11:27] my_main Recent Stats | t_env:    1450556 | Episode:    32025
+battle_won_mean:           0.0000	dead_allies_mean:          2.9975	dead_enemies_mean:         0.0929	ep_length_mean:           42.7254
+epsilon:                   0.0500	grad_norm:                 1.1945	loss:                      0.1088	q_taken_mean:              1.1127
+return_mean:               6.8173	return_std:                0.7860	sm_action_buckets:       3950.4000	sm_action_records:       3757795.6000
+sm_agent0_buckets:       2913.6000	sm_agent1_buckets:       2915.2000	sm_agent2_buckets:       2993.2000	sm_anneal_scale:           0.0512
+sm_bonus_max:              0.0023	sm_decision_spread:        0.4591	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000
+sm_redundancy_ratio:       0.7015	sm_shared_buckets:       2771.2000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000
+target_mean:               1.1161	td_error_abs:              0.2239	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000
+test_dead_enemies_mean:    0.2687	test_ep_length_mean:      43.2188	test_return_mean:          7.1338	test_return_std:           0.5876
+
+[INFO 20:11:33] my_main t_env: 1451277 / 1500000
+[INFO 20:11:33] my_main Estimated time left: 6 minutes, 54 seconds. Time passed: 4 hours, 17 minutes, 26 seconds
+[INFO 20:11:57] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3953 records=3843763]
+[INFO 20:13:20] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3957 records=3872401]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:50702 disconnected
+[INFO 20:14:12] absl Shutdown gracefully.
+[INFO 20:14:12] absl Shutdown with return code: -15
+[INFO 20:14:12] absl Launching SC2: /home/masterjet/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 45993 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-85jh25w3/
+[INFO 20:14:12] absl Connecting to: ws://127.0.0.1:45993/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/home/masterjet/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 45993 -dataDir /home/masterjet/StarCraftII/ -tempDir /tmp/sc-85jh25w3/'
+Starting up...
+Startup Phase 1 complete
+[INFO 20:14:13] absl Connecting to: ws://127.0.0.1:45993/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:45993
+Startup Phase 3 complete. Ready for commands.
+[INFO 20:14:14] absl Connecting to: ws://127.0.0.1:45993/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:48558 accepted
+ReadyHandler: 127.0.0.1:48558 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /home/masterjet/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 20:14:49] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3957 records=3901015]
+[INFO 20:15:13] my_main t_env: 1476313 / 1500000
+[INFO 20:15:13] my_main Estimated time left: 3 minutes, 27 seconds. Time passed: 4 hours, 21 minutes, 5 seconds
+[INFO 20:16:19] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3958 records=3929650]
+[INFO 20:17:41] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=3958 records=3958268]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:48558 disconnected
+ResponseThread: No connection, dropping the response.
+[INFO 20:18:35] absl Shutdown gracefully.
+[INFO 20:18:35] absl Shutdown with return code: -15
+[INFO 20:18:35] my_main Finished Training
+[DEBUG 20:18:36] my_main Finished after 4:24:30.
+[INFO 20:18:36] pymarl Completed after 4:24:30
+Exiting Main
+Stopping all threads
+Thread Thread-1 is alive! Is daemon: False
+Thread joined
+Exiting script
+[DEBUG 20:18:36] pymarl Stopping Heartbeat

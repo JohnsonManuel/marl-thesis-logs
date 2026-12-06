@@ -1,0 +1,6 @@
+# Model checkpoints and rendered videos are deliberately not archived here.
+# They are large and derived; see README.md.
+*.th
+*.mp4
+# Sacred's info.json duplicates metrics.json and is excluded.
+info.json

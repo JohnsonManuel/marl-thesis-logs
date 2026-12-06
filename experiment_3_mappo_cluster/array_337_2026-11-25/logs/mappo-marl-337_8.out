@@ -1,0 +1,9 @@
+[run] array task 8
+[run] arm=allfeat map=3s_vs_5z slice=all steps=10050000 seed=1 test_interval=20000
+[run] host=willow
+Exiting Main
+Stopping all threads
+Thread Thread-1 is alive! Is daemon: False
+Thread joined
+Exiting script
+[run] finished arm=allfeat map=3s_vs_5z seed=1

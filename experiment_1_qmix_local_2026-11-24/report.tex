@@ -1,0 +1,369 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmonofont{DejaVu Sans Mono}[Scale=0.85]
+\usepackage[margin=2cm,top=2.2cm,bottom=2.2cm]{geometry}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\tcbuselibrary{skins,breakable}
+
+% ---- palette -----------------------------------------------------------------
+\definecolor{ink}{HTML}{1A1A1A}
+\definecolor{muted}{HTML}{5A5A5A}
+\definecolor{rule}{HTML}{D4D4D4}
+\definecolor{good}{HTML}{1E7B34}
+\definecolor{goodbg}{HTML}{E4F4E8}
+\definecolor{warn}{HTML}{9A6400}
+\definecolor{warnbg}{HTML}{FDF1DC}
+\definecolor{bad}{HTML}{A62121}
+\definecolor{badbg}{HTML}{FBE7E7}
+\definecolor{info}{HTML}{1F5C99}
+\definecolor{infobg}{HTML}{E6EFF8}
+\definecolor{headbg}{HTML}{F0F0F2}
+
+\color{ink}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\footnotesize\sffamily QMIX + Shared Exploration Memory}
+\fancyhead[R]{\footnotesize\sffamily 24 November 2026}
+\fancyfoot[C]{\footnotesize\sffamily\thepage}
+
+\newcommand{\code}[1]{{\small\texttt{#1}}}
+% status pills
+\newcommand{\pill}[3]{\textcolor{#2}{\colorbox{#1}{\textcolor{#2}{\small\sffamily\textbf{\,#3\,}}}}}
+\newcommand{\pgood}[1]{\pill{goodbg}{good}{#1}}
+\newcommand{\pwarn}[1]{\pill{warnbg}{warn}{#1}}
+\newcommand{\pbad}[1]{\pill{badbg}{bad}{#1}}
+\newcommand{\pinfo}[1]{\pill{infobg}{info}{#1}}
+\newcommand{\best}[1]{\cellcolor{goodbg}\textcolor{good}{\textbf{#1}}}
+\newcommand{\okcell}[1]{\cellcolor{warnbg}\textcolor{warn}{#1}}
+\newcommand{\low}[1]{\cellcolor{badbg}\textcolor{bad}{#1}}
+\newcommand{\up}{\textcolor{good}{$\blacktriangle$}}
+\newcommand{\dn}{\textcolor{bad}{$\blacktriangledown$}}
+\newcommand{\eq}{\textcolor{muted}{$\bullet$}}
+
+\newtcolorbox{callout}[2]{colback=#1,colframe=#2,boxrule=0pt,leftrule=3pt,
+  arc=1pt,left=8pt,right=8pt,top=6pt,bottom=6pt,breakable}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+\begin{document}
+
+% ==== TITLE ===================================================================
+{\sffamily\bfseries\Large QMIX with a Shared Exploration Memory\par}
+{\sffamily\large\color{muted} Nine-run comparison on SMAC, 24 November 2026\par}
+\vspace{2pt}{\color{rule}\hrule height 1.5pt}\vspace{10pt}
+
+\pgood{ALL 9 RUNS COMPLETED} \quad \pgood{0 CRASHES} \quad
+\pinfo{SEED 1 ONLY} \quad \pwarn{NOT YET REPLICATED}
+
+\vspace{6pt}
+\begin{callout}{goodbg}{good}
+\textbf{Headline.} The \textbf{chosen-features} form of the mechanism is the best
+arm on \emph{all three} scenarios. The margin grows with difficulty: negligible
+at the \code{3m} ceiling, \textbf{+4.8 points} on \code{3s\_vs\_5z}, and
+\textbf{+10.3 points} on \code{5m\_vs\_6m}. Every arm, baselines included, now
+exceeds the published QMIX figures for these maps.
+\end{callout}
+
+\begin{callout}{warnbg}{warn}
+\textbf{Read with care.} This is a \textbf{single seed}. CMAE reports a spread of
+$\pm 16.9$ for its comparator on this benchmark -- wider than its own mean -- and
+\code{5m\_vs\_6m} chosen-features moved between 0.8775 and 0.8544 during the
+final three hours. A 10-point gap on one seed is suggestive, not established.
+\end{callout}
+
+% ==== RESULTS =================================================================
+{\sffamily\bfseries\large 1\quad Results\par}
+{\color{rule}\hrule}\vspace{4pt}
+
+Last-10-evaluation-point means. 32 test episodes per point; 200 points per
+hard-map run, 80 per \code{3m} run. Dense reward, seed 1.
+
+\vspace{4pt}
+\begin{tabular}{@{}l r r r r r@{}}
+\toprule
+\rowcolor{headbg}\textbf{Scenario} & \textbf{Budget} & \textbf{Baseline} &
+\textbf{All feat.} & \textbf{Chosen feat.} & \textbf{Published} \\
+\midrule
+\code{3m}         & 4.05M  & 0.9944        & \low{0.9919} & \best{0.9981} & 97.9 $\pm$ 3.6 \\
+\code{3s\_vs\_5z} & 10.05M & 0.9450        & \low{0.9200} & \best{0.9925} & 87 \\
+\code{5m\_vs\_6m} & 10.05M & \low{0.7513}  & \okcell{0.8144} & \best{0.8544} & 70 \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+{\footnotesize\color{muted} Published: \code{3m} from CMAE (Liu et al.\ 2021,
+dense); the two hard maps from SMAC Table 2 (Samvelyan et al.\ 2019), which
+reports a maximum median over the final 250k steps rather than a trailing mean.}
+
+\vspace{8pt}
+{\sffamily\bfseries Difference from baseline\par}
+\vspace{2pt}
+\begin{tabular}{@{}l r l r l@{}}
+\toprule
+\rowcolor{headbg}\textbf{Scenario} & \textbf{All feat.} & & \textbf{Chosen feat.} & \\
+\midrule
+\code{3m}         & $-0.0025$ & \dn\ negligible & $+0.0037$ & \up\ at ceiling \\
+\code{3s\_vs\_5z} & $-0.0250$ & \dn\ worse      & $+0.0475$ & \up\ better \\
+\code{5m\_vs\_6m} & $+0.0631$ & \up\ better     & $+0.1031$ & \up\ \textbf{clearly better} \\
+\bottomrule
+\end{tabular}
+
+\vspace{8pt}
+\begin{center}
+\includegraphics[width=\linewidth]{qmix_fixed_final.png}
+\end{center}
+{\footnotesize\color{muted} Test win rate against environment steps for all nine
+runs. Grey: baseline. Blue: all features. Red dashed: chosen features. Note the
+long flat period for all-features on \code{3s\_vs\_5z} before a late recovery.}
+
+\newpage
+% ==== WHY THIS SET IS DIFFERENT ===============================================
+{\sffamily\bfseries\large 2\quad Why this set is interpretable and the last one was not\par}
+{\color{rule}\hrule}\vspace{4pt}
+
+The runs of 19 November were discarded. Two configuration faults, neither in the
+mechanism's design, were fixed before this set.
+
+\begin{tabular}{@{}p{3.3cm} p{5.6cm} p{6.9cm}@{}}
+\toprule
+\rowcolor{headbg}\textbf{Fault} & \textbf{Evidence} & \textbf{Fix and effect} \\
+\midrule
+No recurrence \newline \code{use\_rnn: False}
+& EPyMARL sets this for QMIX and VDN only; \code{mappo}, \code{iql}, \code{ia2c},
+  \code{coma} all use \code{True}. SMAC is a Dec-POMDP and published QMIX uses a
+  GRU.
+& \code{use\_rnn=True} on every arm. \code{5m\_vs\_6m} went from \textcolor{bad}{0.159}
+  to \textcolor{good}{$\approx$0.75} at the same step count -- a \textbf{4.7$\times$}
+  change from one flag. \\
+\addlinespace
+Inert bonus \newline \code{beta} absolute
+& Bonus decayed to \textcolor{bad}{0.004\%} of the Q-scale once counts reached the
+  hundreds. \code{q\_taken\_mean} ranged 0.87--8.05 across maps, so one
+  \code{beta} meant a 9$\times$ different perturbation.
+& \code{sm\_bonus\_scaling=relative}. Bonus measured against the spread of what
+  the selector adds it to; mid-run it reached \textcolor{good}{$\approx$9\%} of
+  that spread. \\
+\bottomrule
+\end{tabular}
+
+\vspace{6pt}
+\begin{callout}{infobg}{info}
+\textbf{Consequence for the earlier conclusion.} The 19 November set appeared to
+show all-features beating chosen-features by 0.23. That could not have been a
+mechanism effect -- a perturbation of 0.004\% of the Q-scale cannot move a win
+rate by 0.23. With a functioning mechanism the ordering is reversed on every map.
+\end{callout}
+
+% ==== CONFIGURATION ===========================================================
+{\sffamily\bfseries\large 3\quad Run configuration\par}
+{\color{rule}\hrule}\vspace{4pt}
+
+Nine runs: three scenarios $\times$ three arms. Within a scenario the arms are
+identical except for the mechanism flags. Baselines receive \emph{no}
+\code{sm\_*} flags at all.
+
+\vspace{4pt}
+\begin{tabular}{@{}l l l r r l@{}}
+\toprule
+\rowcolor{headbg}\textbf{\#} & \textbf{Arm} & \textbf{Scenario} &
+\textbf{Steps} & \textbf{Eval every} & \textbf{Hashed features} \\
+\midrule
+1 & baseline        & \code{3m}         & 4{,}050{,}000  & 20{,}000 & mechanism off \\
+2 & all features    & \code{3m}         & 4{,}050{,}000  & 20{,}000 & whole observation (30) \\
+3 & chosen features & \code{3m}         & 4{,}050{,}000  & 20{,}000 & enemy block \code{4:19} (15) \\
+4 & baseline        & \code{5m\_vs\_6m} & 10{,}050{,}000 & 50{,}000 & mechanism off \\
+5 & all features    & \code{5m\_vs\_6m} & 10{,}050{,}000 & 50{,}000 & whole observation (55) \\
+6 & chosen features & \code{5m\_vs\_6m} & 10{,}050{,}000 & 50{,}000 & enemy block \code{4:34} (30) \\
+7 & baseline        & \code{3s\_vs\_5z} & 10{,}050{,}000 & 50{,}000 & mechanism off \\
+8 & all features    & \code{3s\_vs\_5z} & 10{,}050{,}000 & 50{,}000 & whole observation (48) \\
+9 & chosen features & \code{3s\_vs\_5z} & 10{,}050{,}000 & 50{,}000 & enemy block \code{4:34} (30) \\
+\bottomrule
+\end{tabular}
+
+\vspace{6pt}
+{\sffamily\bfseries Flags, all arms\par}
+\vspace{2pt}
+\begin{tabular}{@{}l l l@{}}
+\toprule
+\rowcolor{headbg}\textbf{Setting} & \textbf{Value} & \textbf{Why} \\
+\midrule
+\code{use\_rnn}         & \textcolor{good}{\texttt{True}}  & published QMIX architecture; SMAC is partially observable \\
+\code{use\_cuda}        & \texttt{False} & 213 steps/s on CPU vs 161 on GPU; frees the GPU \\
+\code{test\_nepisode}   & \texttt{32}    & SMAC benchmark protocol \\
+\code{epsilon\_anneal\_time} & \texttt{50000} & left at default so the baseline stays the published config \\
+\code{seed}             & \texttt{1}     & \textcolor{warn}{single seed} \\
+\code{reward\_sparse}   & \texttt{False} & dense reward \\
+\bottomrule
+\end{tabular}
+
+\vspace{6pt}
+{\sffamily\bfseries Flags, mechanism arms only\par}
+\vspace{2pt}
+\begin{tabular}{@{}l l l@{}}
+\toprule
+\rowcolor{headbg}\textbf{Setting} & \textbf{Value} & \textbf{Why} \\
+\midrule
+\code{sm\_active\_selection} & \texttt{True}      & directed action selection, not a reward bonus \\
+\code{sm\_count\_mode}       & \texttt{per\_agent}& per-agent count tables (Iqbal \& Sha) \\
+\code{sm\_combine}           & \texttt{minimum}   & combination operator across agents \\
+\code{sm\_select\_beta}      & \texttt{0.1}       & bonus ceiling as a fraction of the decision spread \\
+\code{sm\_hash\_dim}         & \texttt{16}        & SimHash output bits \\
+\code{sm\_bonus\_scaling}    & \textcolor{good}{\texttt{relative}} & scale-invariant bonus (the fix) \\
+\code{sm\_beta\_anneal\_time}& full budget        & linear decay to zero, after CMAE Alg.\ 1 \\
+\code{sm\_obs\_slice}        & per scenario       & \code{all}, or the verified enemy block \\
+\bottomrule
+\end{tabular}
+
+\newpage
+% ==== OBS LAYOUT ==============================================================
+{\sffamily\bfseries\large 4\quad Observation layout (read from the live environment)\par}
+{\color{rule}\hrule}\vspace{4pt}
+
+\begin{tabular}{@{}l r r r l l@{}}
+\toprule
+\rowcolor{headbg}\textbf{Scenario} & \textbf{Obs.\ dim} & \textbf{Enemies} &
+\textbf{Feat./enemy} & \textbf{Enemy block} & \textbf{Note} \\
+\midrule
+\code{3m}         & 30 & 3 & 5 & \code{4:19} & 3 Marines vs 3 Marines \\
+\code{5m\_vs\_6m} & 55 & 6 & 5 & \code{4:34} & outnumbered; needs focus-fire \\
+\code{3s\_vs\_5z} & 48 & 5 & 6 & \code{4:34} & Protoss shields add a feature; needs kiting \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+{\footnotesize\color{muted} The enemy block spans the same indices on the two hard
+maps for different reasons: six enemies $\times$ five features against five
+enemies $\times$ six. Deriving this by hand as $5\times5$ would have given
+\code{4:29} and silently hashed part of the ally block.}
+
+% ==== DIAGNOSTICS =============================================================
+\vspace{6pt}
+{\sffamily\bfseries\large 5\quad Final diagnostics\par}
+{\color{rule}\hrule}\vspace{4pt}
+
+\begin{tabular}{@{}l r r r r@{}}
+\toprule
+\rowcolor{headbg}\textbf{Run} & \textbf{bonus\_max} & \textbf{spread} &
+\textbf{redundancy} & \textbf{q\_taken\_mean} \\
+\midrule
+\code{3m} all feat.         & 0.0016 & 0.8549 & 0.7207 & 1.3534 \\
+\code{3m} chosen feat.      & 0.0017 & 0.9108 & 0.7795 & 1.3916 \\
+\code{5m\_vs\_6m} all feat.    & 0.0014 & 2.1385 & 0.7553 & 1.0552 \\
+\code{5m\_vs\_6m} chosen feat. & 0.0015 & 2.1804 & 0.7693 & 1.0305 \\
+\code{3s\_vs\_5z} all feat.    & 0.0001 & 0.2304 & 0.7444 & 7.3441 \\
+\code{3s\_vs\_5z} chosen feat. & 0.0001 & 0.2124 & 0.7897 & 7.4152 \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\begin{callout}{infobg}{info}
+\textbf{The small end-of-run bonus is the anneal, not the old bug.} It is read at
+the end of training, where \code{sm\_beta\_anneal\_time} has driven influence to
+zero by design (CMAE Alg.\ 1). Mid-run the bonus reached roughly 9\% of the
+decision spread. In the 19 November runs it was 0.004\% \emph{throughout}.
+\end{callout}
+
+\begin{callout}{badbg}{bad}
+\textbf{\code{sm\_redundancy\_ratio} cannot be compared across these arms.}
+Chosen-features reads \emph{higher} than all-features on every map (0.7795 vs
+0.7207, 0.7693 vs 0.7553, 0.7897 vs 0.7444). A coarser projection produces fewer
+buckets, so a greater share of them are necessarily shared. The metric reflects
+the size of the hash space as much as the behaviour, so it is only valid between
+arms hashing the \emph{same} space. It does not support a claim about reduced
+redundant sampling here.
+\end{callout}
+
+% ==== TIMING ==================================================================
+\vspace{4pt}
+{\sffamily\bfseries\large 6\quad Cost\par}
+{\color{rule}\hrule}\vspace{4pt}
+
+Nine runs concurrently on one 16-core machine, CPU only, 27 GB RAM.
+Peak usage 23 GB; swap never touched.
+
+\begin{tabular}{@{}l l l@{}}
+\toprule
+\rowcolor{headbg}\textbf{Run} & \textbf{Wall time} & \\
+\midrule
+\code{3m} baseline        & 9:47:35  & \\
+\code{3m} all / chosen    & 10:52:03 / 10:52:12 & \\
+\code{3s\_vs\_5z} baseline / all / chosen & 1d 0:21:59 / 1d 1:29:22 / 1d 1:59:39 & \\
+\code{5m\_vs\_6m} baseline / all / chosen & 1d 0:46:20 / 1d 3:22:58 / 1d 3:13:24 & \\
+\midrule
+\textbf{Total elapsed}    & \textbf{$\approx$27 h} & all nine in parallel \\
+\bottomrule
+\end{tabular}
+
+% ==== WHAT NEXT ===============================================================
+\vspace{6pt}
+{\sffamily\bfseries\large 7\quad What this does and does not establish\par}
+{\color{rule}\hrule}\vspace{4pt}
+
+\textbf{Supported by this set:}
+\begin{itemize}[leftmargin=14pt,itemsep=1pt,topsep=2pt]
+\item \pgood{STRONG} \code{use\_rnn=True} is necessary. A 4.7$\times$ change on
+      \code{5m\_vs\_6m} at matched steps is far too large to be seed noise.
+\item \pgood{STRONG} The mechanism is no longer inert: it measurably influences
+      action selection, and arms now differ from one another at all.
+\item \pgood{GOOD} The baseline reproduces and exceeds published QMIX, so the
+      comparison happens in a valid regime.
+\end{itemize}
+
+\textbf{Suggested but not established:}
+\begin{itemize}[leftmargin=14pt,itemsep=1pt,topsep=2pt]
+\item \pwarn{ONE SEED} Chosen features beats baseline on all three maps. The
+      consistent ordering is encouraging; the magnitudes are not yet defensible.
+\item \pwarn{ONE SEED} Restricted-space counting beats hashing everything --
+      the Method chapter's hypothesis. Directionally consistent on all three maps.
+\end{itemize}
+
+\textbf{Not addressed:}
+\begin{itemize}[leftmargin=14pt,itemsep=1pt,topsep=2pt]
+\item \pbad{OPEN} No measurement supports the ``reduces redundant sampling''
+      claim; the diagnostic built for it is not comparable across projections.
+\item \pbad{OPEN} Exploration policy is not decoupled from the target policy
+      (CMAE ablation: 47.7\% $\rightarrow$ 25.4\% without it).
+\item \pbad{OPEN} No temporal commitment (MAVEN's central criticism).
+\end{itemize}
+
+\vspace{4pt}
+\begin{callout}{goodbg}{good}
+\textbf{Next run.} Five seeds on \code{5m\_vs\_6m} and \code{3s\_vs\_5z},
+two scenarios $\times$ three arms $\times$ five seeds, reusing seed 1. That is
+what converts the ordering above into the thesis's central result.
+\end{callout}
+
+% ==== FILES ===================================================================
+\vspace{4pt}
+{\sffamily\bfseries\large 8\quad Files in this folder\par}
+{\color{rule}\hrule}\vspace{4pt}
+
+{\small
+\begin{tabular}{@{}l l@{}}
+\toprule
+\rowcolor{headbg}\textbf{Path} & \textbf{Contents} \\
+\midrule
+\code{report.pdf}            & this document \\
+\code{SUMMARY.md}            & the same findings in plain text \\
+\code{run\_qmix\_local.sh}   & the script that launched all nine runs \\
+\code{logs/*.log}            & full stdout of every run \\
+\code{curves/*.csv}          & \code{t\_env} vs win rate, for plotting \\
+\code{configs/*.yaml}        & \code{qmix}, \code{sc2}, \code{default} exactly as run \\
+\code{mechanism/*.py}        & mechanism source as it ran \\
+\code{qmix\_fixed\_final.png}& the figure above \\
+\bottomrule
+\end{tabular}}
+
+\end{document}

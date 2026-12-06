@@ -1,0 +1,67 @@
+[run] 30 QMIX runs, 15 per node across 2 nodes
+[run] logs: /projects/users/jronald/marl-cluster/logs/qmix_seeds_376
+[run]        1	baseline    5m_vs_6m  -     10050000  1  50000
+[run]        2	allfeat     5m_vs_6m  all   10050000  1  50000
+[run]        3	chosenfeat  5m_vs_6m  4:34  10050000  1  50000
+[run]        4	baseline    5m_vs_6m  -     10050000  2  50000
+[run]        5	allfeat     5m_vs_6m  all   10050000  2  50000
+[run]        6	chosenfeat  5m_vs_6m  4:34  10050000  2  50000
+[run]        7	baseline    5m_vs_6m  -     10050000  3  50000
+[run]        8	allfeat     5m_vs_6m  all   10050000  3  50000
+[run]        9	chosenfeat  5m_vs_6m  4:34  10050000  3  50000
+[run]       10	baseline    5m_vs_6m  -     10050000  4  50000
+[run]       11	allfeat     5m_vs_6m  all   10050000  4  50000
+[run]       12	chosenfeat  5m_vs_6m  4:34  10050000  4  50000
+[run]       13	baseline    5m_vs_6m  -     10050000  5  50000
+[run]       14	allfeat     5m_vs_6m  all   10050000  5  50000
+[run]       15	chosenfeat  5m_vs_6m  4:34  10050000  5  50000
+[run]       16	baseline    3s_vs_5z  -     10050000  1  50000
+[run]       17	allfeat     3s_vs_5z  all   10050000  1  50000
+[run]       18	chosenfeat  3s_vs_5z  4:34  10050000  1  50000
+[run]       19	baseline    3s_vs_5z  -     10050000  2  50000
+[run]       20	allfeat     3s_vs_5z  all   10050000  2  50000
+[run]       21	chosenfeat  3s_vs_5z  4:34  10050000  2  50000
+[run]       22	baseline    3s_vs_5z  -     10050000  3  50000
+[run]       23	allfeat     3s_vs_5z  all   10050000  3  50000
+[run]       24	chosenfeat  3s_vs_5z  4:34  10050000  3  50000
+[run]       25	baseline    3s_vs_5z  -     10050000  4  50000
+[run]       26	allfeat     3s_vs_5z  all   10050000  4  50000
+[run]       27	chosenfeat  3s_vs_5z  4:34  10050000  4  50000
+[run]       28	baseline    3s_vs_5z  -     10050000  5  50000
+[run]       29	allfeat     3s_vs_5z  all   10050000  5  50000
+[run]       30	chosenfeat  3s_vs_5z  4:34  10050000  5  50000
+[worker] node=legend procid=0 handling runs 1..15
+[worker] node=willow procid=1 handling runs 16..30
+[worker] launching 5m_vs_6m_baseline_s1
+[worker] launching 3s_vs_5z_baseline_s1
+[worker] launching 5m_vs_6m_allfeat_s1
+[worker] launching 3s_vs_5z_allfeat_s1
+[worker] launching 5m_vs_6m_chosenfeat_s1
+[worker] launching 3s_vs_5z_chosenfeat_s1
+[worker] launching 5m_vs_6m_baseline_s2
+[worker] launching 3s_vs_5z_baseline_s2
+[worker] launching 5m_vs_6m_allfeat_s2
+[worker] launching 3s_vs_5z_allfeat_s2
+[worker] launching 5m_vs_6m_chosenfeat_s2
+[worker] launching 3s_vs_5z_chosenfeat_s2
+[worker] launching 5m_vs_6m_baseline_s3
+[worker] launching 3s_vs_5z_baseline_s3
+[worker] launching 5m_vs_6m_allfeat_s3
+[worker] launching 3s_vs_5z_allfeat_s3
+[worker] launching 5m_vs_6m_chosenfeat_s3
+[worker] launching 3s_vs_5z_chosenfeat_s3
+[worker] launching 5m_vs_6m_baseline_s4
+[worker] launching 3s_vs_5z_baseline_s4
+[worker] launching 5m_vs_6m_allfeat_s4
+[worker] launching 3s_vs_5z_allfeat_s4
+[worker] launching 5m_vs_6m_chosenfeat_s4
+[worker] launching 3s_vs_5z_chosenfeat_s4
+[worker] launching 5m_vs_6m_baseline_s5
+[worker] launching 3s_vs_5z_baseline_s5
+[worker] launching 5m_vs_6m_allfeat_s5
+[worker] launching 3s_vs_5z_allfeat_s5
+[worker] launching 5m_vs_6m_chosenfeat_s5
+[worker] launching 3s_vs_5z_chosenfeat_s5
+[worker] node=willow finished its 15 runs
+[worker] node=legend finished its 15 runs
+[run] all QMIX seed runs finished

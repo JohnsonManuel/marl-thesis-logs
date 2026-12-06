@@ -1,0 +1,1313 @@
+[INFO 19:35:59] pymarl Running command 'my_main'
+[INFO 19:35:59] pymarl Started run with ID "5"
+[DEBUG 19:35:59] pymarl Starting Heartbeat
+[DEBUG 19:35:59] my_main Started
+[INFO 19:35:59] my_main Experiment Parameters:
+[INFO 19:35:59] my_main 
+
+{   'action_selector': 'soft_policies',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'pi_logits',
+    'batch_size': 10,
+    'batch_size_run': 10,
+    'buffer_cpu_only': True,
+    'buffer_size': 10,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'critic_type': 'cv_critic',
+    'entropy_coef': 0.001,
+    'env': 'sc2',
+    'env_args': {   'continuing_episode': False,
+                    'debug': False,
+                    'difficulty': '7',
+                    'game_version': None,
+                    'heuristic_ai': False,
+                    'heuristic_rest': False,
+                    'map_name': '5m_vs_6m',
+                    'move_amount': 2,
+                    'obs_all_health': True,
+                    'obs_instead_of_state': False,
+                    'obs_last_action': False,
+                    'obs_own_health': True,
+                    'obs_pathing_grid': False,
+                    'obs_terrain_height': False,
+                    'obs_timestep_number': False,
+                    'replay_dir': '',
+                    'replay_prefix': '',
+                    'reward_death_value': 10,
+                    'reward_defeat': 0,
+                    'reward_negative_scale': 0.5,
+                    'reward_only_positive': True,
+                    'reward_scale': True,
+                    'reward_scale_rate': 20,
+                    'reward_sparse': False,
+                    'reward_win': 200,
+                    'seed': 1,
+                    'state_last_action': False,
+                    'state_timestep_number': False,
+                    'step_mul': 8},
+    'epochs': 4,
+    'eps_clip': 0.2,
+    'evaluate': False,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 128,
+    'hypergroup': None,
+    'label': 'default_label',
+    'learner': 'ppo_learner',
+    'learner_log_interval': 10000,
+    'load_step': 0,
+    'local_results_path': '/projects/users/jronald/marl-cluster/results/5m_vs_6m_allfeat_s1_10050000',
+    'log_interval': 50000,
+    'lr': 0.0003,
+    'mac': 'basic_mac',
+    'mask_before_softmax': True,
+    'name': 'mappo',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'q_nstep': 5,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'parallel',
+    'runner_log_interval': 10000,
+    'save_model': True,
+    'save_model_interval': 1000000,
+    'save_replay': False,
+    'seed': 1,
+    'sm_active_selection': True,
+    'sm_beta_anneal_time': 10050000,
+    'sm_bonus_coef': 0.05,
+    'sm_bonus_scaling': 'relative',
+    'sm_combine': 'minimum',
+    'sm_count_mode': 'per_agent',
+    'sm_discretization': 0.25,
+    'sm_hash_dim': 16,
+    'sm_hash_seed': 0,
+    'sm_obs_slice': 'all',
+    'sm_select_beta': 0.1,
+    'standardise_returns': True,
+    'standardise_rewards': True,
+    't_max': 10050000,
+    'target_update_interval_or_tau': 0.01,
+    'test_greedy': True,
+    'test_interval': 20000,
+    'test_nepisode': 30,
+    'use_cuda': True,
+    'use_rnn': True,
+    'use_shared_memory': False,
+    'use_tensorboard': False,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+[INFO 19:35:59] my_main Shared exploration memory ENABLED [ACTIVE directed-selection (beta=0.1, per-agent counts combined by 'minimum')] (SimHash hash_dim=16).
+[INFO 19:36:00] my_main Beginning training for 10050000 timesteps
+[INFO 19:36:00] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 34159 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-z5b3amrn/
+[INFO 19:36:00] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 43657 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-o_qe_vyc/
+[INFO 19:36:00] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 39151 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-zfuciy73/
+[INFO 19:36:00] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 44137 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-wmb9nymi/
+[INFO 19:36:00] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 33149 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-98xvwodo/
+[INFO 19:36:00] absl Connecting to: ws://127.0.0.1:34159/sc2api, attempt: 0, running: True
+[INFO 19:36:00] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 40465 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-1tem4tu3/
+[INFO 19:36:00] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 35513 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-5evxug6j/
+[INFO 19:36:00] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 38689 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-k5_qb0xv/
+[INFO 19:36:00] absl Connecting to: ws://127.0.0.1:43657/sc2api, attempt: 0, running: True
+[INFO 19:36:00] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 43779 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-ohjgk1ce/
+[INFO 19:36:00] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 33571 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-qt4uz2tc/
+[INFO 19:36:00] absl Connecting to: ws://127.0.0.1:33149/sc2api, attempt: 0, running: True
+[INFO 19:36:00] absl Connecting to: ws://127.0.0.1:39151/sc2api, attempt: 0, running: True
+[INFO 19:36:00] absl Connecting to: ws://127.0.0.1:44137/sc2api, attempt: 0, running: True
+[INFO 19:36:00] absl Connecting to: ws://127.0.0.1:40465/sc2api, attempt: 0, running: True
+[INFO 19:36:00] absl Connecting to: ws://127.0.0.1:35513/sc2api, attempt: 0, running: True
+[INFO 19:36:00] absl Connecting to: ws://127.0.0.1:38689/sc2api, attempt: 0, running: True
+[INFO 19:36:00] absl Connecting to: ws://127.0.0.1:33571/sc2api, attempt: 0, running: True
+[INFO 19:36:00] absl Connecting to: ws://127.0.0.1:43779/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 40465 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-1tem4tu3/'
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 35513 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-5evxug6j/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 34159 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-z5b3amrn/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 39151 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-zfuciy73/'
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 38689 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-k5_qb0xv/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 44137 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-wmb9nymi/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 43657 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-o_qe_vyc/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 33149 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-98xvwodo/'
+Starting up...
+Starting up...
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 33571 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-qt4uz2tc/'
+Starting up...
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 43779 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-ohjgk1ce/'
+Starting up...
+Starting up...
+Starting up...
+Startup Phase 1 complete
+Startup Phase 1 complete
+Starting up...
+Startup Phase 1 complete
+Starting up...
+Starting up...
+Starting up...
+Startup Phase 1 complete
+Startup Phase 1 complete
+Startup Phase 1 complete
+Startup Phase 1 complete
+Startup Phase 1 complete
+Startup Phase 1 complete
+Startup Phase 1 complete
+[INFO 19:36:01] absl Connecting to: ws://127.0.0.1:34159/sc2api, attempt: 1, running: True
+[INFO 19:36:01] absl Connecting to: ws://127.0.0.1:43657/sc2api, attempt: 1, running: True
+[INFO 19:36:01] absl Connecting to: ws://127.0.0.1:39151/sc2api, attempt: 1, running: True
+[INFO 19:36:01] absl Connecting to: ws://127.0.0.1:35513/sc2api, attempt: 1, running: True
+[INFO 19:36:01] absl Connecting to: ws://127.0.0.1:33149/sc2api, attempt: 1, running: True
+[INFO 19:36:01] absl Connecting to: ws://127.0.0.1:40465/sc2api, attempt: 1, running: True
+[INFO 19:36:01] absl Connecting to: ws://127.0.0.1:38689/sc2api, attempt: 1, running: True
+[INFO 19:36:01] absl Connecting to: ws://127.0.0.1:43779/sc2api, attempt: 1, running: True
+[INFO 19:36:01] absl Connecting to: ws://127.0.0.1:33571/sc2api, attempt: 1, running: True
+[INFO 19:36:01] absl Connecting to: ws://127.0.0.1:44137/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:34159
+Listening on: 127.0.0.1:40465
+Listening on: 127.0.0.1:33571
+Listening on: 127.0.0.1:38689
+Listening on: 127.0.0.1:43779
+Listening on: 127.0.0.1:44137
+Startup Phase 3 complete. Ready for commands.
+Startup Phase 3 complete. Ready for commands.
+Startup Phase 3 complete. Ready for commands.
+Startup Phase 3 complete. Ready for commands.
+Startup Phase 3 complete. Ready for commands.
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:35513
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:39151
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:33149
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:43657
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:36:02] absl Connecting to: ws://127.0.0.1:34159/sc2api, attempt: 2, running: True
+[INFO 19:36:02] absl Connecting to: ws://127.0.0.1:43657/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:45830 accepted
+ReadyHandler: 127.0.0.1:45830 ready
+ConnectHandler: Request from 127.0.0.1:56186 accepted
+ReadyHandler: 127.0.0.1:56186 ready
+[INFO 19:36:02] absl Connecting to: ws://127.0.0.1:39151/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:40814 accepted
+ReadyHandler: 127.0.0.1:40814 ready
+[INFO 19:36:02] absl Connecting to: ws://127.0.0.1:33149/sc2api, attempt: 2, running: True
+[INFO 19:36:02] absl Connecting to: ws://127.0.0.1:35513/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:48596 accepted
+ReadyHandler: 127.0.0.1:48596 ready
+ConnectHandler: Request from 127.0.0.1:40792 accepted
+ReadyHandler: 127.0.0.1:40792 ready
+[INFO 19:36:02] absl Connecting to: ws://127.0.0.1:40465/sc2api, attempt: 2, running: True
+[INFO 19:36:02] absl Connecting to: ws://127.0.0.1:38689/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:35238 accepted
+ReadyHandler: 127.0.0.1:35238 ready
+ConnectHandler: Request from 127.0.0.1:52236 accepted
+ReadyHandler: 127.0.0.1:52236 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+[INFO 19:36:02] absl Connecting to: ws://127.0.0.1:43779/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:33828 accepted
+ReadyHandler: 127.0.0.1:33828 ready
+[INFO 19:36:02] absl Connecting to: ws://127.0.0.1:33571/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:42178 accepted
+ReadyHandler: 127.0.0.1:42178 ready
+[INFO 19:36:02] absl Connecting to: ws://127.0.0.1:44137/sc2api, attempt: 2, running: True
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+ConnectHandler: Request from 127.0.0.1:38308 accepted
+ReadyHandler: 127.0.0.1:38308 ready
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Next launch phase started: 2
+Next launch phase started: 3
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Sending ResponseJoinGame
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:93: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  target["filled"][slices] = 1
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:105: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  self._check_safe_view(v, target[k][_slices])
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:106: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  target[k][_slices] = v.view_as(target[k][_slices])
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:110: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  v = target[k][_slices]
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:113: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  target[new_k][_slices] = v.view_as(target[new_k][_slices])
+[INFO 19:36:07] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=156 records=888]
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:152: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  new_data.transition_data[k] = v[item]
+[INFO 19:36:07] my_main t_env: 313 / 10050000
+[INFO 19:36:07] my_main Estimated time left: 56 minutes, 57 seconds. Time passed: 6 seconds
+[INFO 19:36:08] my_main Saving models to /projects/users/jronald/marl-cluster/results/5m_vs_6m_allfeat_s1_10050000/models/mappo_seed1_5m_vs_6m_2026-11-19 19:35:59.436948/313
+[INFO 19:36:18] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=581 records=38546]
+[INFO 19:36:28] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=647 records=76602]
+[INFO 19:36:28] my_main t_env: 20370 / 10050000
+[INFO 19:36:28] my_main Estimated time left: 2 hours, 55 minutes, 40 seconds. Time passed: 27 seconds
+[INFO 19:36:39] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=696 records=114789]
+[INFO 19:36:48] my_main t_env: 40387 / 10050000
+[INFO 19:36:48] my_main Estimated time left: 2 hours, 46 minutes, 18 seconds. Time passed: 47 seconds
+[INFO 19:36:49] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=730 records=152922]
+[INFO 19:36:58] my_main Recent Stats | t_env:      50081 | Episode:     2710
+advantage_mean:            0.0976	agent_grad_norm:           0.0810	battle_won_mean:           0.0000	critic_grad_norm:          0.9612
+critic_loss:               0.5968	dead_allies_mean:          4.9800	dead_enemies_mean:         1.4127	ep_length_mean:           20.9058
+pg_loss:                  -0.1000	pi_max:                    0.7954	q_taken_mean:              0.1745	return_mean:               5.1406
+return_std:                0.9317	sm_action_buckets:       562.0000	sm_action_records:       76749.4000	sm_agent0_buckets:       361.8000
+sm_agent1_buckets:       274.0000	sm_agent2_buckets:       341.4000	sm_agent3_buckets:       298.2000	sm_agent4_buckets:       251.8000
+sm_anneal_scale:           0.9980	sm_bonus_max:              0.6966	sm_decision_spread:        7.0415	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.5957	sm_shared_buckets:       352.2000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:               0.2721	td_error_abs:              0.5126	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    1.5333	test_ep_length_mean:      21.3889	test_return_mean:          5.0415
+test_return_std:           0.6529	
+[INFO 19:36:59] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=748 records=190698]
+[INFO 19:37:08] my_main t_env: 60508 / 10050000
+[INFO 19:37:08] my_main Estimated time left: 2 hours, 45 minutes, 49 seconds. Time passed: 1 minutes, 7 seconds
+[INFO 19:37:09] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=767 records=228221]
+[INFO 19:37:19] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=782 records=266328]
+[INFO 19:37:29] my_main t_env: 80677 / 10050000
+[INFO 19:37:29] my_main Estimated time left: 2 hours, 45 minutes, 37 seconds. Time passed: 1 minutes, 28 seconds
+[INFO 19:37:29] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=797 records=304003]
+[INFO 19:37:39] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=815 records=341815]
+[INFO 19:37:48] my_main Recent Stats | t_env:     100240 | Episode:     5350
+advantage_mean:           -0.0239	agent_grad_norm:           0.0396	battle_won_mean:           0.0000	critic_grad_norm:          0.6699
+critic_loss:               0.1001	dead_allies_mean:          5.0000	dead_enemies_mean:         2.3140	ep_length_mean:           18.9958
+pg_loss:                   0.0234	pi_max:                    0.9210	q_taken_mean:             -0.3248	return_mean:               6.8916
+return_std:                0.8813	sm_action_buckets:       781.8000	sm_action_records:       266213.0000	sm_agent0_buckets:       503.4000
+sm_agent1_buckets:       352.0000	sm_agent2_buckets:       540.0000	sm_agent3_buckets:       387.6000	sm_agent4_buckets:       374.8000
+sm_anneal_scale:           0.9930	sm_bonus_max:              1.0547	sm_decision_spread:       10.6307	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.6449	sm_shared_buckets:       504.2000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.3487	td_error_abs:              0.2476	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    1.8000	test_ep_length_mean:      20.3733	test_return_mean:          5.7343
+test_return_std:           0.6736	
+[INFO 19:37:49] my_main t_env: 100807 / 10050000
+[INFO 19:37:49] my_main Estimated time left: 2 hours, 46 minutes, 40 seconds. Time passed: 1 minutes, 48 seconds
+[INFO 19:37:49] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=828 records=379820]
+[INFO 19:37:59] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=847 records=418178]
+[INFO 19:38:09] my_main t_env: 120957 / 10050000
+[INFO 19:38:09] my_main Estimated time left: 2 hours, 47 minutes, 35 seconds. Time passed: 2 minutes, 8 seconds
+[INFO 19:38:10] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=861 records=456401]
+[INFO 19:38:20] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=882 records=494959]
+[INFO 19:38:30] my_main t_env: 141091 / 10050000
+[INFO 19:38:30] my_main Estimated time left: 2 hours, 48 minutes, 36 seconds. Time passed: 2 minutes, 29 seconds
+[INFO 19:38:30] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=900 records=532890]
+[INFO 19:38:39] my_main Recent Stats | t_env:     150308 | Episode:     7980
+advantage_mean:           -0.0129	agent_grad_norm:           0.0320	battle_won_mean:           0.0023	critic_grad_norm:          0.5992
+critic_loss:               0.0891	dead_allies_mean:          4.9955	dead_enemies_mean:         2.3698	ep_length_mean:           19.0049
+pg_loss:                   0.0123	pi_max:                    0.9148	q_taken_mean:             -0.5308	return_mean:               7.0417
+return_std:                1.0751	sm_action_buckets:       863.6000	sm_action_records:       456449.6000	sm_agent0_buckets:       549.4000
+sm_agent1_buckets:       375.0000	sm_agent2_buckets:       626.6000	sm_agent3_buckets:       402.8000	sm_agent4_buckets:       441.6000
+sm_anneal_scale:           0.9880	sm_bonus_max:              1.2119	sm_decision_spread:       12.2781	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.6550	sm_shared_buckets:       565.8000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.5437	td_error_abs:              0.2374	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.3600	test_ep_length_mean:      19.0400	test_return_mean:          6.9238
+test_return_std:           0.8415	
+[INFO 19:38:40] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=911 records=570361]
+[INFO 19:38:50] my_main t_env: 161136 / 10050000
+[INFO 19:38:50] my_main Estimated time left: 2 hours, 44 minutes, 9 seconds. Time passed: 2 minutes, 49 seconds
+[INFO 19:38:50] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=925 records=606864]
+[INFO 19:39:00] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=938 records=643096]
+[INFO 19:39:09] my_main t_env: 181139 / 10050000
+[INFO 19:39:09] my_main Estimated time left: 2 hours, 41 minutes, 23 seconds. Time passed: 3 minutes, 8 seconds
+[INFO 19:39:10] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=948 records=679616]
+[INFO 19:39:20] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=953 records=716137]
+[INFO 19:39:29] my_main Recent Stats | t_env:     200488 | Episode:    10580
+advantage_mean:           -0.0039	agent_grad_norm:           0.0265	battle_won_mean:           0.0000	critic_grad_norm:          0.4292
+critic_loss:               0.0702	dead_allies_mean:          5.0000	dead_enemies_mean:         2.3388	ep_length_mean:           19.3646
+pg_loss:                   0.0036	pi_max:                    0.9424	q_taken_mean:             -0.5503	return_mean:               6.7845
+return_std:                0.7937	sm_action_buckets:       935.0000	sm_action_records:       643214.8000	sm_agent0_buckets:       620.8000
+sm_agent1_buckets:       437.4000	sm_agent2_buckets:       673.4000	sm_agent3_buckets:       412.6000	sm_agent4_buckets:       538.6000
+sm_anneal_scale:           0.9829	sm_bonus_max:              1.4395	sm_decision_spread:       14.6548	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.6803	sm_shared_buckets:       636.2000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.5542	td_error_abs:              0.2109	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.4000	test_ep_length_mean:      19.2467	test_return_mean:          6.8815
+test_return_std:           0.8325	
+[INFO 19:39:29] my_main t_env: 201232 / 10050000
+[INFO 19:39:29] my_main Estimated time left: 2 hours, 43 minutes, 59 seconds. Time passed: 3 minutes, 28 seconds
+[INFO 19:39:30] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=965 records=753860]
+[INFO 19:39:40] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=978 records=791687]
+[INFO 19:39:49] my_main t_env: 221285 / 10050000
+[INFO 19:39:49] my_main Estimated time left: 2 hours, 42 minutes, 30 seconds. Time passed: 3 minutes, 48 seconds
+[INFO 19:39:50] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=994 records=829077]
+[INFO 19:40:00] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1000 records=866648]
+[INFO 19:40:09] my_main t_env: 241464 / 10050000
+[INFO 19:40:09] my_main Estimated time left: 2 hours, 41 minutes, 36 seconds. Time passed: 4 minutes, 8 seconds
+[INFO 19:40:10] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1010 records=904397]
+[INFO 19:40:18] my_main Recent Stats | t_env:     250528 | Episode:    13220
+advantage_mean:           -0.0030	agent_grad_norm:           0.0309	battle_won_mean:           0.0000	critic_grad_norm:          0.3561
+critic_loss:               0.0724	dead_allies_mean:          5.0000	dead_enemies_mean:         2.1882	ep_length_mean:           18.9549
+pg_loss:                   0.0025	pi_max:                    0.9016	q_taken_mean:             -0.3941	return_mean:               6.8757
+return_std:                0.7423	sm_action_buckets:       989.4000	sm_action_records:       829133.8000	sm_agent0_buckets:       683.0000
+sm_agent1_buckets:       479.4000	sm_agent2_buckets:       680.2000	sm_agent3_buckets:       416.2000	sm_agent4_buckets:       619.6000
+sm_anneal_scale:           0.9779	sm_bonus_max:              1.4743	sm_decision_spread:       15.0880	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7005	sm_shared_buckets:       693.2000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.3971	td_error_abs:              0.2147	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.2400	test_ep_length_mean:      19.0867	test_return_mean:          6.7683
+test_return_std:           0.6949	
+[INFO 19:40:20] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1017 records=942801]
+[INFO 19:40:29] my_main t_env: 261641 / 10050000
+[INFO 19:40:29] my_main Estimated time left: 2 hours, 43 minutes, 35 seconds. Time passed: 4 minutes, 29 seconds
+[INFO 19:40:31] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1023 records=980454]
+[INFO 19:40:41] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1034 records=1018287]
+[INFO 19:40:50] my_main t_env: 281812 / 10050000
+[INFO 19:40:50] my_main Estimated time left: 2 hours, 43 minutes, 59 seconds. Time passed: 4 minutes, 49 seconds
+[INFO 19:40:51] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1052 records=1056993]
+[INFO 19:41:01] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1062 records=1096417]
+[INFO 19:41:09] my_main Recent Stats | t_env:     300595 | Episode:    15890
+advantage_mean:           -0.0055	agent_grad_norm:           0.0321	battle_won_mean:           0.0004	critic_grad_norm:          0.3900
+critic_loss:               0.0656	dead_allies_mean:          4.9996	dead_enemies_mean:         2.2632	ep_length_mean:           18.8217
+pg_loss:                   0.0051	pi_max:                    0.9241	q_taken_mean:             -0.3010	return_mean:               7.0459
+return_std:                0.8532	sm_action_buckets:       1037.6000	sm_action_records:       1018990.4000	sm_agent0_buckets:       728.2000
+sm_agent1_buckets:       515.8000	sm_agent2_buckets:       702.0000	sm_agent3_buckets:       427.8000	sm_agent4_buckets:       669.8000
+sm_anneal_scale:           0.9729	sm_bonus_max:              1.5708	sm_decision_spread:       16.1580	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7159	sm_shared_buckets:       742.8000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.3066	td_error_abs:              0.2021	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.1867	test_ep_length_mean:      18.7733	test_return_mean:          6.8584
+test_return_std:           0.7207	
+[INFO 19:41:10] my_main t_env: 301907 / 10050000
+[INFO 19:41:10] my_main Estimated time left: 2 hours, 46 minutes, 17 seconds. Time passed: 5 minutes, 9 seconds
+[INFO 19:41:12] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1075 records=1136601]
+[INFO 19:41:22] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1086 records=1176325]
+[INFO 19:41:31] my_main t_env: 321961 / 10050000
+[INFO 19:41:31] my_main Estimated time left: 2 hours, 45 minutes, 1 seconds. Time passed: 5 minutes, 30 seconds
+[INFO 19:41:32] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1106 records=1215977]
+[INFO 19:41:42] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1129 records=1255496]
+[INFO 19:41:51] my_main t_env: 341976 / 10050000
+[INFO 19:41:51] my_main Estimated time left: 2 hours, 44 minutes, 1 seconds. Time passed: 5 minutes, 50 seconds
+[INFO 19:41:53] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1144 records=1294557]
+[INFO 19:42:00] my_main Recent Stats | t_env:     350734 | Episode:    18570
+advantage_mean:           -0.0407	agent_grad_norm:           0.0461	battle_won_mean:           0.0004	critic_grad_norm:          0.7819
+critic_loss:               0.0977	dead_allies_mean:          4.9989	dead_enemies_mean:         2.3486	ep_length_mean:           18.6733
+pg_loss:                   0.0401	pi_max:                    0.9317	q_taken_mean:             -0.2171	return_mean:               7.1778
+return_std:                0.9294	sm_action_buckets:       1108.0000	sm_action_records:       1215791.2000	sm_agent0_buckets:       777.6000
+sm_agent1_buckets:       537.8000	sm_agent2_buckets:       772.2000	sm_agent3_buckets:       457.8000	sm_agent4_buckets:       715.0000
+sm_anneal_scale:           0.9679	sm_bonus_max:              1.6109	sm_decision_spread:       16.6568	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7110	sm_shared_buckets:       787.8000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.2578	td_error_abs:              0.2443	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.2533	test_ep_length_mean:      18.7200	test_return_mean:          7.0707
+test_return_std:           0.9058	
+[INFO 19:42:03] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1161 records=1334272]
+[INFO 19:42:12] my_main t_env: 362093 / 10050000
+[INFO 19:42:12] my_main Estimated time left: 2 hours, 45 minutes, 52 seconds. Time passed: 6 minutes, 11 seconds
+[INFO 19:42:13] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1167 records=1373909]
+[INFO 19:42:24] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1171 records=1413528]
+[INFO 19:42:32] my_main t_env: 382210 / 10050000
+[INFO 19:42:32] my_main Estimated time left: 2 hours, 43 minutes, 18 seconds. Time passed: 6 minutes, 31 seconds
+[INFO 19:42:34] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1174 records=1452878]
+[INFO 19:42:44] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1181 records=1492168]
+[INFO 19:42:51] my_main Recent Stats | t_env:     400875 | Episode:    21230
+advantage_mean:            0.0102	agent_grad_norm:           0.0397	battle_won_mean:           0.0004	critic_grad_norm:          0.5542
+critic_loss:               0.0936	dead_allies_mean:          4.9992	dead_enemies_mean:         2.4108	ep_length_mean:           18.8377
+pg_loss:                  -0.0108	pi_max:                    0.9367	q_taken_mean:             -0.2405	return_mean:               7.2718
+return_std:                0.9611	sm_action_buckets:       1170.8000	sm_action_records:       1413351.0000	sm_agent0_buckets:       819.4000
+sm_agent1_buckets:       555.8000	sm_agent2_buckets:       839.4000	sm_agent3_buckets:       478.8000	sm_agent4_buckets:       753.6000
+sm_anneal_scale:           0.9628	sm_bonus_max:              1.5675	sm_decision_spread:       16.2839	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7099	sm_shared_buckets:       831.2000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.2303	td_error_abs:              0.2432	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.3267	test_ep_length_mean:      18.7800	test_return_mean:          7.2833
+test_return_std:           1.0062	
+[INFO 19:42:53] my_main t_env: 402392 / 10050000
+[INFO 19:42:53] my_main Estimated time left: 2 hours, 43 minutes, 45 seconds. Time passed: 6 minutes, 52 seconds
+[INFO 19:42:55] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1186 records=1531911]
+[INFO 19:43:05] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1194 records=1571787]
+[INFO 19:43:14] my_main t_env: 422532 / 10050000
+[INFO 19:43:14] my_main Estimated time left: 2 hours, 46 minutes, 45 seconds. Time passed: 7 minutes, 13 seconds
+[INFO 19:43:16] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1202 records=1611611]
+[INFO 19:43:26] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1211 records=1651647]
+[INFO 19:43:34] my_main t_env: 442639 / 10050000
+[INFO 19:43:34] my_main Estimated time left: 2 hours, 44 minutes, 20 seconds. Time passed: 7 minutes, 33 seconds
+[INFO 19:43:36] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1221 records=1691527]
+[INFO 19:43:43] my_main Recent Stats | t_env:     450910 | Episode:    23910
+advantage_mean:            0.0319	agent_grad_norm:           0.0383	battle_won_mean:           0.0011	critic_grad_norm:          0.6114
+critic_loss:               0.0880	dead_allies_mean:          4.9970	dead_enemies_mean:         2.3841	ep_length_mean:           18.6574
+pg_loss:                  -0.0325	pi_max:                    0.9354	q_taken_mean:             -0.2295	return_mean:               7.3002
+return_std:                1.0310	sm_action_buckets:       1202.8000	sm_action_records:       1611696.6000	sm_agent0_buckets:       843.2000
+sm_agent1_buckets:       563.4000	sm_agent2_buckets:       877.2000	sm_agent3_buckets:       486.2000	sm_agent4_buckets:       773.0000
+sm_anneal_scale:           0.9578	sm_bonus_max:              1.5657	sm_decision_spread:       16.3536	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7161	sm_shared_buckets:       861.4000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.1976	td_error_abs:              0.2301	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.4467	test_ep_length_mean:      18.7467	test_return_mean:          7.4161
+test_return_std:           0.9904	
+[INFO 19:43:46] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1230 records=1730713]
+[INFO 19:43:55] my_main t_env: 462668 / 10050000
+[INFO 19:43:55] my_main Estimated time left: 2 hours, 44 minutes, 12 seconds. Time passed: 7 minutes, 54 seconds
+[INFO 19:43:57] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1234 records=1770143]
+[INFO 19:44:07] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1243 records=1809984]
+[INFO 19:44:15] my_main t_env: 482802 / 10050000
+[INFO 19:44:15] my_main Estimated time left: 2 hours, 41 minutes, 59 seconds. Time passed: 8 minutes, 14 seconds
+[INFO 19:44:17] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1250 records=1850315]
+[INFO 19:44:28] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1255 records=1890142]
+[INFO 19:44:34] my_main Recent Stats | t_env:     501044 | Episode:    26590
+advantage_mean:           -0.0166	agent_grad_norm:           0.0317	battle_won_mean:           0.0004	critic_grad_norm:          0.4724
+critic_loss:               0.0901	dead_allies_mean:          4.9996	dead_enemies_mean:         2.4034	ep_length_mean:           18.7186
+pg_loss:                   0.0163	pi_max:                    0.9467	q_taken_mean:             -0.3369	return_mean:               7.2927
+return_std:                1.0042	sm_action_buckets:       1242.4000	sm_action_records:       1810259.4000	sm_agent0_buckets:       869.0000
+sm_agent1_buckets:       572.4000	sm_agent2_buckets:       916.6000	sm_agent3_buckets:       499.0000	sm_agent4_buckets:       788.2000
+sm_anneal_scale:           0.9528	sm_bonus_max:              1.6141	sm_decision_spread:       16.9496	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7175	sm_shared_buckets:       891.4000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.3535	td_error_abs:              0.2347	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.4867	test_ep_length_mean:      18.8400	test_return_mean:          7.3935
+test_return_std:           0.9455	
+[INFO 19:44:36] my_main t_env: 502914 / 10050000
+[INFO 19:44:36] my_main Estimated time left: 2 hours, 42 minutes, 38 seconds. Time passed: 8 minutes, 35 seconds
+[INFO 19:44:38] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1259 records=1930239]
+[INFO 19:44:48] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1267 records=1970046]
+[INFO 19:44:56] my_main t_env: 523020 / 10050000
+[INFO 19:44:56] my_main Estimated time left: 2 hours, 43 minutes, 5 seconds. Time passed: 8 minutes, 56 seconds
+[INFO 19:44:59] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1271 records=2009837]
+[INFO 19:45:09] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1278 records=2049558]
+[INFO 19:45:17] my_main t_env: 543055 / 10050000
+[INFO 19:45:17] my_main Estimated time left: 2 hours, 42 minutes, 32 seconds. Time passed: 9 minutes, 16 seconds
+[INFO 19:45:19] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1280 records=2089879]
+[INFO 19:45:26] my_main Recent Stats | t_env:     551187 | Episode:    29290
+advantage_mean:           -0.0109	agent_grad_norm:           0.0333	battle_won_mean:           0.0007	critic_grad_norm:          0.7895
+critic_loss:               0.0941	dead_allies_mean:          4.9981	dead_enemies_mean:         2.3712	ep_length_mean:           18.6056
+pg_loss:                   0.0104	pi_max:                    0.9330	q_taken_mean:             -0.3089	return_mean:               7.2807
+return_std:                0.9999	sm_action_buckets:       1271.0000	sm_action_records:       2009911.8000	sm_agent0_buckets:       890.4000
+sm_agent1_buckets:       584.0000	sm_agent2_buckets:       946.0000	sm_agent3_buckets:       506.4000	sm_agent4_buckets:       801.8000
+sm_anneal_scale:           0.9478	sm_bonus_max:              1.6325	sm_decision_spread:       17.2330	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7176	sm_shared_buckets:       912.0000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.3199	td_error_abs:              0.2385	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.4933	test_ep_length_mean:      18.9333	test_return_mean:          7.4073
+test_return_std:           0.9022	
+[INFO 19:45:30] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1283 records=2130510]
+[INFO 19:45:38] my_main t_env: 563197 / 10050000
+[INFO 19:45:38] my_main Estimated time left: 2 hours, 43 minutes, 2 seconds. Time passed: 9 minutes, 37 seconds
+[INFO 19:45:40] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1287 records=2170987]
+[INFO 19:45:51] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1289 records=2210871]
+[INFO 19:45:58] my_main t_env: 583220 / 10050000
+[INFO 19:45:58] my_main Estimated time left: 2 hours, 42 minutes, 28 seconds. Time passed: 9 minutes, 57 seconds
+[INFO 19:46:01] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1294 records=2250968]
+[INFO 19:46:11] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1300 records=2291076]
+[INFO 19:46:17] my_main Recent Stats | t_env:     601279 | Episode:    31980
+advantage_mean:            0.0226	agent_grad_norm:           0.0232	battle_won_mean:           0.0015	critic_grad_norm:          0.4259
+critic_loss:               0.0756	dead_allies_mean:          4.9971	dead_enemies_mean:         2.4251	ep_length_mean:           18.6107
+pg_loss:                  -0.0230	pi_max:                    0.9459	q_taken_mean:             -0.3987	return_mean:               7.3245
+return_std:                1.0686	sm_action_buckets:       1290.6000	sm_action_records:       2210882.4000	sm_agent0_buckets:       902.4000
+sm_agent1_buckets:       590.0000	sm_agent2_buckets:       965.2000	sm_agent3_buckets:       513.8000	sm_agent4_buckets:       817.0000
+sm_anneal_scale:           0.9428	sm_bonus_max:              1.6596	sm_decision_spread:       17.6071	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7161	sm_shared_buckets:       924.2000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.3761	td_error_abs:              0.2138	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.4600	test_ep_length_mean:      18.7600	test_return_mean:          7.3728
+test_return_std:           0.8489	
+[INFO 19:46:19] my_main t_env: 603332 / 10050000
+[INFO 19:46:19] my_main Estimated time left: 2 hours, 42 minutes, 37 seconds. Time passed: 10 minutes, 18 seconds
+[INFO 19:46:22] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1309 records=2331171]
+[INFO 19:46:32] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1310 records=2371394]
+[INFO 19:46:40] my_main t_env: 623369 / 10050000
+[INFO 19:46:40] my_main Estimated time left: 2 hours, 42 minutes, 56 seconds. Time passed: 10 minutes, 39 seconds
+[INFO 19:46:43] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1316 records=2411340]
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:56186 disconnected
+ResponseThread: No connection, dropping the response.
+[INFO 19:46:44] absl Shutdown gracefully.
+[INFO 19:46:44] absl Shutdown with return code: -15
+[INFO 19:46:44] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 38755 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-yqd1kwff/
+[INFO 19:46:44] absl Connecting to: ws://127.0.0.1:38755/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 38755 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-yqd1kwff/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:46:45] absl Connecting to: ws://127.0.0.1:38755/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:38755
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:46:46] absl Connecting to: ws://127.0.0.1:38755/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:60934 accepted
+ReadyHandler: 127.0.0.1:60934 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:45830 disconnected
+[INFO 19:46:49] absl Shutdown gracefully.
+[INFO 19:46:49] absl Shutdown with return code: -15
+[INFO 19:46:49] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 39439 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-r2_86ef8/
+[INFO 19:46:49] absl Connecting to: ws://127.0.0.1:39439/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 39439 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-r2_86ef8/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:46:50] absl Connecting to: ws://127.0.0.1:39439/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:39439
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:46:51] absl Connecting to: ws://127.0.0.1:39439/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:42586 accepted
+ReadyHandler: 127.0.0.1:42586 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:52236 disconnected
+[INFO 19:46:54] absl Shutdown gracefully.
+[INFO 19:46:54] absl Shutdown with return code: -15
+[INFO 19:46:54] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 40481 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-fl7_uv98/
+[INFO 19:46:54] absl Connecting to: ws://127.0.0.1:40481/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 40481 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-fl7_uv98/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:46:55] absl Connecting to: ws://127.0.0.1:40481/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:40481
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:46:56] absl Connecting to: ws://127.0.0.1:40481/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:53714 accepted
+ReadyHandler: 127.0.0.1:53714 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:42178 disconnected
+[INFO 19:46:58] absl Shutdown gracefully.
+[INFO 19:46:58] absl Shutdown with return code: -15
+[INFO 19:46:58] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 38093 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-tet6u8m6/
+[INFO 19:46:58] absl Connecting to: ws://127.0.0.1:38093/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 38093 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-tet6u8m6/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:46:59] absl Connecting to: ws://127.0.0.1:38093/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:38093
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:47:00] absl Connecting to: ws://127.0.0.1:38093/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:56830 accepted
+ReadyHandler: 127.0.0.1:56830 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:35238 disconnected
+[INFO 19:47:03] absl Shutdown gracefully.
+[INFO 19:47:03] absl Shutdown with return code: -15
+[INFO 19:47:03] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 36443 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-73zk9jk5/
+[INFO 19:47:03] absl Connecting to: ws://127.0.0.1:36443/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 36443 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-73zk9jk5/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:47:04] absl Connecting to: ws://127.0.0.1:36443/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:36443
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:47:05] absl Connecting to: ws://127.0.0.1:36443/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:58282 accepted
+ReadyHandler: 127.0.0.1:58282 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:40814 disconnected
+[INFO 19:47:08] absl Shutdown gracefully.
+[INFO 19:47:08] absl Shutdown with return code: -15
+[INFO 19:47:08] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 34949 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-p2yfnjyt/
+[INFO 19:47:08] absl Connecting to: ws://127.0.0.1:34949/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 34949 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-p2yfnjyt/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:47:09] absl Connecting to: ws://127.0.0.1:34949/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:34949
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:47:10] absl Connecting to: ws://127.0.0.1:34949/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:60410 accepted
+ReadyHandler: 127.0.0.1:60410 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:48596 disconnected
+[INFO 19:47:13] absl Shutdown gracefully.
+[INFO 19:47:13] absl Shutdown with return code: -15
+[INFO 19:47:13] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 37175 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-376ufyfm/
+[INFO 19:47:13] absl Connecting to: ws://127.0.0.1:37175/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 37175 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-376ufyfm/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:47:14] absl Connecting to: ws://127.0.0.1:37175/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:37175
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:47:15] absl Connecting to: ws://127.0.0.1:37175/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:45026 accepted
+ReadyHandler: 127.0.0.1:45026 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:33828 disconnected
+[INFO 19:47:17] absl Shutdown gracefully.
+[INFO 19:47:17] absl Shutdown with return code: -15
+[INFO 19:47:17] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 38279 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-yquat5ce/
+[INFO 19:47:17] absl Connecting to: ws://127.0.0.1:38279/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 38279 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-yquat5ce/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:47:18] absl Connecting to: ws://127.0.0.1:38279/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:38279
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:47:19] absl Connecting to: ws://127.0.0.1:38279/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:45728 accepted
+ReadyHandler: 127.0.0.1:45728 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:40792 disconnected
+[INFO 19:47:22] absl Shutdown gracefully.
+[INFO 19:47:22] absl Shutdown with return code: -15
+[INFO 19:47:22] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 34409 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-w4x3whh3/
+[INFO 19:47:22] absl Connecting to: ws://127.0.0.1:34409/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 34409 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-w4x3whh3/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:47:23] absl Connecting to: ws://127.0.0.1:34409/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:34409
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:47:24] absl Connecting to: ws://127.0.0.1:34409/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:54162 accepted
+ReadyHandler: 127.0.0.1:54162 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:38308 disconnected
+[INFO 19:47:28] absl Shutdown gracefully.
+[INFO 19:47:28] absl Shutdown with return code: -15
+[INFO 19:47:28] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 44109 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-jyp1kwar/
+[INFO 19:47:28] absl Connecting to: ws://127.0.0.1:44109/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 44109 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-jyp1kwar/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:47:29] absl Connecting to: ws://127.0.0.1:44109/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:44109
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:47:30] absl Connecting to: ws://127.0.0.1:44109/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:37158 accepted
+ReadyHandler: 127.0.0.1:37158 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 19:47:38] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1322 records=2451190]
+[INFO 19:47:46] my_main t_env: 643391 / 10050000
+[INFO 19:47:46] my_main Estimated time left: 8 hours, 36 minutes, 58 seconds. Time passed: 11 minutes, 45 seconds
+[INFO 19:47:49] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1324 records=2491443]
+[INFO 19:47:54] my_main Recent Stats | t_env:     651399 | Episode:    34660
+advantage_mean:            0.0038	agent_grad_norm:           0.0347	battle_won_mean:           0.0004	critic_grad_norm:          0.7706
+critic_loss:               0.0886	dead_allies_mean:          4.9807	dead_enemies_mean:         2.3730	ep_length_mean:           18.6811
+pg_loss:                  -0.0043	pi_max:                    0.9360	q_taken_mean:             -0.4629	return_mean:               7.3278
+return_std:                1.0247	sm_action_buckets:       1316.2000	sm_action_records:       2411307.6000	sm_agent0_buckets:       924.4000
+sm_agent1_buckets:       593.0000	sm_agent2_buckets:       983.8000	sm_agent3_buckets:       522.2000	sm_agent4_buckets:       830.6000
+sm_anneal_scale:           0.9377	sm_bonus_max:              1.6391	sm_decision_spread:       17.4833	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7152	sm_shared_buckets:       941.4000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.4591	td_error_abs:              0.2360	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.4467	test_ep_length_mean:      18.7467	test_return_mean:          7.3844
+test_return_std:           0.9886	
+[INFO 19:47:59] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1325 records=2531491]
+[INFO 19:48:07] my_main t_env: 663487 / 10050000
+[INFO 19:48:07] my_main Estimated time left: 2 hours, 40 minutes, 42 seconds. Time passed: 12 minutes, 6 seconds
+[INFO 19:48:10] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1328 records=2571736]
+[INFO 19:48:20] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1338 records=2612507]
+[INFO 19:48:27] my_main t_env: 683580 / 10050000
+[INFO 19:48:27] my_main Estimated time left: 2 hours, 40 minutes, 12 seconds. Time passed: 12 minutes, 26 seconds
+[INFO 19:48:31] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1346 records=2652766]
+[INFO 19:48:41] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1348 records=2692894]
+[INFO 19:48:46] my_main Recent Stats | t_env:     701419 | Episode:    37350
+advantage_mean:           -0.0144	agent_grad_norm:           0.0313	battle_won_mean:           0.0007	critic_grad_norm:          0.3433
+critic_loss:               0.0755	dead_allies_mean:          4.9985	dead_enemies_mean:         2.3876	ep_length_mean:           18.6052
+pg_loss:                   0.0139	pi_max:                    0.9438	q_taken_mean:             -0.5012	return_mean:               7.3568
+return_std:                0.9986	sm_action_buckets:       1337.0000	sm_action_records:       2612278.8000	sm_agent0_buckets:       943.6000
+sm_agent1_buckets:       598.0000	sm_agent2_buckets:       1001.6000	sm_agent3_buckets:       530.8000	sm_agent4_buckets:       850.4000
+sm_anneal_scale:           0.9327	sm_bonus_max:              1.6528	sm_decision_spread:       17.7272	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7194	sm_shared_buckets:       961.8000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.5156	td_error_abs:              0.2208	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.4000	test_ep_length_mean:      18.6933	test_return_mean:          7.3464
+test_return_std:           0.9804	
+[INFO 19:48:48] my_main t_env: 703686 / 10050000
+[INFO 19:48:48] my_main Estimated time left: 2 hours, 39 minutes, 57 seconds. Time passed: 12 minutes, 47 seconds
+[INFO 19:48:51] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1349 records=2733324]
+[INFO 19:49:01] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1352 records=2773420]
+[INFO 19:49:08] my_main t_env: 723775 / 10050000
+[INFO 19:49:08] my_main Estimated time left: 2 hours, 38 minutes, 52 seconds. Time passed: 13 minutes, 8 seconds
+[INFO 19:49:12] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1357 records=2813625]
+[INFO 19:49:22] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1358 records=2853935]
+[INFO 19:49:29] my_main t_env: 743793 / 10050000
+[INFO 19:49:29] my_main Estimated time left: 2 hours, 38 minutes, 45 seconds. Time passed: 13 minutes, 28 seconds
+[INFO 19:49:32] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1358 records=2894440]
+[INFO 19:49:37] my_main Recent Stats | t_env:     751444 | Episode:    40030
+advantage_mean:            0.0086	agent_grad_norm:           0.0540	battle_won_mean:           0.0007	critic_grad_norm:          0.7323
+critic_loss:               0.1355	dead_allies_mean:          4.9981	dead_enemies_mean:         2.4137	ep_length_mean:           18.6756
+pg_loss:                  -0.0093	pi_max:                    0.9516	q_taken_mean:             -0.7263	return_mean:               7.3929
+return_std:                0.9932	sm_action_buckets:       1354.8000	sm_action_records:       2813748.8000	sm_agent0_buckets:       961.2000
+sm_agent1_buckets:       606.0000	sm_agent2_buckets:       1025.4000	sm_agent3_buckets:       540.0000	sm_agent4_buckets:       870.0000
+sm_anneal_scale:           0.9277	sm_bonus_max:              1.6373	sm_decision_spread:       17.6502	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7306	sm_shared_buckets:       989.8000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.7177	td_error_abs:              0.2857	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.3400	test_ep_length_mean:      18.4733	test_return_mean:          7.2898
+test_return_std:           0.7866	
+[INFO 19:49:43] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1365 records=2934895]
+[INFO 19:49:49] my_main t_env: 763820 / 10050000
+[INFO 19:49:49] my_main Estimated time left: 2 hours, 38 minutes, 39 seconds. Time passed: 13 minutes, 49 seconds
+[INFO 19:49:53] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1365 records=2975206]
+[INFO 19:50:03] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1365 records=3015706]
+[INFO 19:50:10] my_main t_env: 783968 / 10050000
+[INFO 19:50:10] my_main Estimated time left: 2 hours, 38 minutes, 6 seconds. Time passed: 14 minutes, 9 seconds
+[INFO 19:50:14] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1371 records=3055903]
+[INFO 19:50:24] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1376 records=3096500]
+[INFO 19:50:28] my_main Recent Stats | t_env:     801450 | Episode:    42730
+advantage_mean:           -0.0006	agent_grad_norm:           0.0531	battle_won_mean:           0.0015	critic_grad_norm:          0.8250
+critic_loss:               0.2398	dead_allies_mean:          4.9978	dead_enemies_mean:         2.3434	ep_length_mean:           18.5440
+pg_loss:                  -0.0006	pi_max:                    0.9498	q_taken_mean:             -0.9759	return_mean:               7.3491
+return_std:                1.0247	sm_action_buckets:       1368.4000	sm_action_records:       3015642.0000	sm_agent0_buckets:       973.0000
+sm_agent1_buckets:       612.2000	sm_agent2_buckets:       1046.8000	sm_agent3_buckets:       554.2000	sm_agent4_buckets:       880.2000
+sm_anneal_scale:           0.9227	sm_bonus_max:              1.6077	sm_decision_spread:       17.4353	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7333	sm_shared_buckets:       1003.4000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -0.9765	td_error_abs:              0.3610	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.4533	test_ep_length_mean:      18.6733	test_return_mean:          7.3982
+test_return_std:           0.8355	
+[INFO 19:50:31] my_main t_env: 804047 / 10050000
+[INFO 19:50:31] my_main Estimated time left: 2 hours, 38 minutes, 0 seconds. Time passed: 14 minutes, 30 seconds
+[INFO 19:50:35] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1380 records=3137146]
+[INFO 19:50:45] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1384 records=3177445]
+[INFO 19:50:52] my_main t_env: 824230 / 10050000
+[INFO 19:50:52] my_main Estimated time left: 2 hours, 41 minutes, 12 seconds. Time passed: 14 minutes, 51 seconds
+[INFO 19:50:56] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1387 records=3217894]
+[INFO 19:51:06] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1393 records=3258260]
+[INFO 19:51:13] my_main t_env: 844407 / 10050000
+[INFO 19:51:13] my_main Estimated time left: 2 hours, 37 minutes, 31 seconds. Time passed: 15 minutes, 12 seconds
+[INFO 19:51:16] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1401 records=3298297]
+[INFO 19:51:20] my_main Recent Stats | t_env:     851574 | Episode:    45470
+advantage_mean:            0.1488	agent_grad_norm:           0.0643	battle_won_mean:           0.0007	critic_grad_norm:          2.5379
+critic_loss:               0.6217	dead_allies_mean:          4.9985	dead_enemies_mean:         2.1597	ep_length_mean:           18.3159
+pg_loss:                  -0.1496	pi_max:                    0.9493	q_taken_mean:             -1.4056	return_mean:               7.1574
+return_std:                0.9380	sm_action_buckets:       1389.0000	sm_action_records:       3217808.4000	sm_agent0_buckets:       987.0000
+sm_agent1_buckets:       621.8000	sm_agent2_buckets:       1074.0000	sm_agent3_buckets:       563.4000	sm_agent4_buckets:       891.6000
+sm_anneal_scale:           0.9177	sm_bonus_max:              1.5877	sm_decision_spread:       17.3032	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7326	sm_shared_buckets:       1017.6000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -1.2568	td_error_abs:              0.5239	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.3333	test_ep_length_mean:      18.5200	test_return_mean:          7.3167
+test_return_std:           0.8651	
+[INFO 19:51:27] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1409 records=3338852]
+[INFO 19:51:33] my_main t_env: 864591 / 10050000
+[INFO 19:51:33] my_main Estimated time left: 2 hours, 37 minutes, 40 seconds. Time passed: 15 minutes, 32 seconds
+[INFO 19:51:37] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1413 records=3378760]
+[INFO 19:51:47] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1419 records=3416844]
+[INFO 19:51:54] my_main t_env: 884720 / 10050000
+[INFO 19:51:54] my_main Estimated time left: 2 hours, 33 minutes, 30 seconds. Time passed: 15 minutes, 53 seconds
+[INFO 19:51:58] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1424 records=3455588]
+[INFO 19:52:08] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1429 records=3494148]
+[INFO 19:52:11] my_main Recent Stats | t_env:     901728 | Episode:    48160
+advantage_mean:            0.0097	agent_grad_norm:           0.0872	battle_won_mean:           0.0004	critic_grad_norm:          3.4384
+critic_loss:               1.1536	dead_allies_mean:          4.9996	dead_enemies_mean:         2.2386	ep_length_mean:           18.6116
+pg_loss:                  -0.0112	pi_max:                    0.9570	q_taken_mean:             -2.4100	return_mean:               7.0288
+return_std:                0.8447	sm_action_buckets:       1418.8000	sm_action_records:       3416838.4000	sm_agent0_buckets:       1004.4000
+sm_agent1_buckets:       632.4000	sm_agent2_buckets:       1103.0000	sm_agent3_buckets:       582.0000	sm_agent4_buckets:       903.0000
+sm_anneal_scale:           0.9126	sm_bonus_max:              1.5412	sm_decision_spread:       16.8992	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7291	sm_shared_buckets:       1034.4000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -2.4003	td_error_abs:              0.6484	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.2000	test_ep_length_mean:      18.3867	test_return_mean:          7.2075
+test_return_std:           0.9063	
+[INFO 19:52:14] my_main t_env: 904813 / 10050000
+[INFO 19:52:14] my_main Estimated time left: 2 hours, 33 minutes, 49 seconds. Time passed: 16 minutes, 13 seconds
+[INFO 19:52:18] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1436 records=3533440]
+[INFO 19:52:28] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1443 records=3573147]
+[INFO 19:52:34] my_main t_env: 924850 / 10050000
+[INFO 19:52:34] my_main Estimated time left: 2 hours, 36 minutes, 14 seconds. Time passed: 16 minutes, 33 seconds
+[INFO 19:52:39] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1446 records=3612852]
+[INFO 19:52:49] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1450 records=3652889]
+[INFO 19:52:55] my_main t_env: 944959 / 10050000
+[INFO 19:52:55] my_main Estimated time left: 2 hours, 34 minutes, 59 seconds. Time passed: 16 minutes, 54 seconds
+[INFO 19:52:59] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1453 records=3692935]
+[INFO 19:53:02] my_main Recent Stats | t_env:     951764 | Episode:    50930
+advantage_mean:           -0.0317	agent_grad_norm:           0.1566	battle_won_mean:           0.0004	critic_grad_norm:          8.0639
+critic_loss:               2.5837	dead_allies_mean:          4.9996	dead_enemies_mean:         2.0910	ep_length_mean:           18.1007
+pg_loss:                   0.0280	pi_max:                    0.9517	q_taken_mean:             -3.2580	return_mean:               6.8664
+return_std:                0.9102	sm_action_buckets:       1445.6000	sm_action_records:       3613052.6000	sm_agent0_buckets:       1017.4000
+sm_agent1_buckets:       639.4000	sm_agent2_buckets:       1137.0000	sm_agent3_buckets:       592.2000	sm_agent4_buckets:       912.8000
+sm_anneal_scale:           0.9076	sm_bonus_max:              1.5595	sm_decision_spread:       17.1846	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7256	sm_shared_buckets:       1049.0000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -3.2897	td_error_abs:              1.0053	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.1267	test_ep_length_mean:      18.2800	test_return_mean:          6.9935
+test_return_std:           0.8601	
+[INFO 19:53:10] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1459 records=3732535]
+[INFO 19:53:16] my_main t_env: 965117 / 10050000
+[INFO 19:53:16] my_main Estimated time left: 2 hours, 36 minutes, 29 seconds. Time passed: 17 minutes, 15 seconds
+[INFO 19:53:20] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1463 records=3772392]
+[INFO 19:53:30] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1465 records=3812621]
+[INFO 19:53:37] my_main t_env: 985277 / 10050000
+[INFO 19:53:37] my_main Estimated time left: 2 hours, 35 minutes, 12 seconds. Time passed: 17 minutes, 36 seconds
+[INFO 19:53:41] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1465 records=3851853]
+[INFO 19:53:51] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1470 records=3891100]
+[INFO 19:53:52] my_main Saving models to /projects/users/jronald/marl-cluster/results/5m_vs_6m_allfeat_s1_10050000/models/mappo_seed1_5m_vs_6m_2026-11-19 19:35:59.436948/1000359
+[INFO 19:53:53] my_main Recent Stats | t_env:    1001768 | Episode:    53730
+advantage_mean:            0.1284	agent_grad_norm:           0.2706	battle_won_mean:           0.0000	critic_grad_norm:         11.5359
+critic_loss:               5.5797	dead_allies_mean:          5.0000	dead_enemies_mean:         1.9126	ep_length_mean:           17.8690
+pg_loss:                  -0.1305	pi_max:                    0.9505	q_taken_mean:             -5.5972	return_mean:               6.6949
+return_std:                0.7437	sm_action_buckets:       1464.4000	sm_action_records:       3812100.2000	sm_agent0_buckets:       1025.2000
+sm_agent1_buckets:       648.0000	sm_agent2_buckets:       1163.8000	sm_agent3_buckets:       604.4000	sm_agent4_buckets:       924.8000
+sm_anneal_scale:           0.9026	sm_bonus_max:              1.5595	sm_decision_spread:       17.2782	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7277	sm_shared_buckets:       1065.6000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -5.4688	td_error_abs:              1.4534	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    2.0133	test_ep_length_mean:      18.0467	test_return_mean:          6.7869
+test_return_std:           0.7515	
+[INFO 19:53:57] my_main t_env: 1005449 / 10050000
+[INFO 19:53:57] my_main Estimated time left: 2 hours, 34 minutes, 8 seconds. Time passed: 17 minutes, 56 seconds
+[INFO 19:54:02] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1483 records=3930445]
+[INFO 19:54:12] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1495 records=3969771]
+[INFO 19:54:18] my_main t_env: 1025507 / 10050000
+[INFO 19:54:18] my_main Estimated time left: 2 hours, 35 minutes, 5 seconds. Time passed: 18 minutes, 17 seconds
+[INFO 19:54:22] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1508 records=4008760]
+[INFO 19:54:32] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1514 records=4047700]
+[INFO 19:54:38] my_main t_env: 1045644 / 10050000
+[INFO 19:54:38] my_main Estimated time left: 2 hours, 30 minutes, 50 seconds. Time passed: 18 minutes, 37 seconds
+[INFO 19:54:42] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1521 records=4084168]
+[INFO 19:54:44] my_main Recent Stats | t_env:    1051882 | Episode:    56570
+advantage_mean:            0.2898	agent_grad_norm:           0.4635	battle_won_mean:           0.0000	critic_grad_norm:         42.7144
+critic_loss:              16.6320	dead_allies_mean:          5.0000	dead_enemies_mean:         1.1495	ep_length_mean:           17.5884
+pg_loss:                  -0.3002	pi_max:                    0.9161	q_taken_mean:             -8.6751	return_mean:               5.6693
+return_std:                0.7599	sm_action_buckets:       1504.2000	sm_action_records:       4008168.8000	sm_agent0_buckets:       1056.2000
+sm_agent1_buckets:       669.6000	sm_agent2_buckets:       1209.6000	sm_agent3_buckets:       616.6000	sm_agent4_buckets:       930.4000
+sm_anneal_scale:           0.8976	sm_bonus_max:              1.4577	sm_decision_spread:       16.2713	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7250	sm_shared_buckets:       1090.6000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:              -8.3853	td_error_abs:              2.4124	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    1.3733	test_ep_length_mean:      17.6667	test_return_mean:          5.8707
+test_return_std:           0.6495	
+[INFO 19:54:52] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1523 records=4120198]
+[INFO 19:54:57] my_main t_env: 1065681 / 10050000
+[INFO 19:54:57] my_main Estimated time left: 2 hours, 23 minutes, 55 seconds. Time passed: 18 minutes, 56 seconds
+[INFO 19:55:02] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1526 records=4156622]
+[INFO 19:55:11] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1528 records=4192243]
+[INFO 19:55:17] my_main t_env: 1085793 / 10050000
+[INFO 19:55:17] my_main Estimated time left: 2 hours, 25 minutes, 26 seconds. Time passed: 19 minutes, 16 seconds
+[INFO 19:55:21] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1529 records=4228613]
+[INFO 19:55:31] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1533 records=4265248]
+[INFO 19:55:33] my_main Recent Stats | t_env:    1101973 | Episode:    59450
+advantage_mean:            0.9079	agent_grad_norm:           1.0316	battle_won_mean:           0.0000	critic_grad_norm:         85.6845
+critic_loss:              30.4192	dead_allies_mean:          5.0000	dead_enemies_mean:         0.1600	ep_length_mean:           17.5040
+pg_loss:                  -0.9202	pi_max:                    0.8824	q_taken_mean:            -16.1353	return_mean:               2.9974
+return_std:                0.6523	sm_action_buckets:       1527.8000	sm_action_records:       4192584.8000	sm_agent0_buckets:       1089.0000
+sm_agent1_buckets:       705.4000	sm_agent2_buckets:       1230.6000	sm_agent3_buckets:       629.2000	sm_agent4_buckets:       932.0000
+sm_anneal_scale:           0.8926	sm_bonus_max:              1.4094	sm_decision_spread:       15.7926	sm_mean_bonus:             0.0000
+sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.7305	sm_shared_buckets:       1116.0000	sm_total_visits:           0.0000
+sm_unique_ratio:           0.0000	target_mean:             -15.2274	td_error_abs:              3.1378	test_battle_won_mean:      0.0000
+test_dead_allies_mean:     5.0000	test_dead_enemies_mean:    0.7600	test_ep_length_mean:      17.2733	test_return_mean:          4.6445
+test_return_std:           0.6794	
+[INFO 19:55:37] my_main t_env: 1105885 / 10050000
+[INFO 19:55:37] my_main Estimated time left: 2 hours, 27 minutes, 43 seconds. Time passed: 19 minutes, 36 seconds
+[INFO 19:55:41] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1534 records=4301637]
+[INFO 19:55:51] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1536 records=4337892]
+[INFO 19:55:56] my_main t_env: 1125973 / 10050000
+[INFO 19:55:56] my_main Estimated time left: 2 hours, 24 minutes, 9 seconds. Time passed: 19 minutes, 55 seconds
+[INFO 19:56:01] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1538 records=4375100]
+[INFO 19:56:11] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1541 records=4413190]
+[INFO 19:56:16] my_main t_env: 1146107 / 10050000
+[INFO 19:56:16] my_main Estimated time left: 2 hours, 25 minutes, 21 seconds. Time passed: 20 minutes, 15 seconds
+[INFO 19:56:21] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=1543 records=4450442]

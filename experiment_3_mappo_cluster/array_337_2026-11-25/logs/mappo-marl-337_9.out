@@ -1,0 +1,3 @@
+[run] array task 9
+[run] arm=chosenfeat map=3s_vs_5z slice=4:34 steps=10050000 seed=1 test_interval=20000
+[run] host=willow

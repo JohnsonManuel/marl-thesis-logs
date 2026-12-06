@@ -1,0 +1,11 @@
+[backup] phase=single  runs=9  concurrent=9  cores=1  Thu Dec  3 12:27:58 AM UTC 2026
+[launch] 1/9 3m_baseline_s1  steps=4050000 slice=-
+[launch] 2/9 3m_allfeat_s1  steps=4050000 slice=all
+[launch] 3/9 3m_chosenfeat_s1  steps=4050000 slice=4:19
+[launch] 4/9 5m_vs_6m_baseline_s1  steps=10050000 slice=-
+[launch] 5/9 5m_vs_6m_allfeat_s1  steps=10050000 slice=all
+[launch] 6/9 5m_vs_6m_chosenfeat_s1  steps=10050000 slice=4:34
+[launch] 7/9 3s_vs_5z_baseline_s1  steps=10050000 slice=-
+[launch] 8/9 3s_vs_5z_allfeat_s1  steps=10050000 slice=all
+[launch] 9/9 3s_vs_5z_chosenfeat_s1  steps=10050000 slice=4:34
+[backup] phase=single finished  Fri Dec  4 12:27:33 AM UTC 2026

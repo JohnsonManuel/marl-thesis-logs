@@ -1,0 +1,4 @@
+nohup: ignoring input
+[iql] Wed Dec  2 02:32:21 PM CET 2026  6 runs, up to 6 concurrent
+[launch] 3m_baseline_s1  steps=4050000  slice=-
+[launch] 3m_chosenfeat_s1  steps=4050000  slice=4:19

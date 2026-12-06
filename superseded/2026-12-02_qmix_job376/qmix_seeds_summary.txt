@@ -1,0 +1,47 @@
+=== job 376  Wed Dec  2 09:37:00 AM UTC 2026 ===
+376           COMPLETED      0:0   19:55:26            
+
+=== config ===
+     1	baseline    5m_vs_6m  -     10050000  1  50000
+     2	allfeat     5m_vs_6m  all   10050000  1  50000
+     3	chosenfeat  5m_vs_6m  4:34  10050000  1  50000
+     4	baseline    5m_vs_6m  -     10050000  2  50000
+     5	allfeat     5m_vs_6m  all   10050000  2  50000
+     6	chosenfeat  5m_vs_6m  4:34  10050000  2  50000
+     7	baseline    5m_vs_6m  -     10050000  3  50000
+     8	allfeat     5m_vs_6m  all   10050000  3  50000
+     9	chosenfeat  5m_vs_6m  4:34  10050000  3  50000
+    10	baseline    5m_vs_6m  -     10050000  4  50000
+    11	allfeat     5m_vs_6m  all   10050000  4  50000
+    12	chosenfeat  5m_vs_6m  4:34  10050000  4  50000
+    13	baseline    5m_vs_6m  -     10050000  5  50000
+    14	allfeat     5m_vs_6m  all   10050000  5  50000
+    15	chosenfeat  5m_vs_6m  4:34  10050000  5  50000
+    16	baseline    3s_vs_5z  -     10050000  1  50000
+    17	allfeat     3s_vs_5z  all   10050000  1  50000
+    18	chosenfeat  3s_vs_5z  4:34  10050000  1  50000
+    19	baseline    3s_vs_5z  -     10050000  2  50000
+    20	allfeat     3s_vs_5z  all   10050000  2  50000
+    21	chosenfeat  3s_vs_5z  4:34  10050000  2  50000
+    22	baseline    3s_vs_5z  -     10050000  3  50000
+    23	allfeat     3s_vs_5z  all   10050000  3  50000
+    24	chosenfeat  3s_vs_5z  4:34  10050000  3  50000
+    25	baseline    3s_vs_5z  -     10050000  4  50000
+    26	allfeat     3s_vs_5z  all   10050000  4  50000
+    27	chosenfeat  3s_vs_5z  4:34  10050000  4  50000
+    28	baseline    3s_vs_5z  -     10050000  5  50000
+    29	allfeat     3s_vs_5z  all   10050000  5  50000
+    30	chosenfeat  3s_vs_5z  4:34  10050000  5  50000
+
+log dir: /projects/users/jronald/marl-cluster/logs/qmix_seeds_376
+
+MAP         ARM         SEEDS    MEAN      STD       per-seed
+5m_vs_6m    baseline    5        0.5885    0.0917     0.4825 0.6638 0.5225 0.6988 0.5750
+5m_vs_6m    allfeat     5        0.7046    0.0957     0.5750 0.8038 0.7306 0.6388 0.7750
+5m_vs_6m    chosenfeat  5        0.6909    0.0505     0.7550 0.6231 0.6844 0.7225 0.6694
+3s_vs_5z    baseline    5        0.0000    0.0000     0.0000 0.0000 0.0000 0.0000 0.0000
+3s_vs_5z    allfeat     5        0.0000    0.0000     0.0000 0.0000 0.0000 0.0000 0.0000
+3s_vs_5z    chosenfeat  5        0.0000    0.0000     0.0000 0.0000 0.0000 0.0000 0.0000
+
+completed: 30/30
+tracebacks: 0

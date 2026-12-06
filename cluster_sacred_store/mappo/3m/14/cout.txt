@@ -1,0 +1,1021 @@
+[INFO 11:53:31] pymarl Running command 'my_main'
+[INFO 11:53:31] pymarl Started run with ID "14"
+[DEBUG 11:53:31] pymarl Starting Heartbeat
+[DEBUG 11:53:31] my_main Started
+[INFO 11:53:31] my_main Experiment Parameters:
+[INFO 11:53:31] my_main 
+
+{   'action_selector': 'soft_policies',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'pi_logits',
+    'batch_size': 10,
+    'batch_size_run': 10,
+    'buffer_cpu_only': True,
+    'buffer_size': 10,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'critic_type': 'cv_critic',
+    'entropy_coef': 0.001,
+    'env': 'sc2',
+    'env_args': {   'continuing_episode': False,
+                    'debug': False,
+                    'difficulty': '7',
+                    'game_version': None,
+                    'heuristic_ai': False,
+                    'heuristic_rest': False,
+                    'map_name': '3m',
+                    'move_amount': 2,
+                    'obs_all_health': True,
+                    'obs_instead_of_state': False,
+                    'obs_last_action': False,
+                    'obs_own_health': True,
+                    'obs_pathing_grid': False,
+                    'obs_terrain_height': False,
+                    'obs_timestep_number': False,
+                    'replay_dir': '',
+                    'replay_prefix': '',
+                    'reward_death_value': 10,
+                    'reward_defeat': 0,
+                    'reward_negative_scale': 0.5,
+                    'reward_only_positive': True,
+                    'reward_scale': True,
+                    'reward_scale_rate': 20,
+                    'reward_sparse': False,
+                    'reward_win': 200,
+                    'seed': 1,
+                    'state_last_action': False,
+                    'state_timestep_number': False,
+                    'step_mul': 8},
+    'epochs': 4,
+    'eps_clip': 0.2,
+    'evaluate': False,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 128,
+    'hypergroup': None,
+    'label': 'default_label',
+    'learner': 'ppo_learner',
+    'learner_log_interval': 10000,
+    'load_step': 0,
+    'local_results_path': 'results',
+    'log_interval': 10000,
+    'lr': 0.0003,
+    'mac': 'basic_mac',
+    'mask_before_softmax': True,
+    'name': 'mappo',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'q_nstep': 5,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'parallel',
+    'runner_log_interval': 10000,
+    'save_model': False,
+    'save_model_interval': 50000,
+    'save_replay': False,
+    'seed': 1,
+    'sm_active_selection': True,
+    'sm_beta_anneal_time': 30000,
+    'sm_bonus_coef': 0.05,
+    'sm_bonus_scaling': 'relative',
+    'sm_combine': 'minimum',
+    'sm_count_mode': 'per_agent',
+    'sm_discretization': 0.25,
+    'sm_hash_dim': 16,
+    'sm_hash_seed': 0,
+    'sm_obs_slice': '4:19',
+    'sm_select_beta': 0.1,
+    'standardise_returns': True,
+    'standardise_rewards': True,
+    't_max': 30000,
+    'target_update_interval_or_tau': 0.01,
+    'test_greedy': True,
+    'test_interval': 10000,
+    'test_nepisode': 10,
+    'trackio_project': 'marl-shared-memory-smoke',
+    'trackio_space_id': 'JohnsonManuel/marl-shared-memory',
+    'use_cuda': True,
+    'use_rnn': True,
+    'use_shared_memory': False,
+    'use_tensorboard': False,
+    'use_trackio': True,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+[DEBUG 11:53:33] httpcore2.connection connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=3 socket_options=None
+[DEBUG 11:53:33] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x76940ae78350>
+[DEBUG 11:53:33] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x76940afeb4d0> server_hostname='huggingface.co' timeout=3
+[DEBUG 11:53:33] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x76940b93b380>
+[DEBUG 11:53:33] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:33] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:33] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:33 GMT'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"228c-MPfUgQNqAfDVf5bXCrX67/4qQ5w"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc3d-6d541d51350812fc569061d2;e8ce26ba-1037-4531-8ea6-19c45c56925c'), (b'RateLimit', b'"api";r=499;t=210'), (b'RateLimit-Policy', b'"fixed window";"api";q=500;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'aJZLI9Y79jZ5EJLzaJD5klskaa8XA9v8zfdmbcVPGFa0WTmLQN-vNw=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:33] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:33] httpcore2.http11 response_closed.started
+[DEBUG 11:53:33] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:33] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:33] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:33] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:33 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc3d-2a9873996b641de443162f54;28e28c16-c112-4b91-beb1-ef813e98b711'), (b'RateLimit', b'"api";r=996;t=38'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'E84QpRnyL6AFa0NUlprb0jbwOOWAzx2QLHEGTLRES5hLH1J6oJO0Bw=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:33] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:33] httpcore2.http11 response_closed.started
+[DEBUG 11:53:33] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:33] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:33] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:33] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:33 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc3d-6c5cca34425df84a098fd58f;9c2cfd54-6430-458b-95f8-6610909daf2f'), (b'RateLimit', b'"api";r=995;t=38'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'yubAzqgCYVTVEBVz36dgqZ34rDd4IbfV2diS7U0Efp3p_HhmndssoQ=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:33] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:33] httpcore2.http11 response_closed.started
+[DEBUG 11:53:33] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:33] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:33] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:33] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:33 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc3d-0dc5be16513619184bf71086;5207d7a0-0c0b-4095-a263-6edd6282249c'), (b'RateLimit', b'"api";r=994;t=38'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'fAn20C7fZ848nWB5nTk3D08XdOraXNKHjClntKW6IfG36XdlrHtDNA=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:33] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:33] httpcore2.http11 response_closed.started
+[DEBUG 11:53:33] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:33] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:33] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:33] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:33 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc3d-5398c8cc027813967c43eb9b;e39c950a-d865-49fe-9802-48cc88cf6875'), (b'RateLimit', b'"api";r=993;t=38'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'cvmCocoSw198uk4i_0C4q6wbp-RdSPzzwH0ghGAuFfAETZnf1jKs2w=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:33] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:33] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:33] httpcore2.http11 response_closed.started
+[DEBUG 11:53:33] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:33] httpcore2.http11 send_request_headers.started request=<Request [b'POST']>
+[DEBUG 11:53:33] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:33] httpcore2.http11 send_request_body.started request=<Request [b'POST']>
+[DEBUG 11:53:33] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:33] httpcore2.http11 receive_response_headers.started request=<Request [b'POST']>
+[DEBUG 11:53:34] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 402, b'Payment Required', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'172'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:33 GMT'), (b'ETag', b'W/"ac-50Q/oO2dcNBlKryoi+VTHKaAUZk"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc3d-111b2a3d1f23517d275489e5;8b56d48f-7a60-49e5-bf7e-199ed319e04f'), (b'RateLimit', b'"api";r=992;t=38'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Message', b'Static Spaces are free for everyone, but hosting Gradio and Docker Spaces on free cpu-basic requires a PRO subscription. Subscribe at https://huggingface.co/pro'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'_xPR5NVb_crAyPmsk0jRr8OJ7FiTsbZ321pYxIuobVwkQiuT3EfpVQ=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:34] httpcore2.http11 receive_response_body.started request=<Request [b'POST']>
+[DEBUG 11:53:34] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:34] httpcore2.http11 response_closed.started
+[DEBUG 11:53:34] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:34] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:34] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:34] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:34 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc3e-1f0d8ef03329499501e4c349;9d4a1681-160e-4f28-983f-9c6e80eafcd9'), (b'RateLimit', b'"api";r=990;t=37'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'l0e2Uo4kDZfFDylnTHhoAxRJTQZe2ts4pWw0TWm-rGzdgMvzcsqnoA=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:34] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:34] httpcore2.http11 response_closed.started
+[DEBUG 11:53:34] httpcore2.http11 response_closed.complete
+/projects/users/jronald/marl-cluster/.venv-cluster/lib/python3.12/site-packages/trackio/utils.py:27: UserWarning: trackio.init() could not prepare Space 'JohnsonManuel/marl-shared-memory': Failed to create Space: Client error '402 Payment Required' for url 'https://huggingface.co/api/repos/create' (Request ID: Root=1-6b06cc3d-111b2a3d1f23517d275489e5;8b56d48f-7a60-49e5-bf7e-199ed319e04f)
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402
+
+Static Spaces are free for everyone, but hosting Gradio and Docker Spaces on free cpu-basic requires a PRO subscription. Subscribe at https://huggingface.co/pro. Logging will continue in local fallback mode until the Space is reachable.
+  warnings.warn(message, *args, **kwargs)
+[DEBUG 11:53:34] httpcore2.connection connect_tcp.started host='johnsonmanuel-marl-shared-memory.hf.space' port=443 local_address=None timeout=10 socket_options=None
+[DEBUG 11:53:34] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x76940aeb1ee0>
+[DEBUG 11:53:34] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x76940aebdc50> server_hostname='johnsonmanuel-marl-shared-memory.hf.space' timeout=10
+[DEBUG 11:53:34] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x76940aeb1be0>
+[DEBUG 11:53:34] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:34] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:34] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Wed, 25 Nov 2026 11:53:34 GMT'), (b'Content-Type', b'text/html; charset=utf-8'), (b'Content-Length', b'3020'), (b'Connection', b'keep-alive'), (b'x-request-id', b'oUDefh'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-expose-headers', b'*')])
+[DEBUG 11:53:34] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:34] httpcore2.http11 response_closed.started
+[DEBUG 11:53:34] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:34] httpcore2.connection close.started
+[DEBUG 11:53:34] httpcore2.connection close.complete
+[DEBUG 11:53:34] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:34] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:34] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:34 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc3e-6c2c4bbd66e39e2b179ca264;a55c68ef-9579-46bf-b4f8-9ecd5244cde5'), (b'RateLimit', b'"api";r=989;t=37'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'O2C1G-Siq3KOX2Q4sWA8IkM9HEDQsHr8W4Z570oakjVGxWI0s8Vv7A=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:34] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:34] httpcore2.http11 response_closed.started
+[DEBUG 11:53:34] httpcore2.http11 response_closed.complete
+/projects/users/jronald/marl-cluster/.venv-cluster/lib/python3.12/site-packages/trackio/utils.py:27: UserWarning: trackio.init() could not create a remote client for Space 'JohnsonManuel/marl-shared-memory': Could not connect to Space 'JohnsonManuel/marl-shared-memory'. Is it running?
+Space 'JohnsonManuel/marl-shared-memory' is not running yet.. Continuing with local fallback metadata lookups.
+  warnings.warn(message, *args, **kwargs)
+[DEBUG 11:53:34] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:34] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:34] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'645'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:34 GMT'), (b'ETag', b'W/"285-m3Obh5vV0ACyUPrunT1NcIi5dN0"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc3e-3b001cd762c9be85605e056b;acb6f97f-dd8f-4673-98e7-897af4aeb160'), (b'RateLimit', b'"api";r=988;t=37'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'K94iNlYLR1jS0OZowf0ZsxKbPm77_FtfmjYi3o1YVDkH04s7LBDRoQ=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:34] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:34] httpcore2.http11 response_closed.started
+[DEBUG 11:53:34] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:34] httpcore2.connection connect_tcp.started host='johnsonmanuel-marl-shared-memory.hf.space' port=443 local_address=None timeout=10 socket_options=None
+[DEBUG 11:53:34] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x76940af4d7c0>
+[DEBUG 11:53:34] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x76940af2f750> server_hostname='johnsonmanuel-marl-shared-memory.hf.space' timeout=10
+[DEBUG 11:53:34] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x76940af4d6a0>
+[DEBUG 11:53:34] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:34] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:34] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:34] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:35] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Wed, 25 Nov 2026 11:53:35 GMT'), (b'Content-Type', b'text/html; charset=utf-8'), (b'Content-Length', b'3020'), (b'Connection', b'keep-alive'), (b'x-request-id', b'yN2Sm3'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-expose-headers', b'*')])
+[DEBUG 11:53:35] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:35] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:35] httpcore2.http11 response_closed.started
+[DEBUG 11:53:35] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:35] httpcore2.connection close.started
+[DEBUG 11:53:35] httpcore2.connection close.complete
+[DEBUG 11:53:35] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:35] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:35] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:35] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:35] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[INFO 11:53:35] my_main *******************
+[INFO 11:53:35] my_main TRACKIO RUN:
+[INFO 11:53:35] my_main id=dcb622b77bb244a0b0118cb9dfbf0ffa
+[INFO 11:53:35] my_main name=JohnsonManuel-1795607614
+[INFO 11:53:35] my_main space=JohnsonManuel/marl-shared-memory
+[INFO 11:53:35] my_main *******************
+[DEBUG 11:53:35] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:35 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc3f-53fccc0c01aa3f151983b75c;3daac954-63e8-45df-973f-016488b6d90f'), (b'RateLimit', b'"api";r=987;t=36'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'Bg5VHZchWf1DLpp0MjcbusMyT18cXpKpvy1hcSnuEK0eIoi-Ld-aiA=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:35] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:35] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:35] httpcore2.http11 response_closed.started
+[DEBUG 11:53:35] httpcore2.http11 response_closed.complete
+* Trackio project initialized: marl-shared-memory-smoke
+* Trackio metrics will be synced to Hugging Face Bucket: https://huggingface.co/buckets/JohnsonManuel/marl-shared-memory-bucket
+* Creating new space: [1m[38;5;208mhttps://huggingface.co/spaces/JohnsonManuel/marl-shared-memory[0m
+* Trackio directory /home/jronald/.cache/huggingface/trackio appears to be on a network filesystem: logging via append-only JSONL fragments instead of direct SQLite writes. Set TRACKIO_STORAGE_MODE=sqlite to override.
+* psutil detected, enabling automatic CPU/system metrics logging
+* Created new run: JohnsonManuel-1795607614
+[DEBUG 11:53:35] httpcore2.connection close.started
+[DEBUG 11:53:35] httpcore2.connection close.complete
+[DEBUG 11:53:35] httpcore2.connection close.started
+[DEBUG 11:53:35] httpcore2.connection close.complete
+[DEBUG 11:53:35] httpcore2.connection close.started
+[DEBUG 11:53:35] httpcore2.connection close.complete
+[DEBUG 11:53:35] httpcore2.connection close.started
+[DEBUG 11:53:35] httpcore2.connection close.complete
+[DEBUG 11:53:35] httpcore2.connection close.started
+[DEBUG 11:53:35] httpcore2.connection close.complete
+[DEBUG 11:53:35] httpcore2.connection close.started
+[DEBUG 11:53:35] httpcore2.connection close.complete
+[DEBUG 11:53:35] httpcore2.connection close.started
+[DEBUG 11:53:35] httpcore2.connection close.complete
+[DEBUG 11:53:35] httpcore2.connection close.started
+[DEBUG 11:53:35] httpcore2.connection close.complete
+[DEBUG 11:53:35] httpcore2.connection close.started
+[DEBUG 11:53:35] httpcore2.connection close.complete
+[DEBUG 11:53:35] httpcore2.connection close.started
+[DEBUG 11:53:35] httpcore2.connection close.complete
+[INFO 11:53:35] my_main Shared exploration memory ENABLED [ACTIVE directed-selection (beta=0.1, per-agent counts combined by 'minimum', counting 15 of the obs features [4:19])] (SimHash hash_dim=16).
+[DEBUG 11:53:35] httpcore2.connection connect_tcp.started host='johnsonmanuel-marl-shared-memory.hf.space' port=443 local_address=None timeout=10 socket_options=None
+[DEBUG 11:53:35] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x76940992bd40>
+[DEBUG 11:53:35] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x769409925d50> server_hostname='johnsonmanuel-marl-shared-memory.hf.space' timeout=10
+[DEBUG 11:53:35] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x76940992bc20>
+[DEBUG 11:53:35] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:35] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:35] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:35] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:35] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:35] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Wed, 25 Nov 2026 11:53:35 GMT'), (b'Content-Type', b'text/html; charset=utf-8'), (b'Content-Length', b'3020'), (b'Connection', b'keep-alive'), (b'x-request-id', b'zHGB4x'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-expose-headers', b'*')])
+[DEBUG 11:53:35] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:35] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:35] httpcore2.http11 response_closed.started
+[DEBUG 11:53:35] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:35] httpcore2.connection close.started
+[DEBUG 11:53:35] httpcore2.connection close.complete
+[DEBUG 11:53:35] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:35] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:35] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:35] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:35] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:36] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:35 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc3f-585359217e316df441c120de;977b2f3e-dc17-4ad3-ba80-e53746466ceb'), (b'RateLimit', b'"api";r=985;t=36'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'bZQzscaU_duG-FhTxs96_rRIxuHlVxjgv0dTMTnKb9ikFGNf9KBo9w=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:36] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:36] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:36] httpcore2.http11 response_closed.started
+[DEBUG 11:53:36] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:36] httpcore2.connection connect_tcp.started host='johnsonmanuel-marl-shared-memory.hf.space' port=443 local_address=None timeout=10 socket_options=None
+[DEBUG 11:53:36] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693ffb81340>
+[DEBUG 11:53:36] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x7693ffc71d50> server_hostname='johnsonmanuel-marl-shared-memory.hf.space' timeout=10
+[DEBUG 11:53:36] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693ffb81220>
+[DEBUG 11:53:36] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:36] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:36] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:36] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:36] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:36] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Wed, 25 Nov 2026 11:53:36 GMT'), (b'Content-Type', b'text/html; charset=utf-8'), (b'Content-Length', b'3020'), (b'Connection', b'keep-alive'), (b'x-request-id', b'7_9QAc'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-expose-headers', b'*')])
+[DEBUG 11:53:36] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:36] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:36] httpcore2.http11 response_closed.started
+[DEBUG 11:53:36] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:36] httpcore2.connection close.started
+[DEBUG 11:53:36] httpcore2.connection close.complete
+[DEBUG 11:53:36] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:36] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:36] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:36] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:36] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:36] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:36 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc40-61fe8e4c70619dc377a9b2ec;b48814a2-6c65-4394-8748-7a125d730481'), (b'RateLimit', b'"api";r=983;t=35'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'_fAKgfCYF8atxIUvYq9IDT-fq3eozn7cjqggMDf7xZ_O18mGp0p0WQ=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:36] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:36] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:36] httpcore2.http11 response_closed.started
+[DEBUG 11:53:36] httpcore2.http11 response_closed.complete
+[INFO 11:53:36] my_main Beginning training for 30000 timesteps
+[INFO 11:53:36] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 39525 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-m76l3zlc/
+[INFO 11:53:36] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 37027 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-3sxw_zwh/
+[INFO 11:53:36] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 43781 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-yp3pvbaq/
+[INFO 11:53:36] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 42153 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-k8p7l4c7/
+[INFO 11:53:36] absl Connecting to: ws://127.0.0.1:39525/sc2api, attempt: 0, running: True
+[INFO 11:53:36] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 36811 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-np_bsce4/
+[INFO 11:53:36] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 44489 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-tq78xxv5/
+[INFO 11:53:36] absl Connecting to: ws://127.0.0.1:43781/sc2api, attempt: 0, running: True
+[INFO 11:53:36] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 36149 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-6vqgnihz/
+[INFO 11:53:36] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 35313 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-okybel_n/
+[INFO 11:53:36] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 46361 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-v0evrf_1/
+[INFO 11:53:36] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 39605 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-z6slo9d6/
+[INFO 11:53:36] absl Connecting to: ws://127.0.0.1:42153/sc2api, attempt: 0, running: True
+[INFO 11:53:36] absl Connecting to: ws://127.0.0.1:44489/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 44489 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-tq78xxv5/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 43781 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-yp3pvbaq/'
+[INFO 11:53:36] absl Connecting to: ws://127.0.0.1:36811/sc2api, attempt: 0, running: True
+Starting up...
+Starting up...
+[INFO 11:53:36] absl Connecting to: ws://127.0.0.1:37027/sc2api, attempt: 0, running: True
+[INFO 11:53:36] absl Connecting to: ws://127.0.0.1:39605/sc2api, attempt: 0, running: True
+[INFO 11:53:36] absl Connecting to: ws://127.0.0.1:36149/sc2api, attempt: 0, running: True
+[INFO 11:53:36] absl Connecting to: ws://127.0.0.1:35313/sc2api, attempt: 0, running: True
+[INFO 11:53:36] absl Connecting to: ws://127.0.0.1:46361/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 42153 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-k8p7l4c7/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 36149 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-6vqgnihz/'
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 36811 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-np_bsce4/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 39525 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-m76l3zlc/'
+Startup Phase 1 complete
+Startup Phase 1 complete
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 46361 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-v0evrf_1/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 37027 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-3sxw_zwh/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 39605 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-z6slo9d6/'
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 35313 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-okybel_n/'
+Starting up...
+Starting up...
+Starting up...
+Starting up...
+Starting up...
+Starting up...
+Startup Phase 1 complete
+Startup Phase 1 complete
+Starting up...
+Starting up...
+Startup Phase 1 complete
+Startup Phase 1 complete
+Startup Phase 1 complete
+Startup Phase 1 complete
+Startup Phase 1 complete
+Startup Phase 1 complete
+[DEBUG 11:53:36] httpcore2.connection connect_tcp.started host='johnsonmanuel-marl-shared-memory.hf.space' port=443 local_address=None timeout=10 socket_options=None
+[DEBUG 11:53:36] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693ffce9370>
+[DEBUG 11:53:36] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x7693ff0f76d0> server_hostname='johnsonmanuel-marl-shared-memory.hf.space' timeout=10
+[DEBUG 11:53:36] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693ffce9100>
+[DEBUG 11:53:36] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:36] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:36] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:36] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:36] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:37] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Wed, 25 Nov 2026 11:53:37 GMT'), (b'Content-Type', b'text/html; charset=utf-8'), (b'Content-Length', b'3020'), (b'Connection', b'keep-alive'), (b'x-request-id', b'BbPUhR'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-expose-headers', b'*')])
+[DEBUG 11:53:37] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:37] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:37] httpcore2.http11 response_closed.started
+[DEBUG 11:53:37] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:37] httpcore2.connection close.started
+[DEBUG 11:53:37] httpcore2.connection close.complete
+[DEBUG 11:53:37] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:37] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:37] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:37] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:37] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:37] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:37 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc41-1363e534513c8a703f085f70;c305b5bc-8090-4ce4-9dd9-9e6872ea3394'), (b'RateLimit', b'"api";r=982;t=34'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'RKcHxKkgw42saqizXXIcX8pvN4IckL6caga7XjAbEXvGQB9ahWI9RQ=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:37] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:37] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:37] httpcore2.http11 response_closed.started
+[DEBUG 11:53:37] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:37] httpcore2.connection connect_tcp.started host='johnsonmanuel-marl-shared-memory.hf.space' port=443 local_address=None timeout=10 socket_options=None
+[DEBUG 11:53:37] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693ff0e3dd0>
+[DEBUG 11:53:37] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x7693fee811d0> server_hostname='johnsonmanuel-marl-shared-memory.hf.space' timeout=10
+[DEBUG 11:53:37] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693ff0e36e0>
+[DEBUG 11:53:37] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:37] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:37] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:37] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:37] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[INFO 11:53:37] absl Connecting to: ws://127.0.0.1:39525/sc2api, attempt: 1, running: True
+[INFO 11:53:37] absl Connecting to: ws://127.0.0.1:43781/sc2api, attempt: 1, running: True
+[INFO 11:53:37] absl Connecting to: ws://127.0.0.1:42153/sc2api, attempt: 1, running: True
+[INFO 11:53:37] absl Connecting to: ws://127.0.0.1:44489/sc2api, attempt: 1, running: True
+[INFO 11:53:37] absl Connecting to: ws://127.0.0.1:36811/sc2api, attempt: 1, running: True
+[INFO 11:53:37] absl Connecting to: ws://127.0.0.1:37027/sc2api, attempt: 1, running: True
+[INFO 11:53:37] absl Connecting to: ws://127.0.0.1:36149/sc2api, attempt: 1, running: True
+[INFO 11:53:37] absl Connecting to: ws://127.0.0.1:39605/sc2api, attempt: 1, running: True
+[INFO 11:53:37] absl Connecting to: ws://127.0.0.1:35313/sc2api, attempt: 1, running: True
+[INFO 11:53:37] absl Connecting to: ws://127.0.0.1:46361/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+Startup Phase 2 complete
+Creating stub renderer...
+[DEBUG 11:53:37] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Wed, 25 Nov 2026 11:53:37 GMT'), (b'Content-Type', b'text/html; charset=utf-8'), (b'Content-Length', b'3020'), (b'Connection', b'keep-alive'), (b'x-request-id', b'hvEAKX'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-expose-headers', b'*')])
+[DEBUG 11:53:37] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:37] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:37] httpcore2.http11 response_closed.started
+[DEBUG 11:53:37] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:37] httpcore2.connection close.started
+[DEBUG 11:53:37] httpcore2.connection close.complete
+[DEBUG 11:53:37] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:37] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:37] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:37] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:37] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+Startup Phase 2 complete
+Creating stub renderer...
+[DEBUG 11:53:37] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:37 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc41-35dfbd5c0a1c6624473e7406;4900e581-2b58-42c7-82ba-15304034f1d9'), (b'RateLimit', b'"api";r=980;t=34'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'Nc-DoG8Y9GYNxheMQnUY2oPYEu-Rs4aq5xDaIhHpJU08yCGokqNQcQ=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:37] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:37] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:37] httpcore2.http11 response_closed.started
+[DEBUG 11:53:37] httpcore2.http11 response_closed.complete
+Listening on: 127.0.0.1:43781
+Listening on: 127.0.0.1:42153
+Listening on: 127.0.0.1:36149
+Startup Phase 3 complete. Ready for commands.
+Startup Phase 3 complete. Ready for commands.
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:39525
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:46361
+Listening on: 127.0.0.1:36811
+Startup Phase 3 complete. Ready for commands.
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:39605
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:35313
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:44489
+Startup Phase 3 complete. Ready for commands.
+Listening on: 127.0.0.1:37027
+Startup Phase 3 complete. Ready for commands.
+[DEBUG 11:53:38] httpcore2.connection connect_tcp.started host='johnsonmanuel-marl-shared-memory.hf.space' port=443 local_address=None timeout=10 socket_options=None
+[DEBUG 11:53:38] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693ffb80e00>
+[DEBUG 11:53:38] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x7693ff0f7450> server_hostname='johnsonmanuel-marl-shared-memory.hf.space' timeout=10
+[DEBUG 11:53:38] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693ffb80f20>
+[DEBUG 11:53:38] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:38] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:38] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:38] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:38] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[INFO 11:53:38] absl Connecting to: ws://127.0.0.1:39525/sc2api, attempt: 2, running: True
+[INFO 11:53:38] absl Connecting to: ws://127.0.0.1:43781/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:33370 accepted
+ReadyHandler: 127.0.0.1:33370 ready
+ConnectHandler: Request from 127.0.0.1:43448 accepted
+ReadyHandler: 127.0.0.1:43448 ready
+[INFO 11:53:38] absl Connecting to: ws://127.0.0.1:42153/sc2api, attempt: 2, running: True
+[INFO 11:53:38] absl Connecting to: ws://127.0.0.1:44489/sc2api, attempt: 2, running: True
+[INFO 11:53:38] absl Connecting to: ws://127.0.0.1:36811/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:33428 accepted
+ConnectHandler: Request from 127.0.0.1:34040 accepted
+ReadyHandler: 127.0.0.1:34040 ready
+ReadyHandler: 127.0.0.1:33428 ready
+ConnectHandler: Request from 127.0.0.1:41060 accepted
+ReadyHandler: 127.0.0.1:41060 ready
+[INFO 11:53:38] absl Connecting to: ws://127.0.0.1:37027/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:47724 accepted
+ReadyHandler: 127.0.0.1:47724 ready
+[INFO 11:53:38] absl Connecting to: ws://127.0.0.1:36149/sc2api, attempt: 2, running: True
+[INFO 11:53:38] absl Connecting to: ws://127.0.0.1:39605/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:51098 accepted
+ReadyHandler: 127.0.0.1:51098 ready
+[INFO 11:53:38] absl Connecting to: ws://127.0.0.1:35313/sc2api, attempt: 2, running: True
+[INFO 11:53:38] absl Connecting to: ws://127.0.0.1:46361/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:49372 accepted
+ReadyHandler: 127.0.0.1:49372 ready
+ConnectHandler: Request from 127.0.0.1:56836 accepted
+ReadyHandler: 127.0.0.1:56836 ready
+ConnectHandler: Request from 127.0.0.1:46684 accepted
+ReadyHandler: 127.0.0.1:46684 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Launching next game.
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+[DEBUG 11:53:38] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Wed, 25 Nov 2026 11:53:38 GMT'), (b'Content-Type', b'text/html; charset=utf-8'), (b'Content-Length', b'3020'), (b'Connection', b'keep-alive'), (b'x-request-id', b'Oltdhz'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-expose-headers', b'*')])
+[DEBUG 11:53:38] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:38] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:38] httpcore2.http11 response_closed.started
+[DEBUG 11:53:38] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:38] httpcore2.connection close.started
+[DEBUG 11:53:38] httpcore2.connection close.complete
+[DEBUG 11:53:38] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:38] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:38] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:38] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:38] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:38] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:38 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc42-5c07bc4b7a234dea23cc6093;16a95a65-e818-4362-8d15-78d663c9d3e5'), (b'RateLimit', b'"api";r=979;t=33'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'-ikZxQdXAH5bkTBEeMscSo6kllR9Tkz57RbbpoQS6ifvIjSpQdWP0w=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:38] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:38] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:38] httpcore2.http11 response_closed.started
+[DEBUG 11:53:38] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:39] httpcore2.connection connect_tcp.started host='johnsonmanuel-marl-shared-memory.hf.space' port=443 local_address=None timeout=10 socket_options=None
+[DEBUG 11:53:39] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693ff0e3cb0>
+[DEBUG 11:53:39] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x7693ffb8aad0> server_hostname='johnsonmanuel-marl-shared-memory.hf.space' timeout=10
+[DEBUG 11:53:39] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693ff0e3b00>
+[DEBUG 11:53:39] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:39] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:39] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:39] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:39] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:39] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Wed, 25 Nov 2026 11:53:39 GMT'), (b'Content-Type', b'text/html; charset=utf-8'), (b'Content-Length', b'3020'), (b'Connection', b'keep-alive'), (b'x-request-id', b'Am2AZO'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-expose-headers', b'*')])
+[DEBUG 11:53:39] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:39] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:39] httpcore2.http11 response_closed.started
+[DEBUG 11:53:39] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:39] httpcore2.connection close.started
+[DEBUG 11:53:39] httpcore2.connection close.complete
+[DEBUG 11:53:39] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:39] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:39] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:39] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:39] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:40] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:40 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc44-4a202df709fd1eb07aa17b6c;9881b0b1-fd09-4f83-bcca-88c1b39d966b'), (b'RateLimit', b'"api";r=978;t=31'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'KeNPIVBxEJEIkzgSEZgoGod8wRQmOIbMFyrgBPyGPm9jUbb2leT2Aw=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:40] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:40] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:40] httpcore2.http11 response_closed.started
+[DEBUG 11:53:40] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:41] httpcore2.connection connect_tcp.started host='johnsonmanuel-marl-shared-memory.hf.space' port=443 local_address=None timeout=10 socket_options=None
+[DEBUG 11:53:41] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693ffce96a0>
+[DEBUG 11:53:41] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x7693ff0f76d0> server_hostname='johnsonmanuel-marl-shared-memory.hf.space' timeout=10
+[DEBUG 11:53:41] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693ff0e3dd0>
+[DEBUG 11:53:41] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:41] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:41] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:41] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:41] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[DEBUG 11:53:41] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Wed, 25 Nov 2026 11:53:41 GMT'), (b'Content-Type', b'text/html; charset=utf-8'), (b'Content-Length', b'3020'), (b'Connection', b'keep-alive'), (b'x-request-id', b'W3BWw1'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-expose-headers', b'*')])
+[DEBUG 11:53:41] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:41] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:41] httpcore2.http11 response_closed.started
+[DEBUG 11:53:41] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:41] httpcore2.connection close.started
+[DEBUG 11:53:41] httpcore2.connection close.complete
+[DEBUG 11:53:41] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:41] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:41] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:41] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:41] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[DEBUG 11:53:41] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:41 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc45-11ca4f361cb8bd5655714f23;51c6dc2b-bd4e-422a-bf90-f9388e982aea'), (b'RateLimit', b'"api";r=977;t=30'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'K_72bgRA0iZLnGYsqWeA8bANPLSX_9MZicF-2Cui-CgfIl6xpLdtdA=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:41] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:41] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:41] httpcore2.http11 response_closed.started
+[DEBUG 11:53:41] httpcore2.http11 response_closed.complete
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:93: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  target["filled"][slices] = 1
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:105: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  self._check_safe_view(v, target[k][_slices])
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:106: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  target[k][_slices] = v.view_as(target[k][_slices])
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:110: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  v = target[k][_slices]
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:113: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  target[new_k][_slices] = v.view_as(target[new_k][_slices])
+[INFO 11:53:42] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=68 records=570]
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:152: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  new_data.transition_data[k] = v[item]
+[INFO 11:53:43] my_main t_env: 281 / 30000
+[INFO 11:53:43] my_main Estimated time left: 19 seconds. Time passed: 6 seconds
+[DEBUG 11:53:43] httpcore2.connection connect_tcp.started host='johnsonmanuel-marl-shared-memory.hf.space' port=443 local_address=None timeout=10 socket_options=None
+[DEBUG 11:53:43] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693ffb80f80>
+[DEBUG 11:53:43] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x7693fec37dd0> server_hostname='johnsonmanuel-marl-shared-memory.hf.space' timeout=10
+[DEBUG 11:53:43] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693fec40380>
+[DEBUG 11:53:43] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:43] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:43] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:43] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:43] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:44] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Wed, 25 Nov 2026 11:53:44 GMT'), (b'Content-Type', b'text/html; charset=utf-8'), (b'Content-Length', b'3020'), (b'Connection', b'keep-alive'), (b'x-request-id', b'_mgxFd'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-expose-headers', b'*')])
+[DEBUG 11:53:44] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:44] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:44] httpcore2.http11 response_closed.started
+[DEBUG 11:53:44] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:44] httpcore2.connection close.started
+[DEBUG 11:53:44] httpcore2.connection close.complete
+[DEBUG 11:53:44] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:44] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:44] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:44] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:44] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:44] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:44 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc48-4108f5381232412437b20ae4;22d00700-b642-4aba-8607-bc4a91b32716'), (b'RateLimit', b'"api";r=973;t=27'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'Zmt8bRHGXMdA7sbs1KwkLXh68AYE4LtgOQEqzrxJ9QJTLqWz4M2FAQ=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:44] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:44] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:44] httpcore2.http11 response_closed.started
+[DEBUG 11:53:44] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:47] httpcore2.connection connect_tcp.started host='johnsonmanuel-marl-shared-memory.hf.space' port=443 local_address=None timeout=10 socket_options=None
+[DEBUG 11:53:47] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693fec41760>
+[DEBUG 11:53:47] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x7693fec374d0> server_hostname='johnsonmanuel-marl-shared-memory.hf.space' timeout=10
+[DEBUG 11:53:47] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693fec2fcb0>
+[DEBUG 11:53:47] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:47] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:47] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:47] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:47] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:47] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Wed, 25 Nov 2026 11:53:47 GMT'), (b'Content-Type', b'text/html; charset=utf-8'), (b'Content-Length', b'3020'), (b'Connection', b'keep-alive'), (b'x-request-id', b'0fWX3R'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-expose-headers', b'*')])
+[DEBUG 11:53:47] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:47] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:47] httpcore2.http11 response_closed.started
+[DEBUG 11:53:47] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:47] httpcore2.connection close.started
+[DEBUG 11:53:47] httpcore2.connection close.complete
+[DEBUG 11:53:47] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:47] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:47] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:47] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:47] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:48] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:48 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc4c-645db21c0f5625f329bc82d1;21883f04-ec46-4045-8e02-359fff0c0633'), (b'RateLimit', b'"api";r=971;t=23'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 e49e14146777c4d1ace72c208c544060.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'YjQ7HnCQ36SmKtF3vPnE1yhxAyT3pvq4wuRJa9bTCXFD2AWsEodpHg=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:48] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:48] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:48] httpcore2.http11 response_closed.started
+[DEBUG 11:53:48] httpcore2.http11 response_closed.complete
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            [A
+New Data Upload               : |          |  0.00B /  0.00B            
+[INFO 11:53:52] my_main Recent Stats | t_env:      10040 | Episode:      470
+advantage_mean:            0.0267	agent_grad_norm:           0.1036	battle_won_mean:           0.0000	critic_grad_norm:          0.2237
+critic_loss:               0.9908	dead_allies_mean:          2.9000	dead_enemies_mean:         0.0000	ep_length_mean:           28.1000
+pg_loss:                  -0.0357	pi_max:                    0.4589	q_taken_mean:              0.1039	return_mean:               1.5781
+return_std:                0.5462	sm_action_buckets:        68.0000	sm_action_records:       570.0000	sm_agent0_buckets:        49.0000
+sm_agent1_buckets:        46.0000	sm_agent2_buckets:        22.0000	sm_anneal_scale:           1.0000	sm_bonus_max:              0.0049
+sm_decision_spread:        0.1544	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.4559
+sm_shared_buckets:        31.0000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000	target_mean:               0.1306
+td_error_abs:              0.7932	test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000	test_dead_enemies_mean:    0.0000
+test_ep_length_mean:      24.5000	test_return_mean:          1.5123	test_return_std:           0.3945	
+[INFO 11:53:52] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=301 records=24252]
+[INFO 11:53:53] my_main t_env: 10462 / 30000
+[INFO 11:53:53] my_main Estimated time left: 18 seconds. Time passed: 16 seconds
+[DEBUG 11:53:54] httpcore2.connection connect_tcp.started host='johnsonmanuel-marl-shared-memory.hf.space' port=443 local_address=None timeout=10 socket_options=None
+[DEBUG 11:53:54] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693fec2dac0>
+[DEBUG 11:53:54] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x7693fed11f50> server_hostname='johnsonmanuel-marl-shared-memory.hf.space' timeout=10
+[DEBUG 11:53:54] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693fec783e0>
+[DEBUG 11:53:54] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:54] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:54] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:54] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:54] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:54] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Wed, 25 Nov 2026 11:53:54 GMT'), (b'Content-Type', b'text/html; charset=utf-8'), (b'Content-Length', b'3020'), (b'Connection', b'keep-alive'), (b'x-request-id', b'PWU9cV'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-expose-headers', b'*')])
+[DEBUG 11:53:54] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:54] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:54] httpcore2.http11 response_closed.started
+[DEBUG 11:53:54] httpcore2.http11 response_closed.complete
+[DEBUG 11:53:54] httpcore2.connection close.started
+[DEBUG 11:53:54] httpcore2.connection close.complete
+[DEBUG 11:53:54] httpcore2.connection close.started
+[DEBUG 11:53:54] httpcore2.connection close.complete
+[DEBUG 11:53:54] httpcore2.connection connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=30 socket_options=None
+[DEBUG 11:53:54] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693fec2e6f0>
+[DEBUG 11:53:54] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x76940afeb4d0> server_hostname='huggingface.co' timeout=30
+[DEBUG 11:53:54] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693fec9fcb0>
+[DEBUG 11:53:54] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:54] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:53:54] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:53:54] httpcore2.http11 send_request_body.complete
+[DEBUG 11:53:54] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:53:54] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:53:54 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc52-10600fbe16ea8cea4175a2d2;31396f25-0638-4562-8441-e706d2f50c39'), (b'RateLimit', b'"api";r=965;t=17'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 7bac118b8db22ff7ac52da9391eaa2a2.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'ZxRUtQJAc3Q8LbDkmAtyK1NnWl6RgiSaV3u4by1wZgKZOYoEvya5mw=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:53:54] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:53:54] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:53:54] httpcore2.http11 response_closed.started
+[DEBUG 11:53:54] httpcore2.http11 response_closed.complete
+[INFO 11:54:01] my_main Recent Stats | t_env:      20132 | Episode:      920
+advantage_mean:           -0.0070	agent_grad_norm:           0.1085	battle_won_mean:           0.0365	critic_grad_norm:          0.2605
+critic_loss:               0.6790	dead_allies_mean:          2.8844	dead_enemies_mean:         0.4427	ep_length_mean:           24.6552
+pg_loss:                   0.0019	pi_max:                    0.6401	q_taken_mean:              0.1046	return_mean:               3.8207
+return_std:                2.4376	sm_action_buckets:       184.5000	sm_action_records:       12411.0000	sm_agent0_buckets:       123.0000
+sm_agent1_buckets:       123.5000	sm_agent2_buckets:       104.0000	sm_anneal_scale:           0.8292	sm_bonus_max:              0.2424
+sm_decision_spread:        3.6345	sm_mean_bonus:             0.0000	sm_n_buckets:              0.0000	sm_redundancy_ratio:       0.5004
+sm_shared_buckets:        97.5000	sm_total_visits:           0.0000	sm_unique_ratio:           0.0000	target_mean:               0.0975
+td_error_abs:              0.5876	test_battle_won_mean:      0.2000	test_dead_allies_mean:     2.6500	test_dead_enemies_mean:    1.0500
+test_ep_length_mean:      23.2500	test_return_mean:          6.9014	test_return_std:           3.3692	
+[INFO 11:54:01] my_main [shared-mem] passive[buckets=0 visits=0 unique_ratio=0.000 mean_bonus=0.0000] active[obs_buckets=322 records=47363]
+[INFO 11:54:01] my_main t_env: 20606 / 30000
+[INFO 11:54:01] my_main Estimated time left: 7 seconds. Time passed: 24 seconds
+[DEBUG 11:54:03] httpcore2.connection connect_tcp.started host='johnsonmanuel-marl-shared-memory.hf.space' port=443 local_address=None timeout=10 socket_options=None
+[DEBUG 11:54:03] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693fec9f140>
+[DEBUG 11:54:03] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x7693fed58650> server_hostname='johnsonmanuel-marl-shared-memory.hf.space' timeout=10
+[DEBUG 11:54:03] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x76940ae78380>
+[DEBUG 11:54:03] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:54:03] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:54:03] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:54:03] httpcore2.http11 send_request_body.complete
+[DEBUG 11:54:03] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:54:03] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Wed, 25 Nov 2026 11:54:03 GMT'), (b'Content-Type', b'text/html; charset=utf-8'), (b'Content-Length', b'3020'), (b'Connection', b'keep-alive'), (b'x-request-id', b'Jyb9Qq'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-expose-headers', b'*')])
+[DEBUG 11:54:03] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:54:03] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:54:03] httpcore2.http11 response_closed.started
+[DEBUG 11:54:03] httpcore2.http11 response_closed.complete
+[DEBUG 11:54:03] httpcore2.connection close.started
+[DEBUG 11:54:03] httpcore2.connection close.complete
+[DEBUG 11:54:03] httpcore2.connection close.started
+[DEBUG 11:54:03] httpcore2.connection close.complete
+[DEBUG 11:54:03] httpcore2.connection connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=30 socket_options=None
+[DEBUG 11:54:03] httpcore2.connection connect_tcp.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693fecbe960>
+[DEBUG 11:54:03] httpcore2.connection start_tls.started ssl_context=<ssl.SSLContext object at 0x76940afeb4d0> server_hostname='huggingface.co' timeout=30
+[DEBUG 11:54:03] httpcore2.connection start_tls.complete return_value=<httpcore2._backends.sync.SyncStream object at 0x7693fecbfbf0>
+[DEBUG 11:54:03] httpcore2.http11 send_request_headers.started request=<Request [b'GET']>
+[DEBUG 11:54:03] httpcore2.http11 send_request_headers.complete
+[DEBUG 11:54:03] httpcore2.http11 send_request_body.started request=<Request [b'GET']>
+[DEBUG 11:54:03] httpcore2.http11 send_request_body.complete
+[DEBUG 11:54:03] httpcore2.http11 receive_response_headers.started request=<Request [b'GET']>
+[DEBUG 11:54:03] httpcore2.http11 receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'32'), (b'Connection', b'keep-alive'), (b'Date', b'Wed, 25 Nov 2026 11:54:03 GMT'), (b'ETag', b'W/"20-bITJowpdmeRi6flSV9yCp5Fkq5k"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6b06cc5b-17eb3c5915cdd5c4677b6e91;4a891851-9ad8-466d-b58f-a874dd17bf10'), (b'RateLimit', b'"api";r=961;t=8'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy'), (b'X-Error-Code', b'RepoNotFound'), (b'X-Error-Message', b'Repository not found'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 1cf5ed4d20137d218888fc40e1260f9a.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'TXL52-P4'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'F5fcDQ9SofIw5OWXjNQn4Clim0Yt-qwX_XeMr3hUdpLEMjs-p67Mnw=='), (b'Strict-Transport-Security', b'max-age=31536000')])
+[DEBUG 11:54:03] httpcore2.http11 receive_response_body.started request=<Request [b'GET']>
+[DEBUG 11:54:03] httpcore2.http11 receive_response_body.complete
+[DEBUG 11:54:03] httpcore2.http11 response_closed.started
+[DEBUG 11:54:03] httpcore2.http11 response_closed.complete
+[INFO 11:54:09] my_main Finished Training
+DataHandler: unable to parse websocket frame.
+RequestQuit command received.
+RequestQuit command received.
+Closing Application...
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:51098 disconnected
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:41060 disconnected
+RequestQuit command received.
+Closing Application...
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:33428 disconnected
+DataHandler: unable to parse websocket frame.
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:33370 disconnected
+CloseHandler: 127.0.0.1:46684 disconnected
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:34040 disconnected
+DataHandler: unable to parse websocket frame.
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:56836 disconnected
+CloseHandler: 127.0.0.1:43448 disconnected
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:49372 disconnected
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            [ACloseHandler: 127.0.0.1:47724 disconnected
+[INFO 11:54:09] absl Shutdown gracefully.
+[INFO 11:54:09] absl Shutdown gracefully.
+[INFO 11:54:09] absl Shutdown with return code: -15
+[INFO 11:54:09] absl Shutdown with return code: -15
+[INFO 11:54:09] absl Shutdown gracefully.
+[INFO 11:54:09] absl Shutdown gracefully.
+[INFO 11:54:09] absl Shutdown gracefully.
+[INFO 11:54:09] absl Shutdown with return code: -15
+[INFO 11:54:09] absl Shutdown with return code: -15
+[INFO 11:54:09] absl Shutdown with return code: -15
+[INFO 11:54:09] absl Shutdown gracefully.
+[INFO 11:54:09] absl Shutdown gracefully.
+[INFO 11:54:09] absl Shutdown with return code: -15
+[INFO 11:54:09] absl Shutdown gracefully.
+[INFO 11:54:09] absl Shutdown with return code: -15
+[INFO 11:54:09] absl Shutdown gracefully.
+[INFO 11:54:09] absl Shutdown with return code: -15
+[INFO 11:54:09] absl Shutdown gracefully.
+[INFO 11:54:09] absl Shutdown with return code: -15
+[INFO 11:54:09] absl Shutdown with return code: -15
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+New Data Upload               : |          |  0.00B /  0.00B            
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            
+Processing Files (0 / 0)      : |          |  0.00B /  0.00B            [A
+New Data Upload               : |          |  0.00B /  0.00B            
+[DEBUG 11:54:11] my_main Finished after 0:00:40.
+[INFO 11:54:11] pymarl Completed after 0:00:40

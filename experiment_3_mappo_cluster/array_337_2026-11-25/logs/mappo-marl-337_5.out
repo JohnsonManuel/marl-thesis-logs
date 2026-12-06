@@ -1,0 +1,3 @@
+[run] array task 5
+[run] arm=allfeat map=5m_vs_6m slice=all steps=10050000 seed=1 test_interval=20000
+[run] host=willow

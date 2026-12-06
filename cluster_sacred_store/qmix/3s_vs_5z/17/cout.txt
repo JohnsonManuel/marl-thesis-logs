@@ -1,0 +1,602 @@
+[INFO 09:58:48] pymarl Running command 'my_main'
+[INFO 09:58:48] pymarl Started run with ID "17"
+[DEBUG 09:58:48] pymarl Starting Heartbeat
+[DEBUG 09:58:48] my_main Started
+[INFO 09:58:48] my_main Experiment Parameters:
+[INFO 09:58:48] my_main 
+
+{   'action_selector': 'epsilon_greedy',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'q',
+    'batch_size': 32,
+    'batch_size_run': 1,
+    'buffer_cpu_only': True,
+    'buffer_size': 5000,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'double_q': True,
+    'env': 'sc2',
+    'env_args': {   'continuing_episode': False,
+                    'debug': False,
+                    'difficulty': '7',
+                    'game_version': None,
+                    'heuristic_ai': False,
+                    'heuristic_rest': False,
+                    'map_name': '3s_vs_5z',
+                    'move_amount': 2,
+                    'obs_all_health': True,
+                    'obs_instead_of_state': False,
+                    'obs_last_action': False,
+                    'obs_own_health': True,
+                    'obs_pathing_grid': False,
+                    'obs_terrain_height': False,
+                    'obs_timestep_number': False,
+                    'replay_dir': '',
+                    'replay_prefix': '',
+                    'reward_death_value': 10,
+                    'reward_defeat': 0,
+                    'reward_negative_scale': 0.5,
+                    'reward_only_positive': True,
+                    'reward_scale': True,
+                    'reward_scale_rate': 20,
+                    'reward_sparse': False,
+                    'reward_win': 200,
+                    'seed': 1,
+                    'state_last_action': False,
+                    'state_timestep_number': False,
+                    'step_mul': 8},
+    'epsilon_anneal_time': 50000,
+    'epsilon_finish': 0.05,
+    'epsilon_start': 1.0,
+    'evaluate': False,
+    'evaluation_epsilon': 0.0,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 64,
+    'hypergroup': None,
+    'hypernet_embed': 64,
+    'hypernet_layers': 2,
+    'label': 'default_label',
+    'learner': 'q_learner',
+    'learner_log_interval': 50000,
+    'load_step': 0,
+    'local_results_path': 'results',
+    'log_interval': 50000,
+    'lr': 0.0005,
+    'mac': 'basic_mac',
+    'mixer': 'qmix',
+    'mixing_embed_dim': 32,
+    'name': 'qmix',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'episode',
+    'runner_log_interval': 50000,
+    'save_model': False,
+    'save_model_interval': 50000,
+    'save_replay': False,
+    'seed': 1,
+    'sm_active_selection': False,
+    'sm_beta_anneal_time': 0,
+    'sm_bonus_coef': 0.05,
+    'sm_bonus_scaling': 'absolute',
+    'sm_combine': 'minimum',
+    'sm_count_mode': 'team',
+    'sm_discretization': 0.25,
+    'sm_hash_dim': 16,
+    'sm_hash_seed': 0,
+    'sm_obs_slice': 'all',
+    'sm_select_beta': 0.5,
+    'standardise_returns': False,
+    'standardise_rewards': True,
+    't_max': 600000,
+    'target_update_interval_or_tau': 200,
+    'test_greedy': True,
+    'test_interval': 50000,
+    'test_nepisode': 32,
+    'trackio_project': 'marl-shared-memory',
+    'trackio_space_id': None,
+    'use_cuda': False,
+    'use_rnn': True,
+    'use_shared_memory': False,
+    'use_tensorboard': False,
+    'use_trackio': False,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+[INFO 09:58:49] my_main Beginning training for 600000 timesteps
+[INFO 09:58:49] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 40715 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-1jhunj62/
+[INFO 09:58:49] absl Connecting to: ws://127.0.0.1:40715/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 40715 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-1jhunj62/'
+Starting up...
+Startup Phase 1 complete
+[INFO 09:58:50] absl Connecting to: ws://127.0.0.1:40715/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:40715
+Startup Phase 3 complete. Ready for commands.
+[INFO 09:58:51] absl Connecting to: ws://127.0.0.1:40715/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:55168 accepted
+ReadyHandler: 127.0.0.1:55168 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:93: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  target["filled"][slices] = 1
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:105: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  self._check_safe_view(v, target[k][_slices])
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:106: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  target[k][_slices] = v.view_as(target[k][_slices])
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:110: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  v = target[k][_slices]
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:113: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  target[new_k][_slices] = v.view_as(target[new_k][_slices])
+[INFO 09:58:54] my_main t_env: 32 / 600000
+[INFO 09:58:54] my_main Estimated time left: 55 seconds. Time passed: 4 seconds
+/projects/users/jronald/marl-cluster/epymarl/src/components/episode_buffer.py:152: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /pytorch/torch/csrc/autograd/python_variable_indexing.cpp:347.)
+  new_data.transition_data[k] = v[item]
+[INFO 10:03:24] my_main Recent Stats | t_env:      50008 | Episode:     1453
+battle_won_mean:           0.0000	dead_allies_mean:          3.0000	dead_enemies_mean:         0.0000	ep_length_mean:           32.0000
+epsilon:                   1.0000	grad_norm:                 2.2884	loss:                      1.0679	q_taken_mean:             -0.0195
+return_mean:               2.8400	return_std:                0.0000	target_mean:               0.0196	td_error_abs:              0.6241
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.5625	test_dead_enemies_mean:    0.0000	test_ep_length_mean:      78.8438
+test_return_mean:          0.9425	test_return_std:           0.7151	
+[INFO 10:03:24] my_main t_env: 50035 / 600000
+[INFO 10:03:24] my_main Estimated time left: 49 minutes, 29 seconds. Time passed: 4 minutes, 34 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:55168 disconnected
+[INFO 10:04:25] absl Shutdown gracefully.
+[INFO 10:04:25] absl Shutdown with return code: -15
+[INFO 10:04:25] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 38385 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-cgnotaz8/
+[INFO 10:04:25] absl Connecting to: ws://127.0.0.1:38385/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 38385 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-cgnotaz8/'
+Starting up...
+Startup Phase 1 complete
+[INFO 10:04:26] absl Connecting to: ws://127.0.0.1:38385/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:38385
+Startup Phase 3 complete. Ready for commands.
+[INFO 10:04:27] absl Connecting to: ws://127.0.0.1:38385/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:39576 accepted
+ReadyHandler: 127.0.0.1:39576 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 10:07:23] my_main Recent Stats | t_env:     100017 | Episode:     3263
+battle_won_mean:           0.0000	dead_allies_mean:          2.9942	dead_enemies_mean:         0.0000	ep_length_mean:           33.2068
+epsilon:                   0.0500	grad_norm:                 3.3560	loss:                      0.7730	q_taken_mean:              0.7836
+return_mean:               3.1916	return_std:                0.2414	target_mean:               0.7900	td_error_abs:              0.5603
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.7812	test_dead_enemies_mean:    0.0000	test_ep_length_mean:      52.5000
+test_return_mean:          2.3445	test_return_std:           0.4621	
+[INFO 10:07:23] my_main t_env: 100048 / 600000
+[INFO 10:07:23] my_main Estimated time left: 39 minutes, 49 seconds. Time passed: 8 minutes, 33 seconds
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:39576 disconnected
+[INFO 10:09:04] absl Shutdown gracefully.
+[INFO 10:09:04] absl Shutdown with return code: -15
+[INFO 10:09:04] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 41979 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-fy9k03iq/
+[INFO 10:09:04] absl Connecting to: ws://127.0.0.1:41979/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 41979 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-fy9k03iq/'
+Starting up...
+Startup Phase 1 complete
+[INFO 10:09:05] absl Connecting to: ws://127.0.0.1:41979/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:41979
+Startup Phase 3 complete. Ready for commands.
+[INFO 10:09:06] absl Connecting to: ws://127.0.0.1:41979/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:60630 accepted
+ReadyHandler: 127.0.0.1:60630 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 10:10:45] my_main t_env: 150186 / 600000
+[INFO 10:10:45] my_main Estimated time left: 30 minutes, 8 seconds. Time passed: 11 minutes, 55 seconds
+[INFO 10:11:02] my_main Recent Stats | t_env:     150186 | Episode:     4494
+battle_won_mean:           0.0000	dead_allies_mean:          2.9792	dead_enemies_mean:         0.0744	ep_length_mean:           33.7019
+epsilon:                   0.0500	grad_norm:                 7.0642	loss:                      0.6315	q_taken_mean:              1.1885
+return_mean:               3.4808	return_std:                0.3831	target_mean:               1.1729	td_error_abs:              0.5262
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.1406	test_dead_enemies_mean:    0.0703	test_ep_length_mean:      96.4688
+test_return_mean:          2.1459	test_return_std:           0.2987	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:60630 disconnected
+[INFO 10:13:15] absl Shutdown gracefully.
+[INFO 10:13:15] absl Shutdown with return code: -15
+[INFO 10:13:15] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 34027 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-o7k3y6mj/
+[INFO 10:13:15] absl Connecting to: ws://127.0.0.1:34027/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 34027 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-o7k3y6mj/'
+Starting up...
+Startup Phase 1 complete
+[INFO 10:13:16] absl Connecting to: ws://127.0.0.1:34027/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:34027
+Startup Phase 3 complete. Ready for commands.
+[INFO 10:13:17] absl Connecting to: ws://127.0.0.1:34027/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:59582 accepted
+ReadyHandler: 127.0.0.1:59582 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 10:14:30] my_main t_env: 200205 / 600000
+[INFO 10:14:30] my_main Estimated time left: 29 minutes, 57 seconds. Time passed: 15 minutes, 40 seconds
+[INFO 10:14:33] my_main Recent Stats | t_env:     200205 | Episode:     5772
+battle_won_mean:           0.0000	dead_allies_mean:          2.9793	dead_enemies_mean:         0.1609	ep_length_mean:           34.7892
+epsilon:                   0.0500	grad_norm:                 6.4091	loss:                      0.5534	q_taken_mean:              1.3615
+return_mean:               3.6197	return_std:                0.4095	target_mean:               1.3445	td_error_abs:              0.5007
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.3125	test_dead_enemies_mean:    0.0813	test_ep_length_mean:      84.7188
+test_return_mean:          2.6017	test_return_std:           0.3069	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:59582 disconnected
+[INFO 10:17:36] absl Shutdown gracefully.
+[INFO 10:17:36] absl Shutdown with return code: -15
+[INFO 10:17:36] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 38899 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-vfqt0k46/
+[INFO 10:17:36] absl Connecting to: ws://127.0.0.1:38899/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 38899 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-vfqt0k46/'
+Starting up...
+Startup Phase 1 complete
+[INFO 10:17:37] absl Connecting to: ws://127.0.0.1:38899/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:38899
+Startup Phase 3 complete. Ready for commands.
+[INFO 10:17:38] absl Connecting to: ws://127.0.0.1:38899/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:48416 accepted
+ReadyHandler: 127.0.0.1:48416 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 10:17:55] my_main t_env: 250225 / 600000
+[INFO 10:17:55] my_main Estimated time left: 23 minutes, 53 seconds. Time passed: 19 minutes, 5 seconds
+[INFO 10:17:58] my_main Recent Stats | t_env:     250225 | Episode:     7116
+battle_won_mean:           0.0000	dead_allies_mean:          2.9782	dead_enemies_mean:         0.1761	ep_length_mean:           35.8327
+epsilon:                   0.0500	grad_norm:                 5.5449	loss:                      0.4910	q_taken_mean:              1.4163
+return_mean:               3.9417	return_std:                0.4903	target_mean:               1.4045	td_error_abs:              0.4709
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.4000	test_dead_enemies_mean:    0.0813	test_ep_length_mean:      76.2875
+test_return_mean:          3.4283	test_return_std:           0.2299	
+[INFO 10:21:29] my_main t_env: 300245 / 600000
+[INFO 10:21:29] my_main Estimated time left: 21 minutes, 22 seconds. Time passed: 22 minutes, 39 seconds
+[INFO 10:21:31] my_main Recent Stats | t_env:     300245 | Episode:     8677
+battle_won_mean:           0.0000	dead_allies_mean:          2.9806	dead_enemies_mean:         0.1779	ep_length_mean:           35.3587
+epsilon:                   0.0500	grad_norm:                 5.9786	loss:                      0.3152	q_taken_mean:              1.7312
+return_mean:               4.1578	return_std:                0.4773	target_mean:               1.7069	td_error_abs:              0.4088
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.4000	test_dead_enemies_mean:    0.0813	test_ep_length_mean:      77.2562
+test_return_mean:          3.6170	test_return_std:           0.2595	
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:48416 disconnected
+[INFO 10:22:09] absl Shutdown gracefully.
+[INFO 10:22:09] absl Shutdown with return code: -15
+[INFO 10:22:09] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 34569 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-y6rv0j46/
+[INFO 10:22:09] absl Connecting to: ws://127.0.0.1:34569/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 34569 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-y6rv0j46/'
+Starting up...
+Startup Phase 1 complete
+[INFO 10:22:10] absl Connecting to: ws://127.0.0.1:34569/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:34569
+Startup Phase 3 complete. Ready for commands.
+[INFO 10:22:11] absl Connecting to: ws://127.0.0.1:34569/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:48652 accepted
+ReadyHandler: 127.0.0.1:48652 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 10:24:38] my_main t_env: 350265 / 600000
+[INFO 10:24:38] my_main Estimated time left: 15 minutes, 46 seconds. Time passed: 25 minutes, 48 seconds
+[INFO 10:24:41] my_main Recent Stats | t_env:     350265 | Episode:    10235
+battle_won_mean:           0.0000	dead_allies_mean:          2.9808	dead_enemies_mean:         0.1688	ep_length_mean:           36.2534
+epsilon:                   0.0500	grad_norm:                 5.5126	loss:                      0.2492	q_taken_mean:              1.7121
+return_mean:               4.3785	return_std:                0.5139	target_mean:               1.6914	td_error_abs:              0.3648
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     2.4000	test_dead_enemies_mean:    0.0250	test_ep_length_mean:      77.9562
+test_return_mean:          3.9220	test_return_std:           0.2726	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:48652 disconnected
+[INFO 10:26:01] absl Shutdown gracefully.
+[INFO 10:26:01] absl Shutdown with return code: -15
+[INFO 10:26:01] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 37467 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-shdkjsle/
+[INFO 10:26:01] absl Connecting to: ws://127.0.0.1:37467/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 37467 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-shdkjsle/'
+Starting up...
+Startup Phase 1 complete
+[INFO 10:26:02] absl Connecting to: ws://127.0.0.1:37467/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:37467
+Startup Phase 3 complete. Ready for commands.
+[INFO 10:26:03] absl Connecting to: ws://127.0.0.1:37467/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:37260 accepted
+ReadyHandler: 127.0.0.1:37260 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 10:27:35] my_main t_env: 400280 / 600000
+[INFO 10:27:35] my_main Estimated time left: 11 minutes, 44 seconds. Time passed: 28 minutes, 45 seconds
+[INFO 10:27:38] my_main Recent Stats | t_env:     400280 | Episode:    11699
+battle_won_mean:           0.0000	dead_allies_mean:          2.9941	dead_enemies_mean:         0.1216	ep_length_mean:           34.9336
+epsilon:                   0.0500	grad_norm:                 4.1448	loss:                      0.2111	q_taken_mean:              1.5168
+return_mean:               4.6592	return_std:                0.4614	target_mean:               1.5180	td_error_abs:              0.3353
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000	test_dead_enemies_mean:    0.0250	test_ep_length_mean:      35.3312
+test_return_mean:          5.0525	test_return_std:           0.3143	
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:37260 disconnected
+[INFO 10:29:41] absl Shutdown gracefully.
+[INFO 10:29:41] absl Shutdown with return code: -15
+[INFO 10:29:41] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 37643 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-tg2kqfv_/
+[INFO 10:29:41] absl Connecting to: ws://127.0.0.1:37643/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 37643 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-tg2kqfv_/'
+Starting up...
+Startup Phase 1 complete
+[INFO 10:29:42] absl Connecting to: ws://127.0.0.1:37643/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:37643
+Startup Phase 3 complete. Ready for commands.
+[INFO 10:29:43] absl Connecting to: ws://127.0.0.1:37643/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:46384 accepted
+ReadyHandler: 127.0.0.1:46384 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 10:30:29] my_main t_env: 450313 / 600000
+[INFO 10:30:29] my_main Estimated time left: 8 minutes, 40 seconds. Time passed: 31 minutes, 39 seconds
+[INFO 10:30:32] my_main Recent Stats | t_env:     450313 | Episode:    13108
+battle_won_mean:           0.0000	dead_allies_mean:          2.9977	dead_enemies_mean:         0.0229	ep_length_mean:           34.2078
+epsilon:                   0.0500	grad_norm:                 3.8593	loss:                      0.1667	q_taken_mean:              1.4406
+return_mean:               4.9106	return_std:                0.4419	target_mean:               1.4431	td_error_abs:              0.2960
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000	test_dead_enemies_mean:    0.0000	test_ep_length_mean:      34.8062
+test_return_mean:          5.2718	test_return_std:           0.3096	
+[INFO 10:33:20] my_main t_env: 500344 / 600000
+[INFO 10:33:20] my_main Estimated time left: 5 minutes, 40 seconds. Time passed: 34 minutes, 30 seconds
+[INFO 10:33:23] my_main Recent Stats | t_env:     500344 | Episode:    14531
+battle_won_mean:           0.0000	dead_allies_mean:          2.9988	dead_enemies_mean:         0.0082	ep_length_mean:           33.7961
+epsilon:                   0.0500	grad_norm:                 4.7605	loss:                      0.1379	q_taken_mean:              1.4150
+return_mean:               5.1275	return_std:                0.4292	target_mean:               1.4224	td_error_abs:              0.2738
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000	test_dead_enemies_mean:    0.0000	test_ep_length_mean:      34.3937
+test_return_mean:          5.3848	test_return_std:           0.2917	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:46384 disconnected
+[INFO 10:33:23] absl Shutdown gracefully.
+[INFO 10:33:23] absl Shutdown with return code: -15
+[INFO 10:33:23] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 32901 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-ammhgqvu/
+[INFO 10:33:23] absl Connecting to: ws://127.0.0.1:32901/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 32901 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-ammhgqvu/'
+Starting up...
+Startup Phase 1 complete
+[INFO 10:33:24] absl Connecting to: ws://127.0.0.1:32901/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:32901
+Startup Phase 3 complete. Ready for commands.
+[INFO 10:33:25] absl Connecting to: ws://127.0.0.1:32901/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:58900 accepted
+ReadyHandler: 127.0.0.1:58900 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 10:36:16] my_main t_env: 550362 / 600000
+[INFO 10:36:16] my_main Estimated time left: 2 minutes, 55 seconds. Time passed: 37 minutes, 26 seconds
+[INFO 10:36:19] my_main Recent Stats | t_env:     550362 | Episode:    15978
+battle_won_mean:           0.0000	dead_allies_mean:          2.9984	dead_enemies_mean:         0.0066	ep_length_mean:           34.3007
+epsilon:                   0.0500	grad_norm:                 4.0984	loss:                      0.1133	q_taken_mean:              1.3870
+return_mean:               5.3085	return_std:                0.4197	target_mean:               1.3992	td_error_abs:              0.2496
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     3.0000	test_dead_enemies_mean:    0.0000	test_ep_length_mean:      35.0250
+test_return_mean:          5.5775	test_return_std:           0.2685	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:58900 disconnected
+[INFO 10:37:06] absl Shutdown gracefully.
+[INFO 10:37:06] absl Shutdown with return code: -15
+[INFO 10:37:06] absl Launching SC2: /projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 42209 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-j2agmrs_/
+[INFO 10:37:06] absl Connecting to: ws://127.0.0.1:42209/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/projects/users/jronald/marl-cluster/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 42209 -dataDir /projects/users/jronald/marl-cluster/StarCraftII/ -tempDir /tmp/sc-j2agmrs_/'
+Starting up...
+Startup Phase 1 complete
+[INFO 10:37:07] absl Connecting to: ws://127.0.0.1:42209/sc2api, attempt: 1, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+Listening on: 127.0.0.1:42209
+Startup Phase 3 complete. Ready for commands.
+[INFO 10:37:08] absl Connecting to: ws://127.0.0.1:42209/sc2api, attempt: 2, running: True
+ConnectHandler: Request from 127.0.0.1:54744 accepted
+ReadyHandler: 127.0.0.1:54744 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /projects/users/jronald/marl-cluster/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:54744 disconnected
+[INFO 10:39:11] absl Shutdown gracefully.
+[INFO 10:39:11] absl Shutdown with return code: -15
+[INFO 10:39:11] my_main Finished Training
+[DEBUG 10:39:12] my_main Finished after 0:40:24.
