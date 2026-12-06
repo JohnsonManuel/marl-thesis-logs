@@ -113,7 +113,8 @@ Three categories were excluded, and `.gitignore` keeps them out:
   `make_videos.sh` in the Experiment 2 directory. Two limits are worth
   recording: the mechanism is inactive during evaluation, so a video shows what
   a configuration *learned* and never how it explored; and the 8-episode figures
-  those renders report are biased about +0.06 high against the five-seed means.
+  those renders report are biased +0.057 high against the five-seed means, 6 of 8 renders higher. The
+  renders themselves are published at github.com/JohnsonManuel/marl-thesis-videos.
 - **The tracker's `info.json`** (about 79 MB) — a byte-for-byte duplicate of the
   metrics in `metrics.json`.
 
